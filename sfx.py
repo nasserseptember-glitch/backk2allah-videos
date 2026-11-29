@@ -331,6 +331,71 @@ for sg in S['segments']:
             for rep in range(3):
                 m = int(SR * 0.09); u = np.arange(m) / SR
                 put(np.sin(2 * np.pi * (6000 + 800 * np.sin(2 * np.pi * 60 * u)) * u) * np.sin(np.pi * u / u[-1]) ** 2 * 0.006, a + 0.5 + kk * 2 + rep * 0.12 + rng.random() * 0.5, pan=rng.uniform(-0.8, 0.8))
+    elif sc == 'gaming':  # PC fan hum, rapid controller/keyboard clicks, muffled game impacts (no music)
+        out[:] += ((bp(PINK, 150, 600) * 0.02 + np.sin(2 * np.pi * 120 * T) * 0.003 + lp(BROWN, 100) * 0.015) * w)[:, None]
+        if o.get('controller', True):
+            for kk in range(int(d * 5)):
+                m = int(SR * 0.015); put(hp(rng.normal(0, 1, m), 2500) * env(m, 0.0005, 0.003) * rng.uniform(0.03, 0.07), a + 0.2 + rng.random() * (d - 0.4), pan=rng.uniform(-0.2, 0.2))
+        for kk in range(int(d * 0.8)):
+            m = int(SR * 0.4); put(lp(rng.normal(0, 1, m), 300) * env(m, 0.002, 0.08) * 0.05, a + 0.3 + rng.random() * (d - 0.6))
+    elif sc == 'highway':  # tyre roar, wind on the windscreen, trucks/cars swishing past
+        out[:] += ((lp(BROWN, 160) * 0.04 + bp(PINK, 300, 1500) * 0.02 + bp(PINK, 2000, 6000) * 0.008) * w)[:, None]
+        if o.get('traffic', True):
+            for kk in range(int(d // 7) + 1):
+                m = int(SR * 2.5); u = np.arange(m) / SR
+                put(bp(rng.normal(0, 1, m), 120, 2500) * np.exp(-((u - 1.25) / 0.45) ** 2) * 0.09, a + 0.4 + kk * 7 + rng.random() * 2, pan=-0.6)
+    elif sc == 'attic':  # wind over the roof, creaking beams, trunk lid creak, paper rustle
+        out[:] += ((bp(PINK, 200, 1200) * 0.02 * (0.5 + 0.5 * np.sin(T * 0.5) ** 2) + lp(BROWN, 90) * 0.02) * w)[:, None]
+        for kk in range(int(d // 4)):
+            m = int(SR * 0.7); u = np.arange(m) / SR
+            put(verb(bp(np.sign(np.sin(2 * np.pi * (90 + 40 * u) * u)) * 1.0, 100, 900) * np.sin(np.pi * u / u[-1]) * 0.012, 0.4), a + 1 + kk * 4 + rng.random() * 2, pan=rng.uniform(-0.7, 0.7))
+        op = o.get('open', 0.3); m = int(SR * 1.2); u = np.arange(m) / SR
+        put(verb(bp(np.sign(np.sin(2 * np.pi * (60 + 160 * u) * u)) * 1.0, 150, 1500) * np.sin(np.pi * u / u[-1]) * 0.03, 0.3), a + op * d)
+        m = int(SR * 0.6); put(bp(rng.normal(0, 1, m), 2000, 7000) * env(m, 0.05, 0.2) * 0.03, a + (op + 0.2) * d)
+    elif sc == 'garden':  # birdsong, breeze, hoe scraping, bees
+        out[:] += ((bp(PINK, 1200, 6000) * 0.015 * (0.6 + 0.4 * np.sin(T * 0.5)) + lp(BROWN, 150) * 0.015) * w)[:, None]
+        for kk in range(int(d * 0.9)):
+            f0 = rng.uniform(2600, 4500); m = int(SR * rng.uniform(0.05, 0.12)); u = np.arange(m) / SR
+            put(verb(np.sin(2 * np.pi * (f0 + rng.uniform(-700, 700) * u / u[-1]) * u) * np.sin(np.pi * u / u[-1]) ** 2, 0.4) * 0.013, a + 0.3 + rng.random() * (d - 0.6), pan=rng.uniform(-0.9, 0.9))
+        tt = a + 0.5
+        while tt < b - 0.5:
+            m = int(SR * 0.25); put(bp(rng.normal(0, 1, m), 800, 4000) * env(m, 0.01, 0.07) * 0.03, tt, pan=0.4); tt += 3.93
+        m = int(SR * d); u = np.arange(m) / SR
+        put(bp(((u * 230) % 1 - 0.5), 200, 1200) * (0.4 + 0.6 * np.sin(u * 1.3) ** 2) * 0.004, a, pan=-0.4)
+    elif sc == 'farm':  # wind on the meadow, birds, sheep bleating, gate creak
+        out[:] += ((bp(PINK, 400, 3000) * 0.018 * (0.6 + 0.4 * np.sin(T * 0.3)) + lp(BROWN, 120) * 0.015) * w)[:, None]
+        for kk in range(int(d * 0.5)):
+            f0 = rng.uniform(2800, 4200); m = int(SR * 0.08); u = np.arange(m) / SR
+            put(verb(np.sin(2 * np.pi * f0 * u) * np.sin(np.pi * u / u[-1]) ** 2, 0.4) * 0.01, a + rng.random() * d, pan=rng.uniform(-0.9, 0.9))
+        for kk in range(int(d // 3.5)):
+            m = int(SR * 0.9); u = np.arange(m) / SR; f = rng.uniform(170, 260) * (1 + 0.04 * np.sin(2 * np.pi * 7 * u))
+            s = bp(((np.cumsum(f) / SR) % 1 - 0.5), 400, 2600) * np.sin(np.pi * u / u[-1]) ** 0.7
+            put(verb(s, 0.3) * 0.035, a + 0.8 + kk * 3.5 + rng.random() * 1.5, pan=rng.uniform(-0.6, 0.6))
+        g = o.get('gate', 0.35)
+        if g is not False:
+            m = int(SR * 1.4); u = np.arange(m) / SR
+            put(verb(bp(np.sign(np.sin(2 * np.pi * (80 + 120 * u) * u)) * 1.0, 200, 2000) * np.sin(np.pi * u / u[-1]) * 0.025, 0.3), a + g * d, pan=0.2)
+    elif sc == 'moving':  # empty room reverb, tape rips, footsteps, cardboard thumps
+        out[:] += ((lp(BROWN, 120) * 0.015 + bp(PINK, 300, 2000) * 0.006) * w)[:, None]
+        if not o.get('keys') and o.get('tape', True):
+            for t0 in (0.12, 0.6):
+                m = int(SR * 1.2); put(verb(bp(rng.normal(0, 1, m), 1500, 7000) * np.abs(np.sin(2 * np.pi * 9 * np.arange(m) / SR)) * env(m, 0.01, 0.6) * 0.05, 0.3), a + t0 * d)
+        if o.get('keys'):
+            for kk in range(int(d // 1.5)):
+                put(bell(rng.uniform(3500, 5000), 0.05) * 0.015, a + 0.3 + kk * 1.5 + rng.random() * 0.4, pan=0.3)
+        if o.get('mover', True):
+            for kk in range(int(d * 1.1)):
+                m = int(SR * 0.1); put(verb(lp(rng.normal(0, 1, m), 700) * env(m, 0.002, 0.03) * 0.05, 0.4), a + kk / 1.1 + rng.random() * 0.1, pan=rng.uniform(-0.3, 0.6))
+    elif sc == 'gas_station':  # fluorescent hum, pump motor + fuel flow, rain, passing cars
+        out[:] += ((np.sin(2 * np.pi * 100 * T) * 0.004 + lp(BROWN, 120) * 0.02) * w)[:, None]
+        if o.get('fill', True):
+            fw = win(a + 0.8, b, 0.3, 0.3)
+            out[:] += ((bp(PINK, 250, 900) * 0.025 + bp(PINK, 1500, 5000) * 0.012 + np.sin(2 * np.pi * 140 * T) * 0.003) * fw)[:, None]
+        if o.get('rain', True):
+            out[:] += ((bp(PINK, 1500, 9000) * 0.03 + bp(PINK, 300, 1500) * 0.01) * w)[:, None]
+        for kk in range(int(d // 5) + 1):
+            m = int(SR * 3); u = np.arange(m) / SR
+            put(bp(rng.normal(0, 1, m), 100, 2000) * np.exp(-((u - 1.5) / 0.6) ** 2) * 0.05, a + 0.5 + kk * 5 + rng.random(), pan=rng.uniform(-0.8, 0.8))
     elif sc == 'black':
         out[:] += (lp(BROWN, 120) * 0.04 * win(a, b, 1.0, 1.0))[:, None]
     a = b

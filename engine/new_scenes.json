@@ -1,14 +1,14 @@
 {
- "week": "2026-11-23",
- "file": "engine/scenes6.js",
+ "week": "2026-11-30",
+ "file": "engine/scenes7.js",
  "scenes": [
-  "bakery",
-  "cafe",
-  "ferry",
-  "orchard",
-  "laundromat",
-  "mina",
-  "balcony"
+  "gaming",
+  "highway",
+  "attic",
+  "garden",
+  "farm",
+  "moving",
+  "gas_station"
  ],
  "history": [
   {
@@ -51,6 +51,19 @@
     "football",
     "river",
     "construction"
+   ]
+  },
+  {
+   "week": "2026-11-23",
+   "file": "engine/scenes6.js",
+   "scenes": [
+    "bakery",
+    "cafe",
+    "ferry",
+    "orchard",
+    "laundromat",
+    "mina",
+    "balcony"
    ]
   }
  ]
