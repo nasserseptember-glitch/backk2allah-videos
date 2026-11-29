@@ -1,0 +1,137 @@
+{
+ "id": "2026-11-29-b",
+ "segments": [
+  {
+   "scene": "kitchen",
+   "dur": 10.72,
+   "opts": {
+    "time": "night",
+    "mother": false
+   }
+  },
+  {
+   "scene": "ferry",
+   "dur": 17.58,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "wudu",
+   "dur": 13.28,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.25
+  }
+ ],
+ "captions": [
+  [
+   4.31,
+   7.4,
+   "Trois alarmes. Tu n’en as raté aucune."
+  ],
+  [
+   7.5,
+   10.32,
+   "Café brûlant. La valise dans l’entrée."
+  ],
+  [
+   11.12,
+   13.9,
+   "Sur le pont, le froid te réveille enfin."
+  ],
+  [
+   14.0,
+   19.7,
+   "Le ciel pâlit. L’appli affiche : Fajr, 6 h 41."
+  ],
+  [
+   19.8,
+   23.04,
+   "Un vieil homme étale sa veste face à la mer."
+  ],
+  [
+   23.14,
+   27.9,
+   "Il prie. Toi, tu penses : trop tard pour moi."
+  ],
+  [
+   39.2,
+   42.92,
+   "Les toilettes du ferry. L’eau est glacée."
+  ],
+  [
+   43.02,
+   48.22,
+   "Les mains, le visage, les bras. Tu recommences."
+  ],
+  [
+   48.32,
+   51.68,
+   "À côté de lui, ton premier Fajr depuis des mois."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "RÉVEIL",
+   "time": "04:50",
+   "sub": "FAJR CE MOIS : 0",
+   "t0": 0.2,
+   "t1": 10.57,
+   "box": true
+  },
+  {
+   "label": "FAJR · À BORD",
+   "time": "06:41",
+   "sub": "FAJR CE MOIS : 1",
+   "t0": 39.1,
+   "t1": 51.93,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 28.7,
+   "t1": 38.4,
+   "text": "« Ne désespérez pas de la miséricorde d'Allah. »",
+   "ref": "Sourate Az-Zumar — 39:53"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.21,
+  "text": "Debout à 4 h 50 pour un ferry. Jamais pour Fajr.",
+  "gold": [
+   "4",
+   "50",
+   "Fajr."
+  ]
+ },
+ "end": {
+  "t0": 52.48,
+  "goldT0": 53.88,
+  "t1": 58.93,
+  "text": "Debout à 4 h 50 pour un ferry. Et pour Lui ?",
+  "gold": "Demain, mets une alarme pour Fajr. Une seule."
+ },
+ "goldWords": [
+  "fajr",
+  "recommences.",
+  "glacée."
+ ],
+ "post": {
+  "caption": "Debout à 4 h 50 pour un ferry. Jamais pour Fajr. 🤍\n\n« Ne désespérez pas de la miséricorde d'Allah. » (39:53)\n\nPeu importe combien de Fajr tu as manqués : la porte est ouverte. Demain, mets une alarme pour Fajr. Une seule.",
+  "hashtags": "#rappel #islam #rappelislamique #fajr #salat #prière #muslim #tawba",
+  "youtube_title": "Debout à 4 h 50 pour un ferry. Jamais pour Fajr. 🤍 #rappel #islam #fajr"
+ },
+ "hookBox": true,
+ "capBox": true
+}

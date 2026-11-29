@@ -1,0 +1,137 @@
+{
+ "id": "2026-11-29-a",
+ "segments": [
+  {
+   "scene": "checkout",
+   "dur": 18.88,
+   "opts": {
+    "pay": 0.75
+   }
+  },
+  {
+   "scene": "bakery",
+   "dur": 11.42,
+   "opts": {
+    "knead": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "street",
+   "dur": 12.02,
+   "opts": {
+    "phone": false,
+    "dayFrom": 0.15,
+    "dayTo": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.43
+  }
+ ],
+ "captions": [
+  [
+   6.8,
+   9.56,
+   "Ta carte, elle, tient les comptes."
+  ],
+  [
+   9.66,
+   12.87,
+   "8 h 10. La caisse bipe."
+  ],
+  [
+   12.97,
+   18.48,
+   "Café, céréales, chocolat. Tout pour toi."
+  ],
+  [
+   19.28,
+   22.83,
+   "À la boulangerie, un vieil homme devant toi."
+  ],
+  [
+   22.93,
+   27.3,
+   "Il compte ses pièces. Il manque 40 centimes."
+  ],
+  [
+   27.4,
+   29.9,
+   "Ta carte est encore dans ta main."
+  ],
+  [
+   41.2,
+   44.68,
+   "« C’est pour moi. » Tu paies. Deux baguettes."
+  ],
+  [
+   44.78,
+   48.51,
+   "Dehors, il murmure : « Qu’Allah te le rende. »"
+  ],
+  [
+   48.61,
+   52.43,
+   "Quarante centimes. Tu marches plus léger."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "DÉPENSÉ CE MATIN",
+   "time": "47,90 €",
+   "sub": "POUR UN PAUVRE : 0 €",
+   "t0": 0.2,
+   "t1": 18.73,
+   "box": true
+  },
+  {
+   "label": "SADAQA",
+   "time": "0,40 €",
+   "sub": "EN SECRET · 8 H 31",
+   "t0": 41.1,
+   "t1": 52.68,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 30.7,
+   "t1": 40.4,
+   "text": "« Quiconque fait un bien fût-ce du poids d'un atome, le verra. »",
+   "ref": "Sourate Az-Zalzala — 99:7"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.7,
+  "text": "47,90 € pour toi ce matin. Pour un pauvre : 0.",
+  "gold": [
+   "47,90",
+   "0."
+  ]
+ },
+ "end": {
+  "t0": 53.23,
+  "goldT0": 54.63,
+  "t1": 59.86,
+  "text": "47,90 € pour toi. Et pour Allah, combien ?",
+  "gold": "Avant Dhuhr, donne un euro. En secret."
+ },
+ "goldWords": [
+  "secret.",
+  "léger.",
+  "rende."
+ ],
+ "post": {
+  "caption": "47,90 € pour toi ce matin. Pour un pauvre : 0. 🤍\n\n« Quiconque fait un bien fût-ce du poids d'un atome, le verra. » (99:7)\n\nQuarante centimes peuvent peser plus lourd que tout ton panier. Avant Dhuhr, donne un euro. En secret. Allah voit.",
+  "hashtags": "#rappel #islam #rappelislamique #sadaqa #aumône #muslim #bonnesactions #deen",
+  "youtube_title": "47,90 € pour toi. Pour un pauvre : 0. 🤍 #rappel #islam #sadaqa"
+ },
+ "hookBox": true,
+ "capBox": true
+}

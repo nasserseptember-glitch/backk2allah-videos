@@ -1,0 +1,124 @@
+{
+ "id": "2026-11-29-c",
+ "segments": [
+  {
+   "scene": "balcony",
+   "dur": 22.4,
+   "opts": {
+    "time": "night",
+    "tea": false
+   }
+  },
+  {
+   "scene": "laundromat",
+   "dur": 19.31,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 14.15
+  },
+  {
+   "scene": "black",
+   "dur": 8.42
+  }
+ ],
+ "captions": [
+  [
+   6.07,
+   8.89,
+   "Tes habits, tu les laves chaque semaine."
+  ],
+  [
+   8.99,
+   14.2,
+   "22 h 50, sur le balcon. Le linge sale à tes pieds."
+  ],
+  [
+   14.3,
+   16.88,
+   "Au téléphone, tu as crié sur ton frère."
+  ],
+  [
+   16.98,
+   22.0,
+   "Il a raccroché. Le mot est parti. Trop tard."
+  ],
+  [
+   22.8,
+   27.6,
+   "La laverie, 23 h 15. Dehors, il pleut."
+  ],
+  [
+   27.7,
+   33.52,
+   "Tu murmures : « Astaghfirullah. » Encore. Encore."
+  ],
+  [
+   33.62,
+   37.06,
+   "Un message à ton frère : « Pardonne-moi. »"
+  ],
+  [
+   37.16,
+   41.31,
+   "Le linge sort propre. Toi aussi, un peu."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "LESSIVES CETTE ANNÉE",
+   "time": "52",
+   "sub": "ASTAGHFIRULLAH : 0",
+   "t0": 0.2,
+   "t1": 22.25,
+   "box": true
+  },
+  {
+   "label": "LAVERIE · 23 H 15",
+   "time": "0:23",
+   "sub": "ASTAGHFIRULLAH : 100",
+   "t0": 22.7,
+   "t1": 41.56,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 42.11,
+   "t1": 55.46,
+   "text": "« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu'Il vous envoie du ciel des pluies abondantes. »",
+   "ref": "Sourate Nûh — 71:10-11"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.97,
+  "text": "52 lessives par an. Combien d’« astaghfirullah » ?",
+  "gold": [
+   "52",
+   "astaghfirullah"
+  ]
+ },
+ "end": {
+  "t0": 56.26,
+  "goldT0": 57.66,
+  "t1": 63.88,
+  "text": "52 lessives par an. Et ton cœur ?",
+  "gold": "Ce soir, cent « astaghfirullah ». Avant de dormir."
+ },
+ "goldWords": [
+  "astaghfirullah.",
+  "pardonne-moi.",
+  "propre."
+ ],
+ "post": {
+  "caption": "52 lessives par an. Combien d'« astaghfirullah » ? 🤍\n\n« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu'Il vous envoie du ciel des pluies abondantes. » (71:10-11)\n\nTes habits, tu les laves chaque semaine. Ton cœur aussi a besoin d'eau. Ce soir, cent « astaghfirullah ». Avant de dormir.",
+  "hashtags": "#rappel #islam #rappelislamique #istighfar #tawba #pardon #muslim #famille",
+  "youtube_title": "52 lessives par an. Combien d'« astaghfirullah » ? 🤍 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
