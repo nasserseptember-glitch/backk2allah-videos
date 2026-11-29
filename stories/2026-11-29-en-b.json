@@ -1,0 +1,142 @@
+{
+ "id": "2026-11-29-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "A 43-minute call with your boss. 4 minutes with Allah.",
+  "gold": [
+   "43-minute",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 5.79
+ },
+ "verses": [
+  {
+   "text": "“Indeed, prayer prohibits immorality and wrongdoing.”",
+   "ref": "Surah Al-Ankabut — 29:45",
+   "t0": 39.2,
+   "t1": 49.82
+  }
+ ],
+ "end": {
+  "text": "43 minutes for the call. And for Him?",
+  "gold": "Today at Maghrib: phone in another room. Pray slowly.",
+  "t0": 66.37,
+  "goldT0": 67.97,
+  "t1": 73.74
+ },
+ "segments": [
+  {
+   "scene": "office",
+   "dur": 20.5,
+   "opts": {
+    "screen": "mail",
+    "typing": false
+   }
+  },
+  {
+   "scene": "courtyard",
+   "dur": 18.4,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.42
+  },
+  {
+   "scene": "balcony",
+   "dur": 15.85,
+   "opts": {
+    "tea": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.98
+  }
+ ],
+ "captions": [
+  [
+   5.89,
+   11.44,
+   "3:52 p.m. Your boss is still talking. Headset on."
+  ],
+  [
+   11.54,
+   15.8,
+   "Asr ends at 4:38. Your eyes on the corner of the screen."
+  ],
+  [
+   15.9,
+   20.1,
+   "4:31. The call ends. You run."
+  ],
+  [
+   20.5,
+   24.75,
+   "Wudu in thirty seconds. Four rak’ahs in four minutes."
+  ],
+  [
+   24.85,
+   28.13,
+   "In sujood, your phone buzzes in your pocket."
+  ],
+  [
+   28.23,
+   33.13,
+   "Beside you, an old man stays in sujood. He doesn’t hurry."
+  ],
+  [
+   33.23,
+   38.3,
+   "You stood before Allah. Your mind never left the call."
+  ],
+  [
+   50.32,
+   56.3,
+   "4:38. Maghrib. Home. Your phone in the other room."
+  ],
+  [
+   56.4,
+   60.53,
+   "Slowly. This time, you hear every word you say."
+  ],
+  [
+   60.63,
+   65.57,
+   "Seven minutes. The only call today you didn’t want to end."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "CALL WITH BOSS",
+   "time": "43:12",
+   "sub": "ASR: 4 MIN",
+   "t0": 5.89,
+   "t1": 20.1,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB",
+   "time": "7 MIN",
+   "sub": "PHONE: OTHER ROOM",
+   "t0": 50.32,
+   "t1": 65.57,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Allah.",
+  "slowly.",
+  "end."
+ ],
+ "post": {
+  "caption": "A 43-minute call with your boss. 4 minutes with Allah. 🤍\n\nAsr in four minutes, phone buzzing in your pocket during sujood. Beside you, an old man stays in sujood. He doesn’t hurry. You stood before Allah — but your mind never left the call.\n\n“Indeed, prayer prohibits immorality and wrongdoing.” (29:45)\n\nToday at Maghrib: phone in another room. Pray slowly.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #khushu #prayer #maghrib",
+  "youtube_title": "43 minutes for your boss. 4 minutes for Allah. 🤍 #islam #salah"
+ }
+}

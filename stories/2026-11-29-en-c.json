@@ -1,0 +1,137 @@
+{
+ "id": "2026-11-29-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "8 years of “Hajj next year.” 13 holidays since.",
+  "gold": [
+   "8",
+   "Hajj",
+   "13"
+  ],
+  "t0": 0.3,
+  "t1": 6.67
+ },
+ "verses": [
+  {
+   "text": "“And what is the worldly life except the enjoyment of delusion.”",
+   "ref": "Surah Al-Hadid — 57:20",
+   "t0": 44.79,
+   "t1": 55.51
+  }
+ ],
+ "end": {
+  "text": "13 holidays. And the one He asked for?",
+  "gold": "Tonight: make the niyyah for Hajj. Then open a savings pot named “Hajj.”",
+  "t0": 75.58,
+  "goldT0": 77.18,
+  "t1": 87.12
+ },
+ "segments": [
+  {
+   "scene": "airport",
+   "dur": 27.67,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "airport",
+   "dur": 16.82,
+   "opts": {
+    "time": "dawn",
+    "pass": false,
+    "plane": "still"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.52
+  },
+  {
+   "scene": "mina",
+   "dur": 19.37,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 12.14
+  }
+ ],
+ "captions": [
+  [
+   6.77,
+   13.2,
+   "Gate B12. 6:10 a.m. Your boarding pass says Barcelona."
+  ],
+  [
+   13.3,
+   21.4,
+   "Bali. Lisbon. Istanbul. Dubai. And now this."
+  ],
+  [
+   21.5,
+   27.27,
+   "Each time, the same words: “Hajj next year, in shaa Allah.”"
+  ],
+  [
+   27.67,
+   33.24,
+   "At the next gate: men in white. A flight to Jeddah."
+  ],
+  [
+   33.34,
+   38.89,
+   "An old man with a cane. He saved his whole life for this."
+  ],
+  [
+   38.99,
+   43.79,
+   "He’s crying. You paid for your trip in one click."
+  ],
+  [
+   56.01,
+   61.55,
+   "Picture it. Mina at dawn. Two million in white."
+  ],
+  [
+   61.65,
+   68.86,
+   "No brand. No title. Only “Labbayk, Allahumma, labbayk.”"
+  ],
+  [
+   68.96,
+   74.78,
+   "Allah asked you for one journey. Once, if you’re able."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "HOLIDAYS SINCE 2018",
+   "time": "13",
+   "sub": "HAJJ: 0",
+   "t0": 6.77,
+   "t1": 27.27,
+   "box": true
+  },
+  {
+   "label": "NEXT JOURNEY",
+   "time": "HAJJ",
+   "sub": "NIYYAH: TONIGHT",
+   "t0": 56.01,
+   "t1": 74.78,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "labbayk.”",
+  "able.",
+  "white."
+ ],
+ "post": {
+  "caption": "8 years of “Hajj next year.” 13 holidays since. 🤍\n\nGate B12, 6:10 a.m. Bali, Lisbon, Istanbul, Dubai — and now Barcelona. At the next gate: men in white, a flight to Jeddah. An old man with a cane who saved his whole life for this. He’s crying.\n\n“And what is the worldly life except the enjoyment of delusion.” (57:20)\n\nTonight: make the niyyah for Hajj. Then open a savings pot named “Hajj.”",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #hajj #labbayk #mina #dunya",
+  "youtube_title": "8 years of “Hajj next year.” 13 holidays since. 🤍 #islam #hajj"
+ }
+}

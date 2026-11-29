@@ -1,0 +1,132 @@
+{
+ "id": "2026-11-29-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "17 complaints before 10 a.m. Not one “Alhamdulillah.”",
+  "gold": [
+   "17",
+   "Alhamdulillah"
+  ],
+  "t0": 0.3,
+  "t1": 6.79
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah is with the patient.”",
+   "ref": "Surah Al-Baqarah — 2:153",
+   "t0": 44.03,
+   "t1": 54.23
+  }
+ ],
+ "end": {
+  "text": "17 complaints. And your thanks?",
+  "gold": "Today, before Dhuhr: catch your next complaint. Say “Alhamdulillah” instead.",
+  "t0": 72.71,
+  "goldT0": 74.31,
+  "t1": 83.79
+ },
+ "segments": [
+  {
+   "scene": "laundromat",
+   "dur": 31.03,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "laundromat",
+   "dur": 12.7,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "snow_street",
+   "dur": 17.78,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.68
+  }
+ ],
+ "captions": [
+  [
+   6.89,
+   13.06,
+   "7:10 a.m. The laundromat. Your machine at home just broke."
+  ],
+  [
+   13.16,
+   20.17,
+   "Rain outside. Cold coffee. 23 minutes on the display."
+  ],
+  [
+   20.27,
+   23.91,
+   "You text your sister: “Worst morning ever.”"
+  ],
+  [
+   24.01,
+   30.63,
+   "The rain. The coffee. The wait. Complaint after complaint."
+  ],
+  [
+   31.03,
+   37.68,
+   "Next to you, an old woman folds her clothes. Her hands tremble."
+  ],
+  [
+   37.78,
+   43.03,
+   "Every shirt she folds, she whispers: “Alhamdulillah.”"
+  ],
+  [
+   54.73,
+   58.89,
+   "You walk home in the snow. And you count again."
+  ],
+  [
+   58.99,
+   66.79,
+   "Warm hands. Alhamdulillah. Legs that walk. Alhamdulillah."
+  ],
+  [
+   66.89,
+   72.01,
+   "Same rain. Same wait. A different heart."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "COMPLAINTS TODAY",
+   "time": "17",
+   "sub": "ALHAMDULILLAH: 0",
+   "t0": 13.16,
+   "t1": 30.63,
+   "box": true
+  },
+  {
+   "label": "ALHAMDULILLAH",
+   "time": "9",
+   "sub": "SINCE 7:40 A.M.",
+   "t0": 54.73,
+   "t1": 72.01,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "“Alhamdulillah.”",
+  "Alhamdulillah.",
+  "heart."
+ ],
+ "post": {
+  "caption": "17 complaints before 10 a.m. Not one “Alhamdulillah.” 🤍\n\nA broken washing machine, cold coffee, rain at the laundromat. Complaint after complaint. Then an old woman next to you folds her clothes with trembling hands — and whispers “Alhamdulillah” with every shirt.\n\n“Indeed, Allah is with the patient.” (2:153)\n\nToday, before Dhuhr: catch your next complaint. Say “Alhamdulillah” instead.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #alhamdulillah #gratitude #sabr #shukr",
+  "youtube_title": "17 complaints before 10 a.m. Not one “Alhamdulillah.” 🤍 #islam #shukr"
+ }
+}
