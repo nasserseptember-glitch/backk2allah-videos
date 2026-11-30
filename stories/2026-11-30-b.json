@@ -1,0 +1,121 @@
+{
+ "id": "2026-11-30-b",
+ "segments": [
+  {
+   "scene": "attic",
+   "dur": 23.67,
+   "opts": {
+    "open": 0.58,
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.6
+  },
+  {
+   "scene": "garden",
+   "dur": 16.37,
+   "opts": {
+    "plant": 0.35,
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.75
+  }
+ ],
+ "captions": [
+  [
+   6.41,
+   9.07,
+   "17 h. Le grenier de ton grand-père."
+  ],
+  [
+   9.17,
+   13.63,
+   "Trois ans qu’il est parti. La poussière danse dans la lumière."
+  ],
+  [
+   13.73,
+   19.04,
+   "Sa tasbih. Les perles sont lisses, usées par ses doigts."
+  ],
+  [
+   19.14,
+   23.27,
+   "Et sa photo. Il sourit. Toi, tu ne sais plus quoi dire."
+  ],
+  [
+   34.67,
+   39.28,
+   "Dans son jardin, ton père bêche. Comme lui, avant."
+  ],
+  [
+   39.38,
+   43.66,
+   "Tu mets un plant en terre. Sa tasbih dans ta poche."
+  ],
+  [
+   43.76,
+   50.23,
+   "SubhanAllah. Une perle. Puis une autre. Puis trente-trois."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "DHIKR AUJOURD’HUI",
+   "time": "0",
+   "sub": "SA TASBIH : 33 PERLES",
+   "box": true,
+   "t0": 0.2,
+   "t1": 23.52
+  },
+  {
+   "label": "DHIKR CE SOIR",
+   "time": "33",
+   "sub": "AVEC SA TASBIH",
+   "box": true,
+   "t0": 34.47,
+   "t1": 50.48
+  }
+ ],
+ "verses": [
+  {
+   "t0": 24.17,
+   "t1": 33.77,
+   "text": "« Souvenez-vous de Moi, Je vous récompenserai. »",
+   "ref": "Sourate Al-Baqara — 2:152"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.31,
+  "text": "Sa tasbih : 33 perles usées. Toi : 0 dhikr aujourd’hui.",
+  "gold": [
+   "33",
+   "0",
+   "dhikr"
+  ]
+ },
+ "end": {
+  "text": "33 perles usées par ses doigts. Et les tiennes ?",
+  "gold": "Ce soir, après Isha : 33 fois SubhanAllah.",
+  "t0": 50.93,
+  "goldT0": 52.33,
+  "t1": 57.93
+ },
+ "goldWords": [
+  "subhanallah.",
+  "tasbih.",
+  "sourit."
+ ],
+ "post": {
+  "caption": "Sa tasbih : 33 perles usées. Toi : 0 dhikr aujourd’hui. 🤍\n\n« Souvenez-vous de Moi, Je vous récompenserai. » (2:152)\n\nCeux qu’on aime nous laissent parfois une tasbih, un tapis, une habitude. Reprends-la. Ce soir, après Isha : 33 fois SubhanAllah.",
+  "hashtags": "#rappel #islam #rappelislamique #dhikr #tasbih #subhanallah #muslim #famille",
+  "youtube_title": "Sa tasbih : 33 perles usées. Toi : 0 dhikr aujourd’hui. 🤍 #rappel #islam #dhikr"
+ },
+ "hookBox": true,
+ "capBox": true
+}

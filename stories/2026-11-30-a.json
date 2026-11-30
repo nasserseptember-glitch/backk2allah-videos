@@ -1,0 +1,122 @@
+{
+ "id": "2026-11-30-a",
+ "segments": [
+  {
+   "scene": "highway",
+   "dur": 22.89,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.6
+  },
+  {
+   "scene": "gas_station",
+   "dur": 17.96
+  },
+  {
+   "scene": "black",
+   "dur": 8.56
+  }
+ ],
+ "captions": [
+  [
+   5.44,
+   10.38,
+   "7 h 12. La radio crie déjà les infos."
+  ],
+  [
+   10.48,
+   13.73,
+   "Le café a refroidi dans le porte-gobelet."
+  ],
+  [
+   13.83,
+   17.57,
+   "Un camion freine devant toi. Une seconde."
+  ],
+  [
+   17.67,
+   22.49,
+   "Ton cœur cogne. Et tu penses : si c’était maintenant ?"
+  ],
+  [
+   33.89,
+   38.14,
+   "19 h. Le retour. Tu fais le plein."
+  ],
+  [
+   38.24,
+   43.16,
+   "Le compteur tourne. 72 €, sans hésiter."
+  ],
+  [
+   43.26,
+   45.85,
+   "Dans la voiture, tu coupes la radio."
+  ],
+  [
+   45.95,
+   51.05,
+   "Et pour la première fois, sourate Al-Mulk jusqu’à chez toi."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "ROUTE CETTE SEMAINE",
+   "time": "8H20",
+   "sub": "CORAN : 0 MIN",
+   "box": true,
+   "t0": 0.2,
+   "t1": 22.74
+  },
+  {
+   "label": "CORAN CE SOIR",
+   "time": "12 MIN",
+   "sub": "ROUTE : 1H40",
+   "box": true,
+   "t0": 33.69,
+   "t1": 51.3
+  }
+ ],
+ "verses": [
+  {
+   "t0": 23.39,
+   "t1": 32.99,
+   "text": "« N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? »",
+   "ref": "Sourate Ar-Raʿd — 13:28"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.34,
+  "text": "1 h 40 de route par jour. 0 minute de Coran.",
+  "gold": [
+   "1",
+   "40",
+   "0",
+   "Coran."
+  ]
+ },
+ "end": {
+  "text": "1 h 40 de route. Et pour Lui ?",
+  "gold": "Demain, dans la voiture : une sourate. Avant la radio.",
+  "t0": 51.75,
+  "goldT0": 53.15,
+  "t1": 59.56
+ },
+ "goldWords": [
+  "al-mulk",
+  "radio.",
+  "maintenant"
+ ],
+ "post": {
+  "caption": "1 h 40 de route par jour. 0 minute de Coran. 🤍\n\n« N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? » (13:28)\n\nTu remplis ton réservoir sans hésiter. Remplis aussi ton cœur. Demain, dans la voiture : une sourate. Avant la radio.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #quran #dhikr #muslim #sourate",
+  "youtube_title": "1 h 40 de route par jour. 0 minute de Coran. 🤍 #rappel #islam #coran"
+ },
+ "hookBox": true,
+ "capBox": true
+}

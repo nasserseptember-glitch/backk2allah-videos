@@ -1,0 +1,123 @@
+{
+ "id": "2026-11-30-c",
+ "segments": [
+  {
+   "scene": "moving",
+   "dur": 23.19,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.6
+  },
+  {
+   "scene": "mosque_ext",
+   "dur": 11.72,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.37
+  }
+ ],
+ "captions": [
+  [
+   4.67,
+   6.81,
+   "Ton dernier soir dans l’appartement."
+  ],
+  [
+   6.91,
+   11.11,
+   "Des traces claires au mur, là où pendaient les cadres."
+  ],
+  [
+   11.21,
+   14.92,
+   "Tu scotches le dernier carton : « Divers »."
+  ],
+  [
+   15.02,
+   19.08,
+   "Dix ans de vie. Et tout tient dans une camionnette."
+  ],
+  [
+   19.18,
+   22.79,
+   "Le dernier déménagement, on le fait sans bagage."
+  ],
+  [
+   34.19,
+   38.69,
+   "Nouvelle adresse. Premier soir. Tu cherches la mosquée."
+  ],
+  [
+   38.79,
+   42.04,
+   "Trois rues plus loin. La porte est éclairée."
+  ],
+  [
+   42.14,
+   45.12,
+   "Tu entres. Tu prends ta place dans le rang."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "CARTONS",
+   "time": "37",
+   "sub": "POUR L’AKHIRA : ?",
+   "box": true,
+   "t0": 0.2,
+   "t1": 23.04
+  },
+  {
+   "label": "NOUVELLE ADRESSE",
+   "time": "18:52",
+   "sub": "1RE PRIÈRE : ISHA",
+   "box": true,
+   "t0": 33.99,
+   "t1": 45.37
+  }
+ ],
+ "verses": [
+  {
+   "t0": 23.69,
+   "t1": 33.29,
+   "text": "« Accomplis la Salât pour te souvenir de Moi. »",
+   "ref": "Sourate Tâ-Hâ — 20:14"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.57,
+  "text": "37 cartons. Combien pour l’Akhira ?",
+  "gold": [
+   "37",
+   "l’Akhira"
+  ]
+ },
+ "end": {
+  "text": "37 cartons. Et pour l’Akhira, tu emportes quoi ?",
+  "gold": "Ce soir, prie Isha. Ton premier carton pour l’Akhira.",
+  "t0": 45.82,
+  "goldT0": 47.22,
+  "t1": 53.44
+ },
+ "goldWords": [
+  "bagage.",
+  "éclairée.",
+  "rang."
+ ],
+ "post": {
+  "caption": "37 cartons. Combien pour l’Akhira ? 🤍\n\n« Accomplis la Salât pour te souvenir de Moi. » (20:14)\n\nTout ce qu’on possède tient dans une camionnette. Ce qu’on emporte vraiment, c’est ce qu’on a fait pour Lui. Ce soir, prie Isha. Ton premier carton pour l’Akhira.",
+  "hashtags": "#rappel #islam #rappelislamique #akhira #salat #prière #muslim #isha",
+  "youtube_title": "37 cartons. Combien pour l’Akhira ? 🤍 #rappel #islam #akhira"
+ },
+ "hookBox": true,
+ "capBox": true
+}
