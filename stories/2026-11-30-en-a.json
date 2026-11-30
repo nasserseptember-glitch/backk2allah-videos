@@ -1,0 +1,130 @@
+{
+ "id": "2026-11-30-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "6 hours to reach Level 47. Not one rak’ah for Allah.",
+  "gold": [
+   "6",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 7.03
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah loves those who are constantly repentant.”",
+   "ref": "Surah Al-Baqarah — 2:222",
+   "t0": 30.11,
+   "t1": 40.95
+  }
+ ],
+ "end": {
+  "text": "6 hours for a game. And for Him?",
+  "gold": "Tonight at 11: controller off. Alarm set for Fajr.",
+  "t0": 66.28,
+  "goldT0": 67.88,
+  "t1": 75.46
+ },
+ "segments": [
+  {
+   "scene": "gaming",
+   "dur": 29.81,
+   "opts": {
+    "clock": "05:58"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.64
+  },
+  {
+   "scene": "wudu",
+   "dur": 11.18,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "mosque_ext",
+   "dur": 13.25,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.98
+  }
+ ],
+ "captions": [
+  [
+   7.13,
+   12.8,
+   "5:58 a.m. Your eyes burn. “One more round.”"
+  ],
+  [
+   12.9,
+   18.4,
+   "Your phone lights up: “Fajr, 6:04.” You flip it over."
+  ],
+  [
+   18.5,
+   24.75,
+   "Then the screen freezes. In the black glass: your own tired face."
+  ],
+  [
+   24.85,
+   29.41,
+   "Six hours for a game that won’t remember you tomorrow."
+  ],
+  [
+   41.85,
+   47.79,
+   "6:21. You stand up. Cold water on tired hands."
+  ],
+  [
+   47.89,
+   52.23,
+   "Fajr isn’t over yet. Neither are you."
+  ],
+  [
+   53.03,
+   59.25,
+   "6:30. The street is empty. The door is still open."
+  ],
+  [
+   59.35,
+   65.48,
+   "Two rak’ahs. Your knees shake. Your heart is finally awake."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "PLAYTIME TONIGHT",
+   "time": "6:12",
+   "sub": "FOR ALLAH: 0 MIN",
+   "t0": 7.13,
+   "t1": 29.41,
+   "box": true
+  },
+  {
+   "label": "FAJR",
+   "time": "2 RAK’AHS",
+   "sub": "TONIGHT: OFF AT 23:00",
+   "t0": 53.03,
+   "t1": 65.48,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Allah.",
+  "awake."
+ ],
+ "post": {
+  "caption": "6 hours to reach Level 47. Not one rak’ah for Allah. 🤍\n\n5:58 a.m. Your phone lights up: “Fajr, 6:04.” You flip it over. Then the screen freezes — and in the black glass you see your own tired face. Six hours for a game that won’t remember you tomorrow.\n\nFajr isn’t over yet. Neither are you.\n\n“Indeed, Allah loves those who are constantly repentant.” (2:222)\n\nTonight at 11: controller off. Alarm set for Fajr.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #fajr #gaming #tawbah #salah",
+  "youtube_title": "6 hours of gaming. 0 rak’ahs for Allah. 🤍 #islam #fajr"
+ }
+}

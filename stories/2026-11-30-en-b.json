@@ -1,0 +1,141 @@
+{
+ "id": "2026-11-30-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "38 searches on Google today. 0 questions to Allah.",
+  "gold": [
+   "38",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 5.71
+ },
+ "verses": [
+  {
+   "text": "“Call upon Me; I will respond to you.”",
+   "ref": "Surah Ghafir — 40:60",
+   "t0": 34.81,
+   "t1": 45.31
+  }
+ ],
+ "end": {
+  "text": "38 questions for Google. And for Him?",
+  "gold": "Before Maghrib today: raise your hands. Ask Him first.",
+  "t0": 62.94,
+  "goldT0": 64.54,
+  "t1": 70.34
+ },
+ "segments": [
+  {
+   "scene": "classroom",
+   "dur": 21.09,
+   "opts": {
+    "clock": "10:52",
+    "fast": true,
+    "lookUp": 0.55
+   }
+  },
+  {
+   "scene": "farm",
+   "dur": 13.42,
+   "opts": {
+    "time": "dawn",
+    "gate": 0.4
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.3
+  },
+  {
+   "scene": "library",
+   "dur": 16.73,
+   "opts": {
+    "time": "evening",
+    "turn": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "captions": [
+  [
+   5.81,
+   12.62,
+   "10:52. Exam hall. Your pen stops in the middle of a word."
+  ],
+  [
+   12.72,
+   17.02,
+   "Last night you googled it: “how to stop panicking.”"
+  ],
+  [
+   17.12,
+   20.69,
+   "The clock runs. Your mind is a blank page."
+  ],
+  [
+   21.49,
+   26.23,
+   "Then you remember last summer. Grandpa’s farm, 5:40 a.m."
+  ],
+  [
+   26.33,
+   30.51,
+   "Before you opened the gate, he made you raise your hands."
+  ],
+  [
+   30.61,
+   34.11,
+   "“Ask Him first, son. Then open the gate.”"
+  ],
+  [
+   46.21,
+   50.34,
+   "That evening, before the next exam, you close the laptop."
+  ],
+  [
+   50.44,
+   56.68,
+   "No search bar. Just two open hands: “Ya Allah, help me.”"
+  ],
+  [
+   56.78,
+   62.14,
+   "Then you open the book. Your heart is quieter than your fear."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "SEARCHES TODAY",
+   "time": "38",
+   "sub": "DU’A: 0",
+   "t0": 5.81,
+   "t1": 20.69,
+   "box": true
+  },
+  {
+   "label": "BEFORE STUDYING",
+   "time": "2 MIN",
+   "sub": "DU’A FIRST",
+   "t0": 46.21,
+   "t1": 62.14,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Allah.",
+  "gate.",
+  "me.”",
+  "Allah,"
+ ],
+ "post": {
+  "caption": "38 searches on Google today. 0 questions to Allah. 🤍\n\nExam hall, 10:52. Your mind is a blank page. Then you remember Grandpa’s farm at dawn: before you opened the gate, he made you raise your hands. “Ask Him first, son.”\n\n“Call upon Me; I will respond to you.” (40:60)\n\nBefore Maghrib today: raise your hands. Ask Him first.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #exams #student #tawakkul",
+  "youtube_title": "38 Google searches. 0 du’as. Ask Him first 🤍 #islam #dua"
+ }
+}
