@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-01-a",
+ "segments": [
+  {
+   "scene": "gaming",
+   "dur": 24.8,
+   "opts": {
+    "clock": "02:37"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 12.51
+  },
+  {
+   "scene": "wudu",
+   "dur": 15.9,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 6.24
+  }
+ ],
+ "captions": [
+  [
+   6.02,
+   11.05,
+   "Une partie. Puis une autre. Puis dix."
+  ],
+  [
+   11.15,
+   15.69,
+   "La canette est tiède. Tes yeux brûlent."
+  ],
+  [
+   15.79,
+   19.04,
+   "Pendant le chargement, l’écran devient noir."
+  ],
+  [
+   19.14,
+   24.4,
+   "Et dans le noir, tu vois ton visage. Fatigué."
+  ],
+  [
+   37.56,
+   41.82,
+   "Tu poses la manette. L’eau froide sur tes mains."
+  ],
+  [
+   41.92,
+   46.85,
+   "2 h 51. Quatre rakʿas. Isha, enfin."
+  ],
+  [
+   46.95,
+   52.76,
+   "Ton front sur le tapis. Le silence. Et tu respires."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "TEMPS DE JEU",
+   "time": "5H10",
+   "sub": "ISHA : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 24.65
+  },
+  {
+   "label": "ISHA",
+   "time": "02:51",
+   "sub": "PRIÉE",
+   "box": true,
+   "t0": 37.36,
+   "t1": 52.91
+  }
+ ],
+ "verses": [
+  {
+   "t0": 25.1,
+   "t1": 36.91,
+   "text": "« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. »",
+   "ref": "Sourate Adh-Dhâriyât — 51:17-18"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.92,
+  "text": "2 h 37. Manette en main. Isha : pas priée.",
+  "gold": [
+   "2",
+   "37.",
+   "Isha",
+   "priée."
+  ]
+ },
+ "end": {
+  "text": "2 h 37 sur ta manette. Et ta prière ?",
+  "gold": "Ce soir, Isha d’abord. La manette après.",
+  "t0": 53.41,
+  "goldT0": 54.71,
+  "t1": 59.25
+ },
+ "goldWords": [
+  "isha,",
+  "visage.",
+  "tapis."
+ ],
+ "post": {
+  "caption": "2 h 37. Manette en main. Isha : pas priée. 🤍\n\n« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. » (51:17-18)\n\nLe jeu peut attendre cinq minutes. Ta prière, elle, t’attend depuis des heures. Ce soir, Isha d’abord. La manette après.",
+  "hashtags": "#rappel #islam #rappelislamique #isha #priere #salat #muslim #gaming",
+  "youtube_title": "2 h 37. Manette en main. Isha : pas priée. 🤍 #rappel #islam #priere"
+ },
+ "hookBox": true,
+ "capBox": true
+}

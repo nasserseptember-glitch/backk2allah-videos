@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-01-c",
+ "segments": [
+  {
+   "scene": "gas_station",
+   "dur": 25.55,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 10.7
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 15.01,
+   "opts": {
+    "night": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.66
+  }
+ ],
+ "captions": [
+  [
+   6.26,
+   12.02,
+   "22 h 08. La pompe tourne. Le haut-parleur aussi."
+  ],
+  [
+   12.12,
+   14.84,
+   "« Tu sais ce qu’il a fait, Karim ? » Et tu ris."
+  ],
+  [
+   14.94,
+   20.71,
+   "30 €. 40 €. Les mots coulent plus vite que l’essence."
+  ],
+  [
+   20.81,
+   25.15,
+   "Un message de Karim. « Mon père est malade. Fais une dua pour lui. »"
+  ],
+  [
+   36.5,
+   41.71,
+   "Après Isha, tu le vois. Karim, au premier rang."
+  ],
+  [
+   41.81,
+   45.94,
+   "Tu poses la main sur son épaule. Il sourit."
+  ],
+  [
+   46.04,
+   50.81,
+   "Et dans ta sajda, ton premier mot, c’est son nom."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "À PARLER DE LUI",
+   "time": "42 MIN",
+   "sub": "DUA POUR LUI : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 25.4
+  },
+  {
+   "label": "DUA POUR KARIM",
+   "time": "1 MIN",
+   "sub": "EN SECRET",
+   "box": true,
+   "t0": 36.3,
+   "t1": 50.96
+  }
+ ],
+ "verses": [
+  {
+   "t0": 25.85,
+   "t1": 35.85,
+   "text": "« Nous sommes plus près de lui que sa veine jugulaire. »",
+   "ref": "Sourate Qâf — 50:16"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.16,
+  "text": "42 minutes à parler de Karim. Allah écoutait.",
+  "gold": [
+   "42",
+   "minutes",
+   "Allah"
+  ]
+ },
+ "end": {
+  "text": "42 minutes sur lui. Et pour lui ?",
+  "gold": "Ce soir : une minute de dua pour celui dont tu as parlé.",
+  "t0": 51.46,
+  "goldT0": 52.76,
+  "t1": 58.72
+ },
+ "goldWords": [
+  "karim.",
+  "nom.",
+  "sajda,"
+ ],
+ "post": {
+  "caption": "42 minutes à parler de Karim. Allah écoutait. 🤍\n\n« Nous sommes plus près de lui que sa veine jugulaire. » (50:16)\n\nChaque mot sur ton frère, Allah l’entend. Transforme la médisance en dua. Ce soir : une minute de dua pour celui dont tu as parlé.",
+  "hashtags": "#rappel #islam #rappelislamique #medisance #dua #fraternite #muslim #langue",
+  "youtube_title": "42 minutes à parler de Karim. Allah écoutait. 🤍 #rappel #islam #dua"
+ },
+ "hookBox": true,
+ "capBox": true
+}

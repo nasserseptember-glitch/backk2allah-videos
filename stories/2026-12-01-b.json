@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-01-b",
+ "segments": [
+  {
+   "scene": "train",
+   "dur": 26.17,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 10.7
+  },
+  {
+   "scene": "farm",
+   "dur": 14.68,
+   "opts": {
+    "time": "dawn",
+    "gate": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.05
+  }
+ ],
+ "captions": [
+  [
+   5.32,
+   11.25,
+   "8 h 05. Métro. Tu scrolles sans rien voir."
+  ],
+  [
+   11.35,
+   14.59,
+   "Un message de ton père. Comme chaque matin."
+  ],
+  [
+   14.69,
+   17.29,
+   "« J’ai prié pour toi à Fajr, mon fils. »"
+  ],
+  [
+   17.39,
+   21.39,
+   "Vu. Pas de réponse. Depuis quatre mois."
+  ],
+  [
+   21.49,
+   25.77,
+   "Lui n’a pas oublié un seul jour. Et toi ?"
+  ],
+  [
+   37.12,
+   41.74,
+   "Samedi, 6 h 40. Deux heures de route."
+  ],
+  [
+   41.84,
+   46.06,
+   "Tu pousses la barrière. Il est là, avec ses brebis."
+  ],
+  [
+   46.16,
+   51.1,
+   "Tu le serres fort. Et ce soir, tu lèves les mains pour lui."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "SES DUAS POUR TOI",
+   "time": "24 ANS",
+   "sub": "POUR LUI : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 26.02
+  },
+  {
+   "label": "TES DUAS POUR LUI",
+   "time": "1",
+   "sub": "DEMAIN, 2",
+   "box": true,
+   "t0": 36.92,
+   "t1": 51.25
+  }
+ ],
+ "verses": [
+  {
+   "t0": 26.47,
+   "t1": 36.47,
+   "text": "« Je suis tout proche : Je réponds à l'appel de celui qui Me prie quand il Me prie. »",
+   "ref": "Sourate Al-Baqara — 2:186"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.22,
+  "text": "24 ans que ton père prie pour toi. Et toi, pour lui ?",
+  "gold": [
+   "24",
+   "ans",
+   "lui"
+  ]
+ },
+ "end": {
+  "text": "24 ans de duas pour toi. Et toi ?",
+  "gold": "Ce soir, après Isha : une dua pour ton père. Puis appelle-le.",
+  "t0": 51.75,
+  "goldT0": 53.05,
+  "t1": 60.4
+ },
+ "goldWords": [
+  "fajr,",
+  "brebis.",
+  "lui."
+ ],
+ "post": {
+  "caption": "24 ans que ton père prie pour toi. Et toi, pour lui ? 🤍\n\n« Je suis tout proche : Je réponds à l'appel de celui qui Me prie quand il Me prie. » (2:186)\n\nIl n’a jamais oublié ta dua. Ce soir, après Isha : une dua pour ton père. Puis appelle-le.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #parents #pere #muslim #famille",
+  "youtube_title": "24 ans que ton père prie pour toi. Et toi, pour lui ? 🤍 #rappel #islam #dua"
+ },
+ "hookBox": true,
+ "capBox": true
+}
