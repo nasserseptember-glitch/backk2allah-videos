@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-01-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "37 boxes packed. You’ll leave with none of them.",
+  "gold": [
+   "37",
+   "none"
+  ],
+  "t0": 0.3,
+  "t1": 6.46
+ },
+ "verses": [
+  {
+   "text": "“Every soul will taste death.”",
+   "ref": "Surah Al-Imran — 3:185",
+   "t0": 35.02,
+   "t1": 45.52
+  }
+ ],
+ "end": {
+  "text": "37 boxes for this flat. And for the next life?",
+  "gold": "This morning: fill one bag for someone in need. Give it today.",
+  "t0": 59.24,
+  "goldT0": 60.84,
+  "t1": 68.47
+ },
+ "segments": [
+  {
+   "scene": "moving",
+   "dur": 34.72,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.3
+  },
+  {
+   "scene": "courtyard",
+   "dur": 12.92,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.93
+  }
+ ],
+ "captions": [
+  [
+   6.56,
+   13.55,
+   "9:40 a.m. Tape in your hand. Box 37."
+  ],
+  [
+   13.65,
+   19.04,
+   "Shoes you never wore. Chargers for phones you lost."
+  ],
+  [
+   19.14,
+   25.35,
+   "On the wall, a pale square where a frame used to hang."
+  ],
+  [
+   25.45,
+   30.6,
+   "Twelve years here. It all fits in one van."
+  ],
+  [
+   30.7,
+   34.32,
+   "One day, you won’t even need the van."
+  ],
+  [
+   46.52,
+   50.17,
+   "One box doesn’t go to the new flat."
+  ],
+  [
+   50.27,
+   55.04,
+   "Winter coats, still warm. For whoever needs them."
+  ],
+  [
+   55.14,
+   58.54,
+   "The first box you send ahead."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "BOXES PACKED",
+   "time": "37",
+   "sub": "SENT AHEAD: 0",
+   "t0": 6.56,
+   "t1": 34.32,
+   "box": true
+  },
+  {
+   "label": "SENT AHEAD",
+   "time": "1 BOX",
+   "sub": "FOR THE NEXT LIFE",
+   "t0": 46.52,
+   "t1": 58.54,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "van.",
+  "ahead."
+ ],
+ "post": {
+  "caption": "37 boxes packed. You’ll leave with none of them. 📦🤍\n\n9:40 a.m. Tape in your hand. Box 37. Shoes you never wore, chargers for phones you lost, a pale square on the wall where a frame used to hang. Twelve years — and it all fits in one van. One day, you won’t even need the van.\n\n“Every soul will taste death.” (3:185)\n\nSo one box doesn’t go to the new flat. Winter coats, still warm, for whoever needs them. The first box you send ahead.\n\nThis morning: fill one bag for someone in need. Give it today.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #sadaqah #charity #akhirah #dunya",
+  "youtube_title": "37 boxes packed. You’ll take none of them with you. 🤍 #islam #sadaqah"
+ }
+}

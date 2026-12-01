@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-01-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "Her prayer mat: 60 years old. Yours: still in plastic.",
+  "gold": [
+   "60",
+   "plastic."
+  ],
+  "t0": 0.3,
+  "t1": 6.64
+ },
+ "verses": [
+  {
+   "text": "“Allah does not charge a soul except [with that within] its capacity.”",
+   "ref": "Surah Al-Baqarah — 2:286",
+   "t0": 33.83,
+   "t1": 44.74
+  }
+ ],
+ "end": {
+  "text": "60 years on her mat. And yours?",
+  "gold": "Today at Maghrib: open the plastic. Pray on your mat.",
+  "t0": 62.11,
+  "goldT0": 63.71,
+  "t1": 70.11
+ },
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 6.84
+  },
+  {
+   "scene": "attic",
+   "dur": 26.69,
+   "opts": {
+    "open": 0.2
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.71
+  },
+  {
+   "scene": "wudu",
+   "dur": 7.67,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "balcony",
+   "dur": 8.9,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.7
+  }
+ ],
+ "captions": [
+  [
+   7.24,
+   12.69,
+   "3:40 p.m. The attic. Dust floating in the light."
+  ],
+  [
+   12.79,
+   17.79,
+   "Grandma’s chest. Her tasbih. Her folded mat."
+  ],
+  [
+   17.89,
+   23.33,
+   "Two worn patches where her knees were. One for her forehead."
+  ],
+  [
+   23.43,
+   28.68,
+   "Five times a day. Sixty years. Even when her back hurt."
+  ],
+  [
+   28.78,
+   33.13,
+   "Downstairs, your mat. Still in its plastic since Eid."
+  ],
+  [
+   45.74,
+   52.51,
+   "4:38 p.m. Cold water. Your hands remember slowly."
+  ],
+  [
+   53.01,
+   57.62,
+   "You tear the plastic. Unroll it. Face the qibla."
+  ],
+  [
+   57.72,
+   61.41,
+   "The first worn patch starts today."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "HER MAT",
+   "time": "60 YEARS",
+   "sub": "YOURS: 0 PRAYERS",
+   "t0": 7.24,
+   "t1": 33.13,
+   "box": true
+  },
+  {
+   "label": "YOUR MAT",
+   "time": "1 PRAYER",
+   "sub": "MAGHRIB, TODAY",
+   "t0": 53.01,
+   "t1": 61.41,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "today."
+ ],
+ "post": {
+  "caption": "Her prayer mat: 60 years old. Yours: still in plastic. 🤍\n\n3:40 p.m. The attic. Grandma’s chest — her tasbih, her folded mat. Two worn patches where her knees were, one for her forehead. Five times a day, sixty years, even when her back hurt. Downstairs, your mat is still in its plastic since Eid.\n\n“Allah does not charge a soul except [with that within] its capacity.” (2:286)\n\nCold water. You tear the plastic, unroll it, face the qibla. The first worn patch starts today.\n\nToday at Maghrib: open the plastic. Pray on your mat.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #prayer #maghrib #grandma",
+  "youtube_title": "Her prayer mat: 60 years. Yours: still in plastic. 🤍 #islam #salah"
+ }
+}

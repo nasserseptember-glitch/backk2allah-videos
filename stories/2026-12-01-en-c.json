@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-01-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "text": "312 podcast episodes in the car. Not one surah.",
+  "gold": [
+   "312",
+   "surah."
+  ],
+  "t0": 0.3,
+  "t1": 7.75
+ },
+ "verses": [
+  {
+   "text": "“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].”",
+   "ref": "Surah Ad-Duha — 93:3",
+   "t0": 43.1,
+   "t1": 54.46
+  }
+ ],
+ "end": {
+  "text": "312 episodes for the road. And for your heart?",
+  "gold": "Tonight, on the drive home: ten minutes of Qur’an first.",
+  "t0": 73.49,
+  "goldT0": 75.09,
+  "t1": 81.81
+ },
+ "segments": [
+  {
+   "scene": "highway",
+   "dur": 27.85,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "gas_station",
+   "dur": 14.95,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 12.16
+  },
+  {
+   "scene": "highway",
+   "dur": 18.23,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.02
+  }
+ ],
+ "captions": [
+  [
+   7.85,
+   15.57,
+   "7:12 a.m. The E40. A truck ahead. A voice in your ear."
+  ],
+  [
+   15.67,
+   21.62,
+   "“10 habits of successful people.” Episode 312."
+  ],
+  [
+   21.72,
+   27.45,
+   "45 minutes there. 45 back. Every day."
+  ],
+  [
+   27.95,
+   35.7,
+   "6:47 p.m. The pump counts. You fill the tank every Monday."
+  ],
+  [
+   35.8,
+   42.4,
+   "Your phone: “Resume Surah Al-Kahf — paused 214 days ago.”"
+  ],
+  [
+   55.46,
+   60.02,
+   "Next morning. Same road. Same truck."
+  ],
+  [
+   60.12,
+   67.26,
+   "A different voice. Surah Ad-Duha. Your grip on the wheel softens."
+  ],
+  [
+   67.36,
+   72.79,
+   "Ten minutes. The rest of the road feels lighter."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "PODCASTS THIS YEAR",
+   "time": "312",
+   "sub": "QUR’AN: 0 MIN",
+   "t0": 7.85,
+   "t1": 27.45,
+   "box": true
+  },
+  {
+   "label": "THIS MORNING",
+   "time": "10 MIN",
+   "sub": "QUR’AN FIRST",
+   "t0": 55.46,
+   "t1": 72.79,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Ad-Duha.",
+  "lighter."
+ ],
+ "post": {
+  "caption": "312 podcast episodes in the car. Not one surah. 🚗🤍\n\n7:12 a.m. The E40. A truck ahead, a voice in your ear: “10 habits of successful people.” 45 minutes there, 45 back, every day. Then at the pump, your phone: “Resume Surah Al-Kahf — paused 214 days ago.”\n\n“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].” (93:3)\n\nNext morning. Same road, same truck — a different voice. Ten minutes, and the rest of the road feels lighter.\n\nTonight, on the drive home: ten minutes of Qur’an first.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #commute #podcast #qurantime #surahduha",
+  "youtube_title": "312 podcasts in the car. Not one surah. 🤍 #islam #quran"
+ }
+}
