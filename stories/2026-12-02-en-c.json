@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-02-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   7.75,
+   14.38,
+   "11:41 p.m. Third lost match. Your hands are shaking."
+  ],
+  [
+   14.48,
+   18.08,
+   "A knock. “Habibi, your dinner’s getting cold.”"
+  ],
+  [
+   18.18,
+   23.69,
+   "You shout. Louder than you meant. The door closes softly."
+  ],
+  [
+   23.79,
+   28.53,
+   "Then silence. Only the hum of the console."
+  ],
+  [
+   28.63,
+   34.7,
+   "20 minutes later, outside your door: a plate. Still warm."
+  ],
+  [
+   44.52,
+   49.34,
+   "Midnight. The kitchen light is on. She’s still washing up."
+  ],
+  [
+   49.44,
+   53.06,
+   "You take the sponge from her hands. “Sorry, Mum.”"
+  ],
+  [
+   53.16,
+   57.31,
+   "She says nothing. She just squeezes your hand."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gaming",
+   "dur": 35.1,
+   "opts": {
+    "clock": "23:41"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.12
+  },
+  {
+   "scene": "kitchen",
+   "dur": 13.49,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.52
+  }
+ ],
+ "verses": [
+  {
+   "text": "“Indeed, Allah is with the patient.”",
+   "ref": "Surah Al-Baqarah — 2:153",
+   "t0": 35.5,
+   "t1": 43.92
+  }
+ ],
+ "hook": {
+  "text": "3 lost matches. 4 shouts at Mum. 0 “A‘udhu billah.”",
+  "gold": [
+   "4",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 7.65
+ },
+ "end": {
+  "text": "4 shouts. And how many sorries?",
+  "gold": "Tonight, before Isha: say sorry to her. Out loud.",
+  "t0": 58.01,
+  "goldT0": 59.61,
+  "t1": 66.93
+ },
+ "hud": [
+  {
+   "label": "SHOUTS AT MUM",
+   "time": "4",
+   "sub": "A‘UDHU BILLAH: 0",
+   "t0": 7.75,
+   "t1": 34.7,
+   "box": true
+  },
+  {
+   "label": "SORRY, MUM",
+   "time": "1",
+   "sub": "MIDNIGHT · THE KITCHEN",
+   "t0": 49.44,
+   "t1": 57.31,
+   "box": true
+  }
+ ],
+ "post": {
+  "caption": "3 lost matches. 4 shouts at Mum. 0 “A‘udhu billah.” 🤍\n\n11:41 p.m. Third lost match, hands shaking. A knock: “Habibi, your dinner’s getting cold.” You shout — louder than you meant. The door closes softly. 20 minutes later, outside your door: a plate. Still warm.\n\n“Indeed, Allah is with the patient.” (2:153)\n\nMidnight. She’s still washing up. You take the sponge from her hands. “Sorry, Mum.” She says nothing. She just squeezes your hand.\n\nTonight, before Isha: say sorry to her. Out loud.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #anger #patience #sabr #mother #parents",
+  "youtube_title": "3 lost matches. 4 shouts at Mum. 0 A‘udhu billah. 🤍 #islam #sabr"
+ },
+ "goldWords": [
+  "“Sorry,",
+  "Mum.”"
+ ]
+}

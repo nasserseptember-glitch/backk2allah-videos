@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-02-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   7.02,
+   12.97,
+   "Saturday, 8:15 a.m. The garden. You check every leaf."
+  ],
+  [
+   13.07,
+   18.34,
+   "Next plot over, old Hajj Idris. Hoeing since Fajr."
+  ],
+  [
+   18.44,
+   23.02,
+   "With every stroke, his lips move. “Astaghfirullah.”"
+  ],
+  [
+   23.12,
+   28.57,
+   "You ask him why. He smiles: “Hearts get dry too, son.”"
+  ],
+  [
+   28.67,
+   32.25,
+   "Yours hasn’t had a single drop in months."
+  ],
+  [
+   49.28,
+   54.59,
+   "4:30 p.m. The river path. Your tasbih in your pocket."
+  ],
+  [
+   54.69,
+   60.01,
+   "One “Astaghfirullah” with every step. The first ones feel heavy."
+  ],
+  [
+   60.11,
+   64.15,
+   "By the bridge: one hundred. Something in you softens."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "garden",
+   "dur": 32.65,
+   "opts": {
+    "plant": 0.45
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 16.33
+  },
+  {
+   "scene": "river",
+   "dur": 15.57,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.86
+  }
+ ],
+ "verses": [
+  {
+   "text": "“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.”",
+   "ref": "Surah Nuh — 71:10-11",
+   "t0": 33.05,
+   "t1": 48.68
+  }
+ ],
+ "hook": {
+  "text": "Your tomatoes got water 7 times. Your heart? 0 istighfar.",
+  "gold": [
+   "7",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 6.92
+ },
+ "end": {
+  "text": "7 waterings this week. And your heart?",
+  "gold": "100 × “Astaghfirullah.” Before Maghrib today.",
+  "t0": 64.85,
+  "goldT0": 66.45,
+  "t1": 72.11
+ },
+ "hud": [
+  {
+   "label": "WATERED THIS WEEK",
+   "time": "7×",
+   "sub": "ISTIGHFAR: 0",
+   "t0": 7.02,
+   "t1": 32.25,
+   "box": true
+  },
+  {
+   "label": "ISTIGHFAR TODAY",
+   "time": "100",
+   "sub": "BEFORE MAGHRIB",
+   "t0": 54.69,
+   "t1": 64.15,
+   "box": true
+  }
+ ],
+ "post": {
+  "caption": "Your tomatoes got water 7 times this week. Your heart? 0 istighfar. 🌱\n\nSaturday, 8:15 a.m. You check every leaf. Next plot over, old Hajj Idris has been hoeing since Fajr — and with every stroke, his lips move: “Astaghfirullah.” You ask him why. He smiles: “Hearts get dry too, son.”\n\n“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.” (71:10-11)\n\n4:30 p.m., the river path. One “Astaghfirullah” with every step. By the bridge: one hundred. Something in you softens.\n\n100 × “Astaghfirullah.” Before Maghrib today.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #istighfar #astaghfirullah #dhikr #tawbah",
+  "youtube_title": "7 waterings for your tomatoes. 0 istighfar for your heart. 🌱 #islam"
+ },
+ "goldWords": [
+  "softens."
+ ]
+}

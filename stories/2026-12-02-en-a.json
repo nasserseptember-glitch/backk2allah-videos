@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-02-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   6.69,
+   12.5,
+   "11:08 p.m. Pump 4. Rain drumming on the roof."
+  ],
+  [
+   12.6,
+   17.13,
+   "Your phone lights up. “Mum.” You let it ring."
+  ],
+  [
+   17.23,
+   22.59,
+   "€71 for the tank. Not two minutes for her."
+  ],
+  [
+   22.69,
+   28.33,
+   "Then the voicemail. Her voice, smaller than you remember."
+  ],
+  [
+   28.43,
+   32.88,
+   "“Nothing urgent, habibi. I just wanted to hear your voice.”"
+  ],
+  [
+   48.94,
+   55.11,
+   "Saturday, 7:10 a.m. Her farm. Mist over the field."
+  ],
+  [
+   55.21,
+   60.43,
+   "You push the gate. No phone call this time. You came."
+  ],
+  [
+   60.53,
+   64.53,
+   "She’ll pretend she isn’t crying. Let her."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gas_station",
+   "dur": 33.28
+  },
+  {
+   "scene": "black",
+   "dur": 15.36
+  },
+  {
+   "scene": "farm",
+   "dur": 16.29,
+   "opts": {
+    "time": "dawn",
+    "gate": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.16
+  }
+ ],
+ "verses": [
+  {
+   "text": "“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.”",
+   "ref": "Surah Al-Baqarah — 2:186",
+   "t0": 33.68,
+   "t1": 48.34
+  }
+ ],
+ "hook": {
+  "text": "Mum called 3 times. The adhan, 5. You answered none.",
+  "gold": [
+   "3",
+   "5.",
+   "none."
+  ],
+  "t0": 0.3,
+  "t1": 6.59
+ },
+ "end": {
+  "text": "3 calls this week. How many did you answer?",
+  "gold": "Call her back this morning. Then answer Dhuhr on time.",
+  "t0": 65.23,
+  "goldT0": 66.83,
+  "t1": 72.79
+ },
+ "hud": [
+  {
+   "label": "MISSED CALLS · MUM",
+   "time": "3",
+   "sub": "PRAYERS ANSWERED TODAY: 0",
+   "t0": 6.69,
+   "t1": 32.88,
+   "box": true
+  },
+  {
+   "label": "CALLS ANSWERED",
+   "time": "1",
+   "sub": "IN PERSON · 7:10 A.M.",
+   "t0": 55.21,
+   "t1": 64.53,
+   "box": true
+  }
+ ],
+ "post": {
+  "caption": "Mum called 3 times. The adhan, 5. You answered none. 🤍\n\n11:08 p.m., pump 4, rain on the roof. Your phone lights up — “Mum.” You let it ring. €71 for the tank, not two minutes for her. Then the voicemail: “Nothing urgent, habibi. I just wanted to hear your voice.”\n\n“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.” (2:186)\n\nAllah never lets your call ring out. Saturday, 7:10 a.m., you push her gate. No phone call this time. You came.\n\nCall her back this morning. Then answer Dhuhr on time.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #mother #parents #salah #dua",
+  "youtube_title": "Mum called 3 times. You answered none. 🤍 #islam #parents"
+ },
+ "goldWords": [
+  "came."
+ ]
+}
