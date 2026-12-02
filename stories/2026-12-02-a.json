@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-02-a",
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 2.6
+  },
+  {
+   "scene": "highway",
+   "dur": 24.83,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "courtyard",
+   "dur": 14.3,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.72
+  }
+ ],
+ "captions": [
+  [
+   5.3,
+   10.63,
+   "Un camion devant toi. Puis un bouchon. Puis un autre."
+  ],
+  [
+   10.73,
+   14.39,
+   "Ta main frappe le volant. Ta mâchoire se serre."
+  ],
+  [
+   14.49,
+   18.3,
+   "Le café a coulé sur ta chemise. Tu insultes la route."
+  ],
+  [
+   18.4,
+   23.69,
+   "Puis le soleil se lève sur l’autoroute. Rouge. Immense."
+  ],
+  [
+   23.79,
+   26.98,
+   "Et tu n’as même pas dit « bismillah » en partant."
+  ],
+  [
+   38.23,
+   42.21,
+   "13 h 05. La cour de la mosquée, près du bureau."
+  ],
+  [
+   42.31,
+   47.14,
+   "L’eau froide sur ton visage. La colère s’en va."
+  ],
+  [
+   47.24,
+   51.78,
+   "Quatre rakʿas. Et, pour une fois, tu prends ton temps."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "COUPS DE KLAXON",
+   "time": "4",
+   "sub": "BISMILLAH : 0",
+   "t0": 2.8,
+   "t1": 27.18,
+   "box": true
+  },
+  {
+   "label": "DHUHR",
+   "time": "13:05",
+   "sub": "SANS SE PRESSER",
+   "t0": 38.13,
+   "t1": 51.98,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 27.73,
+   "t1": 35.43,
+   "text": "« La Salât préserve de la turpitude et du blâmable. »",
+   "ref": "Sourate Al-ʿAnkabût — 29:45"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.2,
+  "text": "4 coups de klaxon avant 8 h. Pas un « bismillah ».",
+  "gold": [
+   "4",
+   "klaxon",
+   "8",
+   "bismillah"
+  ]
+ },
+ "end": {
+  "text": "4 coups de klaxon. Et pour Allah, un seul mot ?",
+  "gold": "Demain, avant de démarrer : bismillah. Et respire.",
+  "t0": 52.48,
+  "goldT0": 53.78,
+  "t1": 60.54
+ },
+ "goldWords": [
+  "volant.",
+  "immense.",
+  "visage.",
+  "temps."
+ ],
+ "post": {
+  "caption": "4 coups de klaxon avant 8 h. Pas un « bismillah ». 🤍\n\n« La Salât préserve de la turpitude et du blâmable. » (29:45)\n\nLa route t’énerve, la journée t’avale… et Allah t’attend à Dhuhr, au calme. Demain, avant de démarrer : bismillah. Et respire.",
+  "hashtags": "#rappel #islam #rappelislamique #bismillah #salat #patience #muslim #colere",
+  "youtube_title": "4 coups de klaxon avant 8 h. Pas un « bismillah ». 🤍 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

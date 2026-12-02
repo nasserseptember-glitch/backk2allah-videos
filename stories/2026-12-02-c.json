@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-02-c",
+ "segments": [
+  {
+   "scene": "office",
+   "dur": 25.69,
+   "opts": {
+    "screen": "mail"
+   }
+  },
+  {
+   "scene": "farm",
+   "dur": 17.97,
+   "opts": {
+    "time": "dawn",
+    "gate": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "black",
+   "dur": 7.95
+  }
+ ],
+ "captions": [
+  [
+   6.09,
+   12.2,
+   "23 h 40. Un mail. Puis un tableau. Puis cent."
+  ],
+  [
+   12.3,
+   15.4,
+   "Ton café est froid depuis 21 h."
+  ],
+  [
+   15.5,
+   22.56,
+   "Tes yeux piquent. Ta tête est pleine. Ton cœur, vide."
+  ],
+  [
+   22.66,
+   25.34,
+   "Tu ne te souviens plus de la couleur du ciel."
+  ],
+  [
+   25.99,
+   32.2,
+   "Samedi, 7 h 52. La ferme de ton oncle. Pas de réseau."
+  ],
+  [
+   32.3,
+   38.26,
+   "Tu pousses la barrière. La brume. Les moutons. Le silence."
+  ],
+  [
+   38.36,
+   43.21,
+   "Le soleil se lève. Tu murmures : « Subhan Allah. »"
+  ]
+ ],
+ "hud": [
+  {
+   "label": "TEMPS D’ÉCRAN AUJOURD’HUI",
+   "time": "9H04",
+   "sub": "SON CIEL : 0 MIN",
+   "t0": 0.2,
+   "t1": 25.54,
+   "box": true
+  },
+  {
+   "label": "SON CIEL, CE MATIN",
+   "time": "12 MIN",
+   "sub": "TÉLÉPHONE : DANS LA VOITURE",
+   "t0": 25.89,
+   "t1": 43.41,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 43.96,
+   "t1": 53.49,
+   "text": "« Ton Seigneur ne t'a ni abandonné, ni détesté. »",
+   "ref": "Sourate Ad-Duhâ — 93:3"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.99,
+  "text": "9 h d’écran par jour. 0 minute à regarder Son ciel.",
+  "gold": [
+   "9",
+   "0",
+   "minute",
+   "ciel."
+  ]
+ },
+ "end": {
+  "text": "9 h d’écran. Et pour Son ciel, 5 minutes ?",
+  "gold": "Demain, après Fajr, lève les yeux. Cinq minutes.",
+  "t0": 54.71,
+  "goldT0": 56.01,
+  "t1": 62.01
+ },
+ "goldWords": [
+  "vide.",
+  "ciel.",
+  "silence.",
+  "Allah."
+ ],
+ "post": {
+  "caption": "9 h d’écran par jour. 0 minute à regarder Son ciel. 🤍\n\n« Ton Seigneur ne t’a ni abandonné, ni détesté. » (93:3)\n\nIl ne t’a pas oublié. Tu as juste arrêté de lever les yeux. Demain, après Fajr, lève les yeux. Cinq minutes.",
+  "hashtags": "#rappel #islam #rappelislamique #tempsdecran #subhanallah #fajr #muslim #dunya",
+  "youtube_title": "9 h d’écran par jour. 0 minute à regarder Son ciel. 🤍 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

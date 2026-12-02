@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-02-b",
+ "segments": [
+  {
+   "scene": "kids_room",
+   "dur": 28.83,
+   "opts": {
+    "tuck": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "garden",
+   "dur": 12.6,
+   "opts": {
+    "plant": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 6.72
+  }
+ ],
+ "captions": [
+  [
+   4.73,
+   10.34,
+   "21 h 10. Tu bordes ton fils. Les étoiles tournent au plafond."
+  ],
+  [
+   10.44,
+   14.45,
+   "Ton téléphone vibre. Tu jettes un œil. Encore."
+  ],
+  [
+   14.55,
+   21.45,
+   "Il te regarde. Il copie tout. Ta voix. Ta façon de marcher."
+  ],
+  [
+   21.55,
+   25.59,
+   "Puis il demande : « Papa, pourquoi tu ne pries jamais ? »"
+  ],
+  [
+   25.69,
+   28.38,
+   "Tu ouvres la bouche. Rien ne sort."
+  ],
+  [
+   39.63,
+   43.28,
+   "Le lendemain, au jardin. Vous plantez ensemble."
+  ],
+  [
+   43.38,
+   47.37,
+   "Une petite graine. Il la tient comme un trésor."
+  ],
+  [
+   47.47,
+   51.48,
+   "À Dhuhr, tu poses ton tapis. Il pose le sien à côté."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "TON FILS T’A VU",
+   "time": "3 H",
+   "sub": "SUR TON TÉLÉPHONE · PRIER : 0",
+   "t0": 0.2,
+   "t1": 28.58,
+   "box": true
+  },
+  {
+   "label": "PRIÈRE À CÔTÉ DE LUI",
+   "time": "1",
+   "sub": "IL T’A COPIÉ",
+   "t0": 39.53,
+   "t1": 51.68,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 29.13,
+   "t1": 38.11,
+   "text": "« Allah n'impose à aucune âme une charge supérieure à sa capacité. »",
+   "ref": "Sourate Al-Baqara — 2:286"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.63,
+  "text": "Ton fils t’a vu scroller 3 h. Jamais prier.",
+  "gold": [
+   "3",
+   "h.",
+   "Jamais",
+   "prier."
+  ]
+ },
+ "end": {
+  "text": "Ton fils te copie. Que verra-t-il ce soir ?",
+  "gold": "Ce soir, prie Isha devant lui. Il te regarde.",
+  "t0": 52.18,
+  "goldT0": 53.48,
+  "t1": 58.25
+ },
+ "goldWords": [
+  "jamais",
+  "trésor.",
+  "tapis.",
+  "côté."
+ ],
+ "post": {
+  "caption": "Ton fils t’a vu scroller 3 h. Jamais prier. 🤍\n\n« Allah n’impose à aucune âme une charge supérieure à sa capacité. » (2:286)\n\nTu n’as pas besoin d’être parfait pour être un exemple. Juste de commencer. Ce soir, prie Isha devant lui. Il te regarde.",
+  "hashtags": "#rappel #islam #rappelislamique #parents #enfants #priere #salat #muslim",
+  "youtube_title": "Ton fils t’a vu scroller 3 h. Jamais prier. 🤍 #rappel #islam #parents"
+ },
+ "hookBox": true,
+ "capBox": true
+}
