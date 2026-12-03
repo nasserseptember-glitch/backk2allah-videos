@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-03-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   4.78,
+   11.53,
+   "7:20 p.m. Your new kitchen. You cook too much. On purpose."
+  ],
+  [
+   11.63,
+   14.52,
+   "Two plates. One wrapped in foil."
+  ],
+  [
+   14.92,
+   21.09,
+   "Sunday. Moving day. Flat 4B. The last box."
+  ],
+  [
+   21.19,
+   26.45,
+   "A knock. The old lady from 4A, a warm plate in her hands."
+  ],
+  [
+   26.55,
+   31.83,
+   "She knew your exams. Your cough last winter. Your night shifts."
+  ],
+  [
+   31.93,
+   34.63,
+   "“I made du’a for you every night, habibi.”"
+  ],
+  [
+   34.73,
+   40.27,
+   "Six years. Three metres apart. You never once asked her name."
+  ],
+  [
+   51.67,
+   56.4,
+   "Her name is Khadija. You finally asked, on the stairs."
+  ],
+  [
+   56.5,
+   61.42,
+   "So tonight, the second plate. Flat 3A. A knock."
+  ],
+  [
+   61.52,
+   64.83,
+   "“Salam. I’m your new neighbour. What’s your name?”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "kitchen",
+   "dur": 14.92,
+   "opts": {
+    "time": "night",
+    "mother": false
+   }
+  },
+  {
+   "scene": "moving",
+   "dur": 25.76
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "kitchen",
+   "dur": 13.55,
+   "opts": {
+    "time": "night",
+    "mother": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.79
+  }
+ ],
+ "verses": [
+  {
+   "t0": 41.07,
+   "t1": 51.27,
+   "text": "“So whoever does an atom's weight of good will see it.”",
+   "ref": "Surah Az-Zalzalah — 99:7"
+  }
+ ],
+ "hook": {
+  "text": "6 years next door. You never asked her name.",
+  "gold": [
+   "6",
+   "years",
+   "name."
+  ],
+  "t0": 0.3,
+  "t1": 4.68
+ },
+ "end": {
+  "text": "6 years next door. Do you know their name?",
+  "gold": "This evening: knock next door. Say salam. Ask their name.",
+  "t0": 65.43,
+  "goldT0": 66.83,
+  "t1": 72.62
+ },
+ "hud": [
+  {
+   "label": "YEARS NEXT DOOR",
+   "time": "6",
+   "sub": "HER NAME: ?",
+   "t0": 21.19,
+   "t1": 40.27,
+   "box": true
+  },
+  {
+   "label": "NEIGHBOURS YOU KNOW BY NAME",
+   "time": "1",
+   "sub": "KHADIJA · OLD FLAT 4A",
+   "t0": 51.67,
+   "t1": 61.42,
+   "box": true
+  }
+ ],
+ "post": {
+  "caption": "6 years next door. You never asked her name. 🤍\n\nMoving day, flat 4B, the last box. A knock — the old lady from 4A with a warm plate for the road. She knew your exams, your cough last winter, your night shifts. “I made du’a for you every night, habibi.” Six years, three metres apart, and you never once asked her name.\n\n“So whoever does an atom's weight of good will see it.” (99:7)\n\nA plate, a salam, a name. Small things are never small with Allah.\n\nThis evening: knock next door. Say salam. Ask their name.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #neighbours #kindness #sunnah #ummah",
+  "youtube_title": "6 years next door. You never asked her name. 🤍 #islam #neighbours"
+ },
+ "goldWords": [
+  "Khadija.",
+  "salam."
+ ]
+}
