@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-03-c",
+ "segments": [
+  {
+   "scene": "gas_station",
+   "dur": 25.29,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 10.4
+  },
+  {
+   "scene": "study",
+   "dur": 16.0,
+   "opts": {
+    "reach": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 6.82
+  }
+ ],
+ "captions": [
+  [
+   4.85,
+   10.21,
+   "18 h 41. La pluie tape sur l’auvent. Le compteur tourne."
+  ],
+  [
+   10.29,
+   15.07,
+   "20 €. 40 €. 61 €. Sans hésiter."
+  ],
+  [
+   15.15,
+   18.64,
+   "Ta dernière prière ? Hier, peut-être. Tu ne sais plus."
+  ],
+  [
+   18.72,
+   21.46,
+   "Clac. Le pistolet s’arrête. Plein."
+  ],
+  [
+   21.54,
+   24.96,
+   "Ta voiture a une jauge. Ta vie, non."
+  ],
+  [
+   36.39,
+   39.54,
+   "19 h 30, chez toi. Isha, d’abord."
+  ],
+  [
+   39.62,
+   43.01,
+   "Puis le Coran, en haut de l’étagère. La poussière."
+  ],
+  [
+   43.09,
+   47.56,
+   "Tu l’ouvres. Une page. Puis deux. Puis dix minutes."
+  ],
+  [
+   47.64,
+   51.26,
+   "Ton premier plein. Le cœur se remplit, doucement."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "RÉSERVOIR",
+   "time": "100 %",
+   "sub": "IMÂN : RÉSERVE",
+   "t0": 0.2,
+   "t1": 25.14,
+   "box": true
+  },
+  {
+   "label": "CE SOIR",
+   "time": "10 MIN",
+   "sub": "CORAN · APRÈS ISHA",
+   "t0": 35.89,
+   "t1": 51.54,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 25.64,
+   "t1": 35.44,
+   "text": "« Toute âme goûtera la mort. »",
+   "ref": "Sourate Âl ʿImrân — 3:185"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.7,
+  "text": "Tous les 8 jours, tu fais le plein. Ton imân, jamais.",
+  "gold": [
+   "8",
+   "plein.",
+   "imân,"
+  ]
+ },
+ "end": {
+  "text": "Ta voiture n’est jamais vide. Et ton cœur ?",
+  "gold": "Ce soir, après Isha : dix minutes de Coran.",
+  "t0": 51.94,
+  "goldT0": 53.24,
+  "t1": 58.21
+ },
+ "goldWords": [
+  "plein.",
+  "non.",
+  "minutes.",
+  "doucement."
+ ],
+ "post": {
+  "caption": "Tous les 8 jours, tu fais le plein. Ton imân, jamais. 🤍\n\n« Toute âme goûtera la mort. » (3:185)\n\nTa voiture a une jauge. Ta vie, non. Ne laisse pas ton cœur rouler sur la réserve. Ce soir, après Isha : dix minutes de Coran. Ton premier plein.",
+  "hashtags": "#rappel #islam #rappelislamique #iman #coran #salat #muslim #rappeldumoment",
+  "youtube_title": "Tous les 8 jours, tu fais le plein. Ton imân, jamais. 🤍 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

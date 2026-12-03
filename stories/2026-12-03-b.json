@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-03-b",
+ "segments": [
+  {
+   "scene": "attic",
+   "dur": 26.41,
+   "opts": {
+    "open": 0.45
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.4
+  },
+  {
+   "scene": "wudu",
+   "dur": 13.49,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 6.32
+  }
+ ],
+ "captions": [
+  [
+   4.85,
+   8.21,
+   "Tu as 28 ans. La lettre dormait au grenier."
+  ],
+  [
+   8.29,
+   12.47,
+   "Samedi, 16 h. Tu cherchais juste un vieux chargeur."
+  ],
+  [
+   12.55,
+   16.15,
+   "La malle de ta jeunesse. Et une enveloppe à ton nom."
+  ],
+  [
+   16.23,
+   19.46,
+   "Ton écriture d’ado : « Promis. Les cinq prières. »"
+  ],
+  [
+   19.54,
+   23.16,
+   "Puis une photo. Toi, quinze ans, devant la mosquée."
+  ],
+  [
+   23.24,
+   26.08,
+   "Ce gamin croyait en toi. Tu l’as fait attendre."
+  ],
+  [
+   37.51,
+   40.17,
+   "Tu descends l’escalier. La lettre dans ta poche."
+  ],
+  [
+   40.25,
+   43.6,
+   "L’eau froide sur tes mains. Tes bras. Ton visage."
+  ],
+  [
+   43.68,
+   47.19,
+   "Asr. Ta première prière promise. Enfin tenue."
+  ],
+  [
+   47.27,
+   49.87,
+   "Le gamin de quinze ans aurait souri."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "TON ÂGE",
+   "time": "28",
+   "sub": "PROMESSE « À 25 ANS » : ?",
+   "t0": 0.2,
+   "t1": 26.26,
+   "box": true
+  },
+  {
+   "label": "PROMESSE TENUE",
+   "time": "1 / 5",
+   "sub": "ASR · SAMEDI",
+   "t0": 37.01,
+   "t1": 50.15,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 26.76,
+   "t1": 36.56,
+   "text": "« Allah aime ceux qui se repentent. »",
+   "ref": "Sourate Al-Baqara — 2:222"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.7,
+  "text": "À 15 ans, tu t’écrivais : « À 25 ans, je prierai. »",
+  "gold": [
+   "15",
+   "25",
+   "prierai."
+  ]
+ },
+ "end": {
+  "text": "Il t’a fait une promesse à 15 ans. Tu la tiens quand ?",
+  "gold": "Ce soir, à Isha. Tiens sa promesse.",
+  "t0": 50.55,
+  "goldT0": 51.85,
+  "t1": 56.32
+ },
+ "goldWords": [
+  "promis.",
+  "attendre.",
+  "visage.",
+  "tenue."
+ ],
+ "post": {
+  "caption": "À 15 ans, tu t’écrivais : « À 25 ans, je prierai. » 🤍\n\n« Allah aime ceux qui se repentent. » (2:222)\n\nLe « plus tard » a assez duré. La porte est ouverte, aujourd’hui encore. Ce soir, à Isha : tiens la promesse de ton toi de quinze ans.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #tawba #promesse #muslim #priere",
+  "youtube_title": "À 15 ans : « À 25 ans, je prierai. » Tu en as 28. 🤍 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

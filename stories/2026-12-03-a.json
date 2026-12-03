@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-03-a",
+ "segments": [
+  {
+   "scene": "moving",
+   "dur": 28.04,
+   "opts": {
+    "keys": true,
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.4
+  },
+  {
+   "scene": "balcony",
+   "dur": 14.73,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 6.58
+  }
+ ],
+ "captions": [
+  [
+   5.46,
+   8.66,
+   "Il y a trois mois, ta chambre d’enfant. Vidée."
+  ],
+  [
+   8.74,
+   11.73,
+   "Elle t’a glissé ses clés : « Reviens quand tu veux. »"
+  ],
+  [
+   11.81,
+   14.56,
+   "Le boulot. L’appart. « Je la rappelle demain. »"
+  ],
+  [
+   14.64,
+   19.11,
+   "Demain. Puis lundi. Puis neuf jours."
+  ],
+  [
+   19.19,
+   23.73,
+   "Ce soir, au fond d’un carton, un papier plié. Son écriture."
+  ],
+  [
+   23.81,
+   27.71,
+   "« Je prie pour toi à chaque Fajr. Depuis toujours. »"
+  ],
+  [
+   39.14,
+   42.78,
+   "Maghrib. Sur le balcon, tu composes son numéro."
+  ],
+  [
+   42.86,
+   46.37,
+   "Une sonnerie. Sa voix : « Mon cœur ! Tu as mangé ? »"
+  ],
+  [
+   46.45,
+   49.39,
+   "Tu ne dis rien d’important. Elle, elle sourit."
+  ],
+  [
+   49.47,
+   52.74,
+   "Et cette nuit, c’est toi qui pries pour elle."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "APPEL À TA MÈRE",
+   "time": "9 JOURS",
+   "sub": "SES DUAS : CHAQUE FAJR",
+   "t0": 0.2,
+   "t1": 27.89,
+   "box": true
+  },
+  {
+   "label": "APPEL · MAGHRIB",
+   "time": "16:49",
+   "sub": "DURÉE : 38 MIN",
+   "t0": 38.64,
+   "t1": 53.02,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 28.39,
+   "t1": 38.19,
+   "text": "« Invoquez-Moi, Je vous répondrai. »",
+   "ref": "Sourate Ghâfir — 40:60"
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.31,
+  "text": "26 ans chez ta mère. Ton dernier appel : il y a 9 jours.",
+  "gold": [
+   "26",
+   "mère",
+   "9"
+  ]
+ },
+ "end": {
+  "text": "26 ans de duas pour toi. Et toi, tu l’appelles quand ?",
+  "gold": "Aujourd’hui, avant Dhuhr : appelle ta mère.",
+  "t0": 53.42,
+  "goldT0": 54.72,
+  "t1": 59.45
+ },
+ "goldWords": [
+  "clés",
+  "écriture.",
+  "fajr.",
+  "elle."
+ ],
+ "post": {
+  "caption": "26 ans chez ta mère. Ton dernier appel : il y a 9 jours. 🤍\n\n« Invoquez-Moi, Je vous répondrai. » (40:60)\n\nElle prie pour toi à chaque Fajr, depuis toujours. Un appel de cinq minutes, c’est peu pour tout ce qu’elle a donné. Aujourd’hui, avant Dhuhr : appelle ta mère. Et ce soir, fais une dua pour elle.",
+  "hashtags": "#rappel #islam #rappelislamique #mere #parents #dua #muslim #famille",
+  "youtube_title": "26 ans chez ta mère. Ton dernier appel : il y a 9 jours. 🤍 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
