@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-04-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.98,
+  "text": "Ton GPS dit 16 h 52. Asr finit à 16 h 38.",
+  "gold": [
+   "GPS",
+   "Asr"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 29.86,
+   "t1": 39.31,
+   "text": "« La vie présente n'est que jouissance trompeuse. »",
+   "ref": "Sourate Al-Hadîd — 57:20"
+  }
+ ],
+ "end": {
+  "text": "Ton GPS compte chaque minute. Et ta prière ?",
+  "gold": "Ce soir, Isha à l’heure. Pas « en arrivant ».",
+  "t0": 55.49,
+  "goldT0": 56.79,
+  "t1": 61.05
+ },
+ "segments": [
+  {
+   "scene": "highway",
+   "dur": 29.51,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.0
+  },
+  {
+   "scene": "river",
+   "dur": 15.58,
+   "opts": {
+    "time": "day",
+    "walk": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 6.26
+  }
+ ],
+ "captions": [
+  [
+   7.06,
+   9.66,
+   "Et tu te dis : « Je prierai en arrivant. »"
+  ],
+  [
+   9.74,
+   15.11,
+   "E40, 15 h 20. Tu doubles un camion. Puis un autre."
+  ],
+  [
+   15.19,
+   19.47,
+   "Une aire. Un routier a posé un carton près de son camion."
+  ],
+  [
+   19.55,
+   24.41,
+   "Il prie. Seul. Les voitures filent à côté de lui."
+  ],
+  [
+   24.49,
+   29.18,
+   "Lui a 600 km à faire. Toi, 80."
+  ],
+  [
+   40.01,
+   43.25,
+   "Sortie suivante. Un parking au bord de la rivière."
+  ],
+  [
+   43.33,
+   48.36,
+   "Ta veste sur l’herbe. Asr. Quatre rak’as."
+  ],
+  [
+   48.44,
+   52.03,
+   "Tu arriveras à 17 h 03. Personne ne t’en voudra."
+  ],
+  [
+   52.11,
+   54.71,
+   "Mais pour une fois, tu es arrivé à l’heure."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "ARRIVÉE GPS",
+   "time": "16:52",
+   "sub": "ASR FINIT À 16:38",
+   "t0": 0.2,
+   "t1": 29.36,
+   "box": true
+  },
+  {
+   "label": "ASR · 15:47",
+   "time": "PRIÉE",
+   "sub": "ARRIVÉE : 17:03",
+   "t0": 39.81,
+   "t1": 54.94,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "asr",
+  "carton",
+  "prie",
+  "l’heure"
+ ],
+ "post": {
+  "caption": "Ton GPS dit 16 h 52. Asr finit à 16 h 38. 🚗\n\n« La vie présente n'est que jouissance trompeuse. » (57:20)\n\n« Je prierai en arrivant » : on le dit tous. Une sortie, une veste sur l’herbe, dix minutes. Personne ne t’en voudra d’arriver un peu plus tard. Ce soir, Isha à l’heure. Pas « en arrivant ».",
+  "hashtags": "#rappel #islam #rappelislamique #priere #salat #asr #muslim #voyage",
+  "youtube_title": "Ton GPS dit 16 h 52. Asr finit à 16 h 38. 🚗 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

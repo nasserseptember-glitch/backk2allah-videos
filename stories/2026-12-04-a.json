@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-04-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.48,
+  "text": "Ton grand-père est parti en 2009. Son figuier donne encore.",
+  "gold": [
+   "2009",
+   "figuier"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 28.87,
+   "t1": 38.98,
+   "text": "« Quiconque fait un bien fût-ce du poids d'un atome, le verra. »",
+   "ref": "Sourate Az-Zalzala — 99:7"
+  }
+ ],
+ "end": {
+  "text": "Son figuier donne encore. Et toi, que laisseras-tu ?",
+  "gold": "Aujourd’hui, à Jumu’a : une sadaqa qui dure.",
+  "t0": 52.93,
+  "goldT0": 54.23,
+  "t1": 59.71
+ },
+ "segments": [
+  {
+   "scene": "garden",
+   "dur": 28.52,
+   "opts": {
+    "hands": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.66
+  },
+  {
+   "scene": "courtyard",
+   "dur": 13.35,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.48
+  }
+ ],
+ "captions": [
+  [
+   5.56,
+   8.87,
+   "Et toi, qu’est-ce qui restera après toi ?"
+  ],
+  [
+   8.95,
+   13.37,
+   "Vendredi matin. Son potager, derrière la maison."
+  ],
+  [
+   13.45,
+   18.66,
+   "Une petite fille cueille une figue : « L’arbre de Hajj Ahmed ! »"
+  ],
+  [
+   18.74,
+   23.97,
+   "43 étés qu’il nourrit le quartier. Et il gagne encore."
+  ],
+  [
+   24.05,
+   28.19,
+   "Toi, si tu partais ce soir… qu’est-ce qui pousserait ?"
+  ],
+  [
+   39.68,
+   45.4,
+   "Jumu’a. Dans la cour de la mosquée, la fontaine coule."
+  ],
+  [
+   45.48,
+   48.11,
+   "Tu glisses un billet dans la caisse du puits."
+  ],
+  [
+   48.19,
+   52.15,
+   "Petit geste. Mais cette eau coulera après toi."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "LE FIGUIER DE TON GRAND-PÈRE",
+   "time": "43 ANS",
+   "sub": "TES SADAQAS QUI DURENT : 0",
+   "t0": 0.2,
+   "t1": 28.37,
+   "box": true
+  },
+  {
+   "label": "JUMU’A · 12:41",
+   "time": "1 SADAQA",
+   "sub": "QUI COULERA APRÈS TOI",
+   "t0": 39.48,
+   "t1": 52.38,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "figue",
+  "encore",
+  "puits",
+  "toi"
+ ],
+ "post": {
+  "caption": "Ton grand-père est parti en 2009. Son figuier donne encore. 🌱\n\n« Quiconque fait un bien fût-ce du poids d'un atome, le verra. » (99:7)\n\nCe qu’on plante pour Allah continue de pousser après nous. Un puits, un arbre, un savoir transmis. Aujourd’hui, à Jumu’a : une sadaqa qui dure. Même petite.",
+  "hashtags": "#rappel #islam #rappelislamique #sadaqa #jumuah #vendredi #muslim #akhira",
+  "youtube_title": "Ton grand-père est parti en 2009. Son figuier donne encore. 🌱 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

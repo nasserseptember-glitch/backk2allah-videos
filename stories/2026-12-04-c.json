@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-04-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.02,
+  "text": "7 h de casque aujourd’hui. 0 minute de silence avec Allah.",
+  "gold": [
+   "casque",
+   "silence",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 30.37,
+   "t1": 39.82,
+   "text": "« À côté de la difficulté est, certes, une facilité. »",
+   "ref": "Sourate Ash-Sharh — 94:5-6"
+  }
+ ],
+ "end": {
+  "text": "7 h de bruit aujourd’hui. Et une sourate, ce soir ?",
+  "gold": "Ce soir, enlève le casque. Lis Ash-Sharh. Huit versets.",
+  "t0": 52.91,
+  "goldT0": 54.21,
+  "t1": 60.91
+ },
+ "segments": [
+  {
+   "scene": "gaming",
+   "dur": 30.02,
+   "opts": {
+    "controller": false,
+    "clock": "23:48"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.0
+  },
+  {
+   "scene": "kitchen",
+   "dur": 12.49,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.7
+  }
+ ],
+ "captions": [
+  [
+   6.1,
+   12.92,
+   "23 h 48. La manette posée. La playlist, elle, continue."
+  ],
+  [
+   13.0,
+   19.55,
+   "Le loyer. L’examen. Ce message resté sans réponse."
+  ],
+  [
+   19.63,
+   25.15,
+   "Et puis le casque s’éteint. Batterie vide. Silence."
+  ],
+  [
+   25.23,
+   29.69,
+   "Derrière le mur, la voix de ta mère. Elle récite."
+  ],
+  [
+   40.52,
+   44.1,
+   "Tu sors de ta chambre. Elle est dans la cuisine."
+  ],
+  [
+   44.18,
+   47.88,
+   "Tu restes près d’elle. Elle ne demande rien."
+  ],
+  [
+   47.96,
+   52.13,
+   "Huit versets. Et ta poitrine respire enfin."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "CASQUE AUJOURD’HUI",
+   "time": "7H20",
+   "sub": "SILENCE AVEC ALLAH : 0 MIN",
+   "t0": 0.2,
+   "t1": 29.87,
+   "box": true
+  },
+  {
+   "label": "ASH-SHARH · 23:56",
+   "time": "8 VERSETS",
+   "sub": "CASQUE : POSÉ",
+   "t0": 40.32,
+   "t1": 52.36,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "silence",
+  "récite",
+  "mère",
+  "enfin",
+  "allah"
+ ],
+ "post": {
+  "caption": "7 h de casque aujourd’hui. 0 minute de silence avec Allah. 🎧\n\n« À côté de la difficulté est, certes, une facilité. » (94:5-6)\n\nOn monte le volume pour ne plus entendre ce qui pèse. Mais c’est dans Son rappel que le cœur se pose. Ce soir, enlève le casque. Lis Ash-Sharh. Huit versets.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #musique #anxiete #muslim #sourate",
+  "youtube_title": "7 h de casque aujourd’hui. 0 minute de silence avec Allah. 🎧 #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
