@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-04-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   6.28,
+   11.91,
+   "1:14 a.m. The roof. The city still awake below."
+  ],
+  [
+   12.01,
+   15.58,
+   "Tomorrow at 10: the meeting about job cuts."
+  ],
+  [
+   15.68,
+   21.23,
+   "Scenario 1: they let you go. Scenario 2: the rent."
+  ],
+  [
+   21.33,
+   26.18,
+   "Scenario 14: you never find work again."
+  ],
+  [
+   26.28,
+   32.73,
+   "Your father texts: “Pray two rak‘ahs. Then leave it with Allah.”"
+  ],
+  [
+   32.83,
+   38.67,
+   "Wudu. Two rak‘ahs. Your forehead on the cold floor."
+  ],
+  [
+   38.77,
+   42.47,
+   "For the first time in a week, you sleep."
+  ],
+  [
+   52.36,
+   57.53,
+   "Saturday. Your uncle’s farm. Mist over the field."
+  ],
+  [
+   57.63,
+   62.31,
+   "The job? Still undecided. But you slept."
+  ],
+  [
+   62.41,
+   67.12,
+   "He opens the gate. The sheep don’t worry about tomorrow’s grass."
+  ],
+  [
+   67.22,
+   72.47,
+   "“Every morning it’s there,” he smiles. “Allah sends it.”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "rooftop",
+   "dur": 42.87,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.39
+  },
+  {
+   "scene": "farm",
+   "dur": 20.61,
+   "opts": {
+    "time": "dawn",
+    "gate": 0.49
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.11
+  }
+ ],
+ "verses": [
+  {
+   "t0": 43.27,
+   "t1": 51.86,
+   "text": "“So do not weaken and do not grieve.”",
+   "ref": "Surah Al-Imran — 3:139"
+  }
+ ],
+ "hook": {
+  "text": "14 worst cases in your head. 0 handed to Allah.",
+  "gold": [
+   "14",
+   "0",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 6.18
+ },
+ "end": {
+  "text": "14 worst cases. Have you handed one to Allah?",
+  "gold": "Tonight, after Isha: two rak‘ahs. Then hand Him the worry.",
+  "t0": 73.07,
+  "goldT0": 74.47,
+  "t1": 82.38
+ },
+ "hud": [
+  {
+   "label": "WORST CASES TONIGHT",
+   "time": "14",
+   "sub": "HANDED TO ALLAH: 0",
+   "t0": 12.01,
+   "t1": 26.18,
+   "box": true
+  },
+  {
+   "label": "HANDED TO ALLAH",
+   "time": "1",
+   "sub": "SLEPT: 7 H",
+   "t0": 57.63,
+   "t1": 72.47,
+   "box": true
+  }
+ ],
+ "post": {
+  "caption": "14 worst cases in your head. 0 handed to Allah. 🤍\n\n1:14 a.m. on the roof. Tomorrow at 10, the meeting about job cuts. Scenario one: they let you go. Scenario fourteen: you never find work again. Then your father texts: “Pray two rak‘ahs. Then leave it with Allah.” Wudu. Your forehead on the cold floor. For the first time in a week, you sleep.\n\n“So do not weaken and do not grieve.” (3:139)\n\nThe sheep don’t worry about tomorrow’s grass. Every morning, it’s there.\n\nTonight, after Isha: two rak‘ahs. Then hand Him the worry.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tawakkul #anxiety #trustallah #salah",
+  "youtube_title": "14 worst cases in your head. 0 handed to Allah. 🤍 #islam #tawakkul"
+ },
+ "goldWords": [
+  "Allah.”",
+  "slept."
+ ]
+}

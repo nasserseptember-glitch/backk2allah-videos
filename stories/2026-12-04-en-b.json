@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-04-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   4.08,
+   10.56,
+   "7:30. 7:35. 7:40. You got up on the third."
+  ],
+  [
+   10.66,
+   16.02,
+   "8:42 a.m. The E40. The sun clears the horizon."
+  ],
+  [
+   16.12,
+   19.63,
+   "Pink light across the trucks. Beautiful."
+  ],
+  [
+   19.73,
+   25.1,
+   "Then you check. Sunrise: 8:38. Fajr ended 4 minutes ago."
+  ],
+  [
+   25.2,
+   29.75,
+   "The meeting got 3 alarms. Allah didn’t get one."
+  ],
+  [
+   42.82,
+   48.94,
+   "That night, a fourth alarm. 6:40. You name it “Fajr”."
+  ],
+  [
+   49.04,
+   54.35,
+   "6:52. Snow on the street. Footprints already lead to the mosque."
+  ],
+  [
+   54.45,
+   60.02,
+   "Someone got up before you. Tomorrow, someone may follow yours."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "highway",
+   "dur": 30.15,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 12.57
+  },
+  {
+   "scene": "snow_street",
+   "dur": 17.7
+  },
+  {
+   "scene": "black",
+   "dur": 8.23
+  }
+ ],
+ "verses": [
+  {
+   "t0": 30.55,
+   "t1": 42.32,
+   "text": "“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.”",
+   "ref": "Surah Adh-Dhariyat — 51:17-18"
+  }
+ ],
+ "hook": {
+  "text": "3 alarms for work. 0 for Fajr.",
+  "gold": [
+   "3",
+   "0",
+   "Fajr."
+  ],
+  "t0": 0.3,
+  "t1": 3.98
+ },
+ "end": {
+  "text": "3 alarms for work. How many for Allah?",
+  "gold": "Tonight: set one alarm for Fajr. Name it “Fajr”.",
+  "t0": 60.62,
+  "goldT0": 62.02,
+  "t1": 68.05
+ },
+ "hud": [
+  {
+   "label": "ALARMS FOR WORK",
+   "time": "3",
+   "sub": "FOR FAJR: 0",
+   "t0": 4.08,
+   "t1": 29.75,
+   "box": true
+  },
+  {
+   "label": "ALARMS FOR FAJR",
+   "time": "1",
+   "sub": "6:40 · “FAJR”",
+   "t0": 42.82,
+   "t1": 60.02,
+   "box": true
+  }
+ ],
+ "post": {
+  "caption": "3 alarms for work. 0 for Fajr. 🤍\n\n7:30, 7:35, 7:40 — you got up on the third. 8:42 a.m. on the E40, the sun clears the horizon. Beautiful. Then you check: sunrise 8:38. Fajr ended four minutes ago. The meeting got three alarms. Allah didn’t get one.\n\n“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.” (51:17-18)\n\nSomeone already left footprints in the snow on the way to Fajr. Tomorrow, someone may follow yours.\n\nTonight: set one alarm for Fajr. Name it “Fajr”.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #fajr #salah #prayer #morningroutine",
+  "youtube_title": "3 alarms for work. 0 for Fajr. 🤍 #islam #fajr"
+ },
+ "goldWords": [
+  "“Fajr”.",
+  "mosque."
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-04-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   6.38,
+   12.02,
+   "9:40 a.m. Your parents’ attic. Dust in the light."
+  ],
+  [
+   12.12,
+   18.26,
+   "An old chest. Your grandfather’s tasbih. A folded mat."
+  ],
+  [
+   18.36,
+   22.87,
+   "And a photo. You, age 9, in a white thobe."
+  ],
+  [
+   22.97,
+   27.81,
+   "Holding a certificate: “Juz ’Amma — complete.”"
+  ],
+  [
+   27.91,
+   32.49,
+   "30 surahs. You recited them to him every Friday."
+  ],
+  [
+   32.59,
+   38.1,
+   "You try An-Naba. The first line. Then… nothing."
+  ],
+  [
+   38.2,
+   43.29,
+   "Thousands of song lyrics went in. The surahs slipped out."
+  ],
+  [
+   54.8,
+   59.46,
+   "Downstairs, his Quran. His bookmark still inside."
+  ],
+  [
+   59.56,
+   65.15,
+   "You open it. An-Naba. One line. Then the next."
+  ],
+  [
+   65.25,
+   68.35,
+   "Slowly. Like when you were 9."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "attic",
+   "dur": 43.69,
+   "opts": {
+    "open": 0.28
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.01
+  },
+  {
+   "scene": "study",
+   "dur": 14.05,
+   "opts": {
+    "reach": 0.2
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.9
+  }
+ ],
+ "verses": [
+  {
+   "t0": 44.09,
+   "t1": 54.3,
+   "text": "“So remember Me; I will remember you.”",
+   "ref": "Surah Al-Baqarah — 2:152"
+  }
+ ],
+ "hook": {
+  "text": "At 9, you knew 30 surahs by heart. Today: 3.",
+  "gold": [
+   "9,",
+   "30",
+   "3."
+  ],
+  "t0": 0.3,
+  "t1": 6.28
+ },
+ "end": {
+  "text": "At 9, you knew 30 surahs. And today?",
+  "gold": "This morning: open the Quran. Relearn one line before noon.",
+  "t0": 68.95,
+  "goldT0": 70.35,
+  "t1": 78.05
+ },
+ "hud": [
+  {
+   "label": "SURAHS BY HEART",
+   "time": "3",
+   "sub": "AGE 9: 30",
+   "t0": 27.91,
+   "t1": 43.29,
+   "box": true
+  },
+  {
+   "label": "LINES RELEARNED",
+   "time": "1",
+   "sub": "AN-NABA · THIS MORNING",
+   "t0": 59.56,
+   "t1": 68.35,
+   "box": true
+  }
+ ],
+ "post": {
+  "caption": "At 9, you knew 30 surahs by heart. Today: 3. 🤍\n\nYour parents’ attic. An old chest, your grandfather’s tasbih, and a photo: you, age 9, holding a certificate — “Juz ’Amma, complete.” You try An-Naba. The first line. Then nothing. Thousands of song lyrics went in. The surahs slipped out.\n\n“So remember Me; I will remember you.” (2:152)\n\nIt’s not gone. It’s waiting. One line at a time, like when you were nine.\n\nThis morning: open the Quran. Relearn one line before noon.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #hifz #juzamma #quranjourney #jumuah",
+  "youtube_title": "At 9, you knew 30 surahs by heart. Today: 3. 🤍 #islam #quran"
+ },
+ "goldWords": [
+  "An-Naba.",
+  "9."
+ ]
+}
