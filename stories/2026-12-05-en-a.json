@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-05-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   7.6,
+   13.45,
+   "3:04 a.m. An empty gas station. The pump counts the litres."
+  ],
+  [
+   13.55,
+   17.42,
+   "Dad was admitted tonight. Results by morning."
+  ],
+  [
+   17.52,
+   23.46,
+   "You scroll. Ahmed: asleep. Bilal: voicemail."
+  ],
+  [
+   23.56,
+   28.86,
+   "214 names. Nobody picks up at 3 a.m."
+  ],
+  [
+   28.96,
+   34.65,
+   "The pump clicks off. Full. And you’re still empty."
+  ],
+  [
+   46.85,
+   53.79,
+   "3:41. Home. Cold water on your hands. Wudu."
+  ],
+  [
+   53.89,
+   59.41,
+   "Two rak’ahs. Then you tell Him everything. No voicemail."
+  ],
+  [
+   59.51,
+   65.92,
+   "8:10, the phone rings. Whatever it says, you’ve already been heard."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gas_station",
+   "dur": 35.05
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "wudu",
+   "dur": 19.86,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.5
+  }
+ ],
+ "verses": [
+  {
+   "t0": 35.45,
+   "t1": 45.95,
+   "text": "“We are closer to him than [his] jugular vein.”",
+   "ref": "Surah Qaf — 50:16"
+  }
+ ],
+ "hud": [
+  {
+   "label": "CONTACTS",
+   "time": "214",
+   "sub": "ANSWERED: 0 · DU’A: 0",
+   "t0": 7.6,
+   "t1": 34.65,
+   "box": true
+  },
+  {
+   "label": "3:47 A.M. · DU’A",
+   "time": "1",
+   "sub": "NO VOICEMAIL",
+   "t0": 46.85,
+   "t1": 65.92,
+   "box": true
+  }
+ ],
+ "hook": {
+  "text": "214 contacts. At 3 a.m., you called everyone but Allah.",
+  "gold": [
+   "214",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 7.5
+ },
+ "end": {
+  "text": "214 contacts. Who do you call first?",
+  "gold": "This morning, before any call: two minutes of du’a.",
+  "t0": 66.82,
+  "goldT0": 68.22,
+  "t1": 75.42
+ },
+ "goldWords": [
+  "Wudu.",
+  "heard."
+ ],
+ "post": {
+  "caption": "214 contacts. At 3 a.m., you called everyone but Allah. 🤍\n\n3:04 a.m., an empty gas station. Dad was admitted tonight, results by morning. You scroll: asleep, voicemail, voicemail. 214 names and nobody picks up. The pump clicks off. Full. And you’re still empty.\n\n“We are closer to him than [his] jugular vein.” (50:16)\n\n3:41, cold water on your hands. Two rak’ahs, and you tell Him everything. No voicemail.\n\nThis morning, before any call: two minutes of du’a.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #tawakkul #allahisnear #faith",
+  "youtube_title": "214 contacts. At 3 a.m., you called everyone but Allah 🤍 #islam #dua"
+ }
+}

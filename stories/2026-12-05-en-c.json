@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-05-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   5.51,
+   11.13,
+   "Email 47: “We regret to inform you…” You don’t finish it."
+  ],
+  [
+   11.23,
+   19.08,
+   "18:10. Your flat in boxes. Back to your parents’ at 27."
+  ],
+  [
+   19.18,
+   24.82,
+   "The first two, you prayed istikhara. After the third, nothing."
+  ],
+  [
+   24.92,
+   30.18,
+   "Your friend lifts the last box. Underneath: your prayer mat."
+  ],
+  [
+   30.28,
+   35.46,
+   "Folded since spring. You stopped asking the One who decides."
+  ],
+  [
+   47.66,
+   53.57,
+   "21:40. Your parents’ attic. Dad’s old chest."
+  ],
+  [
+   53.67,
+   60.11,
+   "His letters from 1994. Rejected. Rejected. Rejected."
+  ],
+  [
+   60.21,
+   63.51,
+   "And his prayer mat, worn thin at the knees."
+  ],
+  [
+   63.61,
+   69.18,
+   "Application 48 starts tonight. With Bismillah."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "moving",
+   "dur": 35.86,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "attic",
+   "dur": 22.32,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.75
+  }
+ ],
+ "verses": [
+  {
+   "t0": 36.26,
+   "t1": 46.76,
+   "text": "“For indeed, with hardship [will be] ease.”",
+   "ref": "Surah Ash-Sharh — 94:5"
+  }
+ ],
+ "hud": [
+  {
+   "label": "APPLICATIONS",
+   "time": "47",
+   "sub": "REJECTED: 47 · DU’A: STOPPED AT 3",
+   "t0": 5.51,
+   "t1": 35.46,
+   "box": true
+  },
+  {
+   "label": "APPLICATION",
+   "time": "48",
+   "sub": "BISMILLAH FIRST",
+   "t0": 47.66,
+   "t1": 69.18,
+   "box": true
+  }
+ ],
+ "hook": {
+  "text": "47 rejections. You stopped asking Allah at the 3rd.",
+  "gold": [
+   "47",
+   "Allah",
+   "3rd."
+  ],
+  "t0": 0.3,
+  "t1": 5.41
+ },
+ "end": {
+  "text": "47 rejections. When did you last ask Him?",
+  "gold": "Tonight, before you sleep: raise your hands. Ask Him again.",
+  "t0": 70.08,
+  "goldT0": 71.48,
+  "t1": 78.93
+ },
+ "goldWords": [
+  "knees.",
+  "Bismillah."
+ ],
+ "post": {
+  "caption": "47 rejections. You stopped asking Allah at the 3rd. 🤍\n\nEmail 47: “We regret to inform you…” Your flat in boxes, back to your parents’ at 27. The first two, you prayed istikhara. After the third, nothing. Under the last box: your prayer mat, folded since spring.\n\n“For indeed, with hardship [will be] ease.” (94:5)\n\nThat night, in the attic: Dad’s letters from 1994. Rejected, rejected, rejected. And his prayer mat, worn thin at the knees. Application 48 starts with Bismillah.\n\nTonight, before you sleep: raise your hands. Ask Him again.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #sabr #jobsearch #hope",
+  "youtube_title": "47 rejections. You stopped asking Allah at the 3rd 🤍 #islam #dua"
+ }
+}

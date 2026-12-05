@@ -1,0 +1,129 @@
+{
+  "id": "2026-12-05-en-b",
+  "lang": "en",
+  "hookBox": true,
+  "capBox": true,
+  "captions": [
+    [
+      5.11,
+      10.03,
+      "Saturday, 14:20. Grandpa’s garden. Your knees in the soil."
+    ],
+    [
+      10.13,
+      13.8,
+      "The adhan drifts over from the minaret. Asr."
+    ],
+    [
+      13.9,
+      17.05,
+      "Grandpa puts down his hoe. Right away."
+    ],
+    [
+      17.15,
+      23.35,
+      "“After this row,” you say. Then the next. Then six."
+    ],
+    [
+      23.45,
+      29.23,
+      "16:31. The light turns orange. Maghrib in 7 minutes."
+    ],
+    [
+      29.33,
+      35.8,
+      "60 years, he’s never missed one. You almost did, for onions."
+    ],
+    [
+      48.0,
+      52.96,
+      "16:33. You run. Wudu at the fountain, next to him."
+    ],
+    [
+      53.06,
+      58.11,
+      "Asr, just in time. Grandpa says nothing. He just smiles."
+    ],
+    [
+      58.21,
+      62.25,
+      "The rows will be there tomorrow. That Asr wouldn’t have been."
+    ]
+  ],
+  "segments": [
+    {
+      "scene": "garden",
+      "dur": 36.2,
+      "opts": {
+        "time": "evening"
+      }
+    },
+    {
+      "scene": "black",
+      "dur": 11.4
+    },
+    {
+      "scene": "courtyard",
+      "dur": 15.05,
+      "opts": {
+        "time": "dawn"
+      }
+    },
+    {
+      "scene": "black",
+      "dur": 8.0
+    }
+  ],
+  "verses": [
+    {
+      "t0": 36.6,
+      "t1": 47.1,
+      "text": "“Establish prayer for My remembrance.”",
+      "ref": "Surah Ta-Ha — 20:14"
+    }
+  ],
+  "hud": [
+    {
+      "label": "ROWS PLANTED",
+      "time": "6",
+      "sub": "ASR: NOT PRAYED",
+      "t0": 5.11,
+      "t1": 35.8,
+      "box": true
+    },
+    {
+      "label": "ASR",
+      "time": "16:33",
+      "sub": "PRAYED · JUST IN TIME",
+      "t0": 48.0,
+      "t1": 62.25,
+      "box": true
+    }
+  ],
+  "hook": {
+    "text": "6 rows planted for Grandpa. 0 rak’ahs of Asr.",
+    "gold": [
+      "6",
+      "0",
+      "Asr."
+    ],
+    "t0": 0.3,
+    "t1": 5.01
+  },
+  "end": {
+    "text": "6 rows for the garden. How many rak’ahs for Allah?",
+    "gold": "Maghrib is close. When it’s called, put everything down first.",
+    "t0": 63.15,
+    "goldT0": 64.55,
+    "t1": 70.25
+  },
+  "goldWords": [
+    "Asr.",
+    "smiles."
+  ],
+  "post": {
+    "caption": "6 rows planted for Grandpa. 0 rak’ahs of Asr. 🤍\n\nSaturday, 14:20, Grandpa’s garden. The adhan drifts over from the minaret. He puts down his hoe right away. You say “after this row”… then six rows. 16:31, the light turns orange. Sixty years, he’s never missed one. You almost did — for onions.\n\n“Establish prayer for My remembrance.” (20:14)\n\nThe rows will be there tomorrow. That Asr wouldn’t have been.\n\nMaghrib is close. When it’s called, put everything down first.",
+    "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #asr #prayer #grandpa",
+    "youtube_title": "6 rows planted. 0 rak’ahs of Asr 🤍 #islam #salah"
+  }
+}
