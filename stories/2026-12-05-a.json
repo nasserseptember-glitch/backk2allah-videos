@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-05-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.16,
+  "text": "23 fois ton solde cette semaine. 0 dua pour ton rizq.",
+  "gold": [
+   "solde",
+   "dua",
+   "rizq"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 29.64,
+   "t1": 39.48,
+   "text": "« Et quiconque place sa confiance en Allah, Il lui suffit. »",
+   "ref": "Sourate At-Talâq — 65:3"
+  }
+ ],
+ "end": {
+  "text": "23 fois ton solde. Et une fois, tes mains levées ?",
+  "gold": "Ce soir, avant de regarder ton compte : deux minutes de dua.",
+  "t0": 53.92,
+  "goldT0": 55.02,
+  "t1": 60.91
+ },
+ "segments": [
+  {
+   "scene": "farm",
+   "dur": 29.44,
+   "opts": {
+    "time": "dawn",
+    "gate": 0.64
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.23
+  },
+  {
+   "scene": "mountain",
+   "dur": 13.84
+  },
+  {
+   "scene": "black",
+   "dur": 7.69
+  }
+ ],
+ "captions": [
+  [
+   6.24,
+   11.97,
+   "6 h 40. La ferme de ton oncle. Une seule barre de réseau."
+  ],
+  [
+   12.05,
+   15.45,
+   "Tu rafraîchis l’appli. Toujours le même chiffre."
+  ],
+  [
+   15.53,
+   19.19,
+   "Ton contrat finit en janvier. Et après ?"
+  ],
+  [
+   19.27,
+   24.23,
+   "Tu pousses la barrière. Le vieux berger est déjà là."
+  ],
+  [
+   24.31,
+   29.19,
+   "Il regarde ses bêtes : « Elles ne comptent pas. Et elles mangent. »"
+  ],
+  [
+   39.91,
+   44.4,
+   "Tu montes sur la colline. Le téléphone reste dans ta poche."
+  ],
+  [
+   44.48,
+   48.76,
+   "Tu lèves les mains. Pour ton travail. Pour ton rizq."
+  ],
+  [
+   48.84,
+   53.22,
+   "Tu enverras ces candidatures. Mais plus jamais seul."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "SOLDE CONSULTÉ",
+   "time": "23 FOIS",
+   "sub": "DUA POUR TON RIZQ : 0",
+   "t0": 0.2,
+   "t1": 29.29,
+   "box": true
+  },
+  {
+   "label": "DUA · 07:12",
+   "time": "FAITE",
+   "sub": "SOLDE : PAS REGARDÉ",
+   "t0": 39.78,
+   "t1": 53.32,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "confiance",
+  "rizq",
+  "berger",
+  "mains",
+  "seul",
+  "allah"
+ ],
+ "post": {
+  "caption": "23 fois ton solde cette semaine. 0 dua pour ton rizq. 🐑\n\n« Et quiconque place sa confiance en Allah, Il lui suffit. » (65:3)\n\nOn vérifie, on recalcule, on s’inquiète… et on oublie de demander à Celui qui donne. Le tawakkul, ce n’est pas arrêter de chercher : c’est ne plus chercher seul. Ce soir, avant de regarder ton compte : deux minutes de dua.",
+  "hashtags": "#rappel #islam #rappelislamique #tawakkul #rizq #dua #muslim #coran",
+  "youtube_title": "23 fois ton solde cette semaine. 0 dua pour ton rizq. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

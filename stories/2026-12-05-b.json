@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-05-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.17,
+  "text": "400 mètres jusqu’à la mosquée. Ta dernière visite : l’Aïd.",
+  "gold": [
+   "mosquée",
+   "l’Aïd"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 20.47,
+   "t1": 30.07,
+   "text": "« Ne désespérez pas de la miséricorde d’Allah. »",
+   "ref": "Sourate Az-Zumar — 39:53"
+  }
+ ],
+ "end": {
+  "text": "400 mètres. Combien de temps vas-tu encore attendre ?",
+  "gold": "Ce soir, à Isha, fais les 400 mètres.",
+  "t0": 47.22,
+  "goldT0": 48.32,
+  "t1": 53.38
+ },
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 5.32
+  },
+  {
+   "scene": "gaming",
+   "dur": 14.95,
+   "opts": {
+    "clock": "18:34"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.0
+  },
+  {
+   "scene": "snow_street",
+   "dur": 9.09
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 7.46,
+   "opts": {
+    "night": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 6.86
+  }
+ ],
+ "captions": [
+  [
+   5.25,
+   10.56,
+   "Samedi, 18 h 34. L’adhan d’Isha traverse la fenêtre."
+  ],
+  [
+   10.64,
+   13.9,
+   "Tu montes le son du jeu. Encore une partie."
+  ],
+  [
+   13.98,
+   16.89,
+   "Ce n’est pas la flemme. C’est la honte."
+  ],
+  [
+   16.97,
+   20.02,
+   "Six mois sans y aller. Qu’est-ce qu’ils vont penser ?"
+  ],
+  [
+   30.5,
+   34.12,
+   "Tu poses la manette. Dehors, il neige."
+  ],
+  [
+   34.2,
+   39.21,
+   "Quelqu’un est passé avant toi. Ses traces vont droit à la porte."
+  ],
+  [
+   39.29,
+   42.94,
+   "À l’intérieur, un vieux monsieur se décale."
+  ],
+  [
+   43.02,
+   46.52,
+   "Il ne demande rien. Il te fait juste une place."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "DISTANCE MOSQUÉE",
+   "time": "400 M",
+   "sub": "DERNIÈRE VISITE : L’AÏD",
+   "t0": 0.2,
+   "t1": 20.12,
+   "box": true
+  },
+  {
+   "label": "ISHA · 18:47",
+   "time": "EN JAMAʿA",
+   "sub": "400 M : FAITS",
+   "t0": 30.37,
+   "t1": 46.62,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "honte",
+  "miséricorde",
+  "traces",
+  "place",
+  "isha"
+ ],
+ "post": {
+  "caption": "400 mètres jusqu’à la mosquée. Ta dernière visite : l’Aïd. ❄️\n\n« Ne désespérez pas de la miséricorde d’Allah. » (39:53)\n\nParfois, ce n’est pas la paresse qui nous retient. C’est la honte d’être resté loin trop longtemps. Mais la porte est ouverte, et il y a toujours une place pour toi dans le rang. Ce soir, à Isha, fais les 400 mètres.",
+  "hashtags": "#rappel #islam #rappelislamique #mosquee #isha #priere #muslim #misericorde",
+  "youtube_title": "400 mètres jusqu’à la mosquée. Ta dernière visite : l’Aïd. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

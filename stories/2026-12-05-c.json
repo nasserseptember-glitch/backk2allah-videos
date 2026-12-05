@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-05-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.8,
+  "text": "3 semaines pour choisir ton canapé. Et la qibla ?",
+  "gold": [
+   "canapé",
+   "qibla"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 27.8,
+   "t1": 38.01,
+   "text": "« N’est-ce point par l’évocation d’Allah que se tranquillisent les cœurs ? »",
+   "ref": "Sourate Ar-Raʿd — 13:28"
+  }
+ ],
+ "end": {
+  "text": "Ton canapé a trouvé sa place. Et ta prière ?",
+  "gold": "Ce soir, trouve la qibla. Déroule ton tapis.",
+  "t0": 52.29,
+  "goldT0": 53.39,
+  "t1": 58.9
+ },
+ "segments": [
+  {
+   "scene": "balcony",
+   "dur": 13.65
+  },
+  {
+   "scene": "moving",
+   "dur": 13.96,
+   "opts": {
+    "time": "evening",
+    "mover": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.61
+  },
+  {
+   "scene": "wudu",
+   "dur": 13.68,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.31
+  }
+ ],
+ "captions": [
+  [
+   4.88,
+   9.74,
+   "Ton premier balcon. Au loin, l’adhan de Maghrib."
+  ],
+  [
+   9.82,
+   13.5,
+   "Et tu réalises : tu ne sais même pas où est la qibla."
+  ],
+  [
+   13.58,
+   18.81,
+   "6 jours ici. La télé, montée dès le premier soir."
+  ],
+  [
+   18.89,
+   22.72,
+   "Le carton « DIVERS », lui, est toujours fermé."
+  ],
+  [
+   22.8,
+   27.35,
+   "Dedans, le tapis de prière que ta mère t’a glissé."
+  ],
+  [
+   38.44,
+   41.99,
+   "Tes premières ablutions, dans ta nouvelle salle de bain."
+  ],
+  [
+   42.07,
+   46.29,
+   "Une boussole sur le téléphone. Le tapis, vers la qibla."
+  ],
+  [
+   46.37,
+   51.59,
+   "Ta première prière ici. Et enfin, ça ressemble à chez toi."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "NOUVEL APPART",
+   "time": "JOUR 6",
+   "sub": "PRIÈRES ICI : 0",
+   "t0": 0.2,
+   "t1": 27.45,
+   "box": true
+  },
+  {
+   "label": "PREMIÈRE PRIÈRE ICI",
+   "time": "ISHA",
+   "sub": "QIBLA : TROUVÉE",
+   "t0": 38.31,
+   "t1": 51.69,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "qibla",
+  "mère",
+  "tapis",
+  "cœurs",
+  "chez",
+  "allah"
+ ],
+ "post": {
+  "caption": "3 semaines pour choisir ton canapé. Et la qibla ? 🏠\n\n« N’est-ce point par l’évocation d’Allah que se tranquillisent les cœurs ? » (13:28)\n\nUn appartement devient un foyer quand on y prie. Les cartons peuvent attendre, ta prière non. Ce soir, trouve la qibla. Déroule ton tapis.",
+  "hashtags": "#rappel #islam #rappelislamique #priere #qibla #foyer #muslim #coran",
+  "youtube_title": "3 semaines pour choisir ton canapé. Et la qibla ? #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
