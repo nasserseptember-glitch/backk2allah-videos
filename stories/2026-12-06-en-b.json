@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-06-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Alhamdulillah.",
+  "Allah"
+ ],
+ "post": {
+  "caption": "63 lives compared to yours today. 0 blessings counted. 🤍\n\n6:12 a.m. on your uncle’s farm, scrolling on the fence. A villa in Bali. A car in Dubai. A wedding in Paris. One more, then 63, and your own life suddenly looks small. Then old Musa opens the gate: “Alhamdulillah. Look at that sun.”\n\n“And what is the worldly life except the enjoyment of delusion.” (57:20)\n\nHe owns one coat and forty sheep, and thanks Allah for both. Eyes. Hands. Mum’s voice. You pass 63 blessings and don’t reach the end.\n\nBefore Maghrib: write down 10 blessings. Say Alhamdulillah for each.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #alhamdulillah #gratitude #comparison #shukr",
+  "youtube_title": "63 lives compared to yours. 0 blessings counted 🤍 #islam #alhamdulillah"
+ },
+ "captions": [
+  [
+   6.97,
+   13.16,
+   "6:12 a.m. Your uncle’s farm. You sit on the fence, scrolling."
+  ],
+  [
+   13.26,
+   19.06,
+   "A villa in Bali. A car in Dubai. A wedding in Paris."
+  ],
+  [
+   19.16,
+   23.9,
+   "One more. Then another. Then 63."
+  ],
+  [
+   24.0,
+   27.42,
+   "And your own life suddenly looks small."
+  ],
+  [
+   27.52,
+   33.67,
+   "Then old Musa opens the gate: “Alhamdulillah. Look at that sun.”"
+  ],
+  [
+   45.57,
+   51.24,
+   "He owns one coat and forty sheep. He thanks Allah for both."
+  ],
+  [
+   51.34,
+   56.62,
+   "Later, in the orchard. Phone in your pocket. Hands full of olives."
+  ],
+  [
+   56.72,
+   64.36,
+   "Eyes. Hands. Mum’s voice. You pass 63. You don’t reach the end."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "farm",
+   "dur": 33.97,
+   "opts": {
+    "time": "dawn",
+    "gate": 0.78
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "orchard",
+   "dur": 19.69
+  },
+  {
+   "scene": "black",
+   "dur": 10.22
+  }
+ ],
+ "verses": [
+  {
+   "text": "“And what is the worldly life except the enjoyment of delusion.”",
+   "ref": "Surah Al-Hadid — 57:20",
+   "t0": 34.37,
+   "t1": 44.37
+  }
+ ],
+ "hud": [
+  {
+   "label": "PROFILES COMPARED",
+   "time": "63",
+   "sub": "BLESSINGS COUNTED: 0",
+   "t0": 6.97,
+   "t1": 33.67,
+   "box": true
+  },
+  {
+   "label": "BLESSINGS COUNTED",
+   "time": "63+",
+   "sub": "STILL COUNTING",
+   "t0": 45.57,
+   "t1": 64.36,
+   "box": true
+  }
+ ],
+ "hook": {
+  "text": "63 lives compared to yours today. 0 blessings counted.",
+  "gold": [
+   "63",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 6.87
+ },
+ "end": {
+  "text": "63 lives compared. How many blessings counted?",
+  "gold": "Before Maghrib: write down 10 blessings. Say Alhamdulillah for each.",
+  "t0": 64.96,
+  "goldT0": 66.36,
+  "t1": 74.08
+ }
+}

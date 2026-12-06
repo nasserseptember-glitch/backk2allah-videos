@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-06-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Fajr,",
+  "Allah",
+  "name."
+ ],
+ "post": {
+  "caption": "Dad drove you 2,000 mornings. You made 0 du’as for him. 🤍\n\n8:05 a.m. on the E40. This time you drive, and Dad sits beside you, holding the hospital letter with both hands. 12 years of school runs, never once late. He dozes off. At the exit he wakes up: “Did you pray Fajr, son?”\n\n“Call upon Me; I will respond to you.” (40:60)\n\nRoom 38. You take his hand, and for the first time you ask Allah for him. By name. The way he always did for you.\n\nTonight after Maghrib: one du’a for your parents, by name.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #parents #father #birrulwalidayn",
+  "youtube_title": "Dad drove you 2,000 mornings. You made 0 du’as for him 🤍 #islam #dua"
+ },
+ "captions": [
+  [
+   6.54,
+   13.57,
+   "8:05 a.m. E40. You drive. Dad sits beside you."
+  ],
+  [
+   13.67,
+   18.43,
+   "12 years of school runs. He was never once late."
+  ],
+  [
+   18.53,
+   23.03,
+   "Now he holds the hospital letter with both hands."
+  ],
+  [
+   23.13,
+   28.28,
+   "He dozes off. His hands look older than you remember."
+  ],
+  [
+   28.38,
+   33.07,
+   "At the exit he wakes up: “Did you pray Fajr, son?”"
+  ],
+  [
+   44.97,
+   51.53,
+   "10:20. Room 38. He sleeps. The monitor beeps softly."
+  ],
+  [
+   51.63,
+   57.78,
+   "You take his hand. For the first time, you ask Allah for him."
+  ],
+  [
+   57.88,
+   62.11,
+   "By name. The way he always did for you."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "highway",
+   "dur": 33.37,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "hospital",
+   "dur": 18.04,
+   "opts": {
+    "patient": "father"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.97
+  }
+ ],
+ "verses": [
+  {
+   "text": "“Call upon Me; I will respond to you.”",
+   "ref": "Surah Ghafir — 40:60",
+   "t0": 33.77,
+   "t1": 43.77
+  }
+ ],
+ "hud": [
+  {
+   "label": "SCHOOL RUNS BY DAD",
+   "time": "2,000",
+   "sub": "DU’AS FOR DAD: 0",
+   "t0": 6.54,
+   "t1": 33.07,
+   "box": true
+  },
+  {
+   "label": "DU’A FOR DAD",
+   "time": "1",
+   "sub": "ROOM 38 · 10:21 A.M.",
+   "t0": 44.97,
+   "t1": 62.11,
+   "box": true
+  }
+ ],
+ "hook": {
+  "text": "Dad drove you 2,000 mornings. You made 0 du’as for him.",
+  "gold": [
+   "2,000",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 6.44
+ },
+ "end": {
+  "text": "2,000 mornings for you. How many du’as for him?",
+  "gold": "Tonight after Maghrib: one du’a for your parents, by name.",
+  "t0": 62.71,
+  "goldT0": 64.11,
+  "t1": 72.58
+ }
+}

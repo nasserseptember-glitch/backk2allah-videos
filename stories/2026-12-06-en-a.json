@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-06-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Fajr."
+ ],
+ "post": {
+  "caption": "412-day streak with a friend. 0 days with the Qur’an. 🤍\n\n11:58 p.m. Two minutes to save the streak. A blurry photo of the ceiling: day 413. Never missed one. Above the desk, the Qur’an from Mum, same page since Ramadan.\n\n“So whoever does an atom's weight of good will see it.” (99:7)\n\n6:40 a.m. Fajr. Then one page, before the phone. Day one. Nobody sees this streak. Allah sees every day of it.\n\nThis morning: one page of Qur’an. Day one starts now.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #quranstreak #consistency #fajr #faith",
+  "youtube_title": "412-day streak with a friend. 0 days with the Qur’an 🤍 #islam #quran"
+ },
+ "captions": [
+  [
+   7.36,
+   12.58,
+   "11:58 p.m. Two minutes to save the streak."
+  ],
+  [
+   12.68,
+   19.48,
+   "A blurry photo of the ceiling. Sent. Day 413."
+  ],
+  [
+   19.58,
+   25.83,
+   "413 days. Never missed one. Not even when sick."
+  ],
+  [
+   25.93,
+   32.09,
+   "Above the desk, the Qur’an from Mum. Same page since Ramadan."
+  ],
+  [
+   32.19,
+   37.66,
+   "Midnight. “Streak saved.” And something in you feels empty."
+  ],
+  [
+   49.64,
+   56.37,
+   "6:40 a.m. Fajr. Then the Qur’an, before the phone."
+  ],
+  [
+   56.47,
+   61.42,
+   "One page. Two minutes. Day one."
+  ],
+  [
+   61.52,
+   67.27,
+   "Nobody sees this streak. Allah sees every day of it."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gaming",
+   "dur": 37.96,
+   "opts": {
+    "clock": "23:58",
+    "controller": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.08
+  },
+  {
+   "scene": "bed_morning",
+   "dur": 18.53,
+   "opts": {
+    "clock": "06:40",
+    "sub": "Fajr",
+    "wake": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.2
+  }
+ ],
+ "verses": [
+  {
+   "text": "“So whoever does an atom's weight of good will see it.”",
+   "ref": "Surah Az-Zalzalah — 99:7",
+   "t0": 38.36,
+   "t1": 48.44
+  }
+ ],
+ "hud": [
+  {
+   "label": "STREAK WITH SAMI",
+   "time": "413",
+   "sub": "QUR’AN: 0 DAYS",
+   "t0": 7.36,
+   "t1": 37.66,
+   "box": true
+  },
+  {
+   "label": "QUR’AN STREAK",
+   "time": "DAY 1",
+   "sub": "ONE PAGE · 6:44 A.M.",
+   "t0": 49.64,
+   "t1": 67.27,
+   "box": true
+  }
+ ],
+ "hook": {
+  "text": "412-day streak with a friend. 0 days with the Qur’an.",
+  "gold": [
+   "412-day",
+   "Qur’an."
+  ],
+  "t0": 0.3,
+  "t1": 7.26
+ },
+ "end": {
+  "text": "413 days for a friend. How many for Allah?",
+  "gold": "This morning: one page of Qur’an. Day one starts now.",
+  "t0": 67.87,
+  "goldT0": 69.27,
+  "t1": 76.97
+ }
+}
