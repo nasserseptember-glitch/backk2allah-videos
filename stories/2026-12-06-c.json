@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-06-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.05,
+  "text": "2 h pour un numéro. Ta dua, abandonnée en 3 jours.",
+  "gold": [
+   "dua",
+   "3 jours"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 29.54,
+   "t1": 37.81,
+   "text": "« Allah est avec ceux qui sont endurants. »",
+   "ref": "Sourate Al-Baqara — 2:153"
+  }
+ ],
+ "end": {
+  "text": "Tu attends 2 h pour un numéro. Et pour Allah ?",
+  "gold": "Ce soir, après Isha : reprends ta dua.",
+  "t0": 53.08,
+  "goldT0": 54.18,
+  "t1": 58.97
+ },
+ "segments": [
+  {
+   "scene": "waiting_room",
+   "opts": {
+    "ticket": "A052",
+    "now": "A047",
+    "call": 0.784
+   },
+   "dur": 29.24
+  },
+  {
+   "scene": "black",
+   "dur": 8.87
+  },
+  {
+   "scene": "garden",
+   "opts": {
+    "plant": 0.588
+   },
+   "dur": 14.72
+  },
+  {
+   "scene": "black",
+   "dur": 6.23
+  }
+ ],
+ "captions": [
+  [
+   6.13,
+   11.95,
+   "10 h 12. La commune. Ton ticket : A052."
+  ],
+  [
+   12.03,
+   18.01,
+   "L’écran affiche A047. Tu soupires. Mais tu restes."
+  ],
+  [
+   18.09,
+   22.84,
+   "Ta dua pour ce travail ? 3 jours. Puis plus rien."
+  ],
+  [
+   22.92,
+   29.09,
+   "Ding. A052. Ton tour est venu, parce que tu es resté."
+  ],
+  [
+   38.41,
+   43.33,
+   "Samedi. Le potager de Hajj Moussa, le voisin."
+  ],
+  [
+   43.41,
+   46.98,
+   "Il te dit : une graine ne pousse pas en 3 jours."
+  ],
+  [
+   47.06,
+   52.68,
+   "Tu plantes. Et ce soir, tu reprends ta dua. Jour 1."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "ATTENTE À LA COMMUNE",
+   "time": "2H07",
+   "sub": "TA DUA : 3 JOURS",
+   "box": true,
+   "t0": 0.2,
+   "t1": 29.14
+  },
+  {
+   "label": "DUA REPRISE",
+   "time": "JOUR 1",
+   "sub": "APRÈS ISHA",
+   "box": true,
+   "t0": 38.11,
+   "t1": 52.73
+  }
+ ],
+ "goldWords": [
+  "dua",
+  "restes",
+  "resté",
+  "graine",
+  "endurants",
+  "Allah"
+ ],
+ "post": {
+  "caption": "2 h pour un numéro. Ta dua, abandonnée en 3 jours. 🌱\n\n« Allah est avec ceux qui sont endurants. » (2:153)\n\nTu sais attendre ton tour au guichet. Apprends à attendre avec Allah : une graine ne pousse pas en trois jours. Ce soir, après Isha : reprends ta dua. Et cette fois, ne t’arrête plus.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #sabr #patience #muslim #coran",
+  "youtube_title": "2 h pour un numéro. Ta dua, abandonnée en 3 jours. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-06-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.95,
+  "text": "Tu as dit pardon 11 fois aujourd’hui. Pas à Allah.",
+  "gold": [
+   "pardon",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 24.3,
+   "t1": 37.84,
+   "text": "« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu'Il vous envoie du ciel des pluies abondantes. »",
+   "ref": "Sourate Nûh — 71:10-11"
+  }
+ ],
+ "end": {
+  "text": "Tu as dit pardon à tout le monde. Et à Lui ?",
+  "gold": "Ton prochain trajet : 100 astaghfirullah.",
+  "t0": 53.57,
+  "goldT0": 54.67,
+  "t1": 59.83
+ },
+ "segments": [
+  {
+   "scene": "bus_stop",
+   "opts": {
+    "phone": true
+   },
+   "dur": 24.0
+  },
+  {
+   "scene": "black",
+   "dur": 14.13
+  },
+  {
+   "scene": "highway",
+   "opts": {
+    "time": "dawn"
+   },
+   "dur": 15.19
+  },
+  {
+   "scene": "black",
+   "dur": 6.6
+  }
+ ],
+ "captions": [
+  [
+   5.03,
+   9.81,
+   "18 h 20. Abribus. Il pleut depuis ce matin."
+  ],
+  [
+   9.89,
+   14.43,
+   "Pardon au chauffeur. Pardon à l’inconnu du métro."
+  ],
+  [
+   14.51,
+   19.11,
+   "Et ce regard, ce mensonge, cette prière ratée ?"
+  ],
+  [
+   19.19,
+   23.85,
+   "À Lui, tu n’as rien dit. La pluie redouble."
+  ],
+  [
+   38.44,
+   42.13,
+   "Le lendemain, 7 h 40. Sur la route."
+  ],
+  [
+   42.21,
+   48.28,
+   "Pas de radio. Juste : astaghfirullah. Encore. Et encore."
+  ],
+  [
+   48.36,
+   53.17,
+   "À la sortie 12, tu en es à 100. Le cœur plus léger."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "« PARDON » AUJOURD’HUI",
+   "time": "11",
+   "sub": "ASTAGHFIRULLAH : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 23.9
+  },
+  {
+   "label": "ASTAGHFIRULLAH",
+   "time": "100",
+   "sub": "TRAJET : 23 MIN",
+   "box": true,
+   "t0": 38.14,
+   "t1": 53.22
+  }
+ ],
+ "goldWords": [
+  "pardon",
+  "astaghfirullah",
+  "Lui",
+  "cœur",
+  "pluies",
+  "Pardonneur"
+ ],
+ "post": {
+  "caption": "Tu as dit pardon 11 fois aujourd’hui. Pas à Allah. 🌧️\n\n« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu’Il vous envoie du ciel des pluies abondantes. » (71:10-11)\n\nTu t’excuses auprès de tout le monde, sauf auprès de Celui qui pardonne tout. Ton prochain trajet : 100 astaghfirullah.",
+  "hashtags": "#rappel #islam #rappelislamique #istighfar #astaghfirullah #tawba #muslim #coran",
+  "youtube_title": "Tu as dit pardon 11 fois aujourd’hui. Pas à Allah. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-06-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.75,
+  "text": "Le tasbih de ta grand-mère : 99 perles. Ton dhikr : 0.",
+  "gold": [
+   "tasbih",
+   "dhikr"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 27.76,
+   "t1": 34.82,
+   "text": "« Souvenez-vous de Moi, Je vous récompenserai. »",
+   "ref": "Sourate Al-Baqara — 2:152"
+  }
+ ],
+ "end": {
+  "text": "99 perles t’attendent. Et toi ?",
+  "gold": "Ce soir, avant de dormir : 33 subhanallah.",
+  "t0": 52.24,
+  "goldT0": 53.34,
+  "t1": 58.5
+ },
+ "segments": [
+  {
+   "scene": "attic",
+   "opts": {
+    "open": 0.523
+   },
+   "dur": 27.46
+  },
+  {
+   "scene": "black",
+   "dur": 7.66
+  },
+  {
+   "scene": "train",
+   "opts": {
+    "phone": false
+   },
+   "dur": 16.88
+  },
+  {
+   "scene": "black",
+   "dur": 6.61
+  }
+ ],
+ "captions": [
+  [
+   6.83,
+   10.56,
+   "Samedi, 15 h. Le grenier de ta grand-mère."
+  ],
+  [
+   10.64,
+   14.89,
+   "Trois mois qu’elle est partie. La malle sent encore son parfum."
+  ],
+  [
+   14.97,
+   19.15,
+   "Son tapis plié. Ses lettres. Et son tasbih."
+  ],
+  [
+   19.23,
+   24.37,
+   "Les perles sont usées. Polies par ses doigts, pendant des années."
+  ],
+  [
+   24.45,
+   27.31,
+   "Toi, ton pouce n’a usé qu’un écran."
+  ],
+  [
+   35.42,
+   41.06,
+   "Lundi, 8 h 05. Le métro. Tout le monde scrolle."
+  ],
+  [
+   41.14,
+   46.53,
+   "Toi, son tasbih dans la poche. Subhanallah. Alhamdulillah."
+  ],
+  [
+   46.61,
+   51.84,
+   "Six stations. 33 perles. Comme elle, chaque matin."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "TASBIH DE GRAND-MÈRE",
+   "time": "99",
+   "sub": "TON DHIKR : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 27.36
+  },
+  {
+   "label": "TRAJET MÉTRO",
+   "time": "6 ARRÊTS",
+   "sub": "DHIKR : 33",
+   "box": true,
+   "t0": 35.12,
+   "t1": 51.89
+  }
+ ],
+ "goldWords": [
+  "tasbih",
+  "perles",
+  "grand-mère",
+  "Subhanallah",
+  "Alhamdulillah",
+  "Moi"
+ ],
+ "post": {
+  "caption": "Le tasbih de ta grand-mère : 99 perles. Ton dhikr : 0. 📿\n\n« Souvenez-vous de Moi, Je vous récompenserai. » (2:152)\n\nSes perles sont usées par des années de dhikr. Ton pouce, par un écran. Reprends là où elle s’est arrêtée. Ce soir, avant de dormir : 33 subhanallah.",
+  "hashtags": "#rappel #islam #rappelislamique #dhikr #tasbih #subhanallah #muslim #coran",
+  "youtube_title": "Le tasbih de ta grand-mère : 99 perles. Ton dhikr : 0. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
