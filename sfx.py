@@ -396,6 +396,66 @@ for sg in S['segments']:
         for kk in range(int(d // 5) + 1):
             m = int(SR * 3); u = np.arange(m) / SR
             put(bp(rng.normal(0, 1, m), 100, 2000) * np.exp(-((u - 1.5) / 0.6) ** 2) * 0.05, a + 0.5 + kk * 5 + rng.random(), pan=rng.uniform(-0.8, 0.8))
+    elif sc == 'cinema':  # hall air, soft film rumble (no score), rustle, popcorn crunch
+        out[:] += ((lp(BROWN, 70) * 0.05 * (0.6 + 0.4 * np.sin(T * 0.3) ** 2) + bp(PINK, 300, 1500) * 0.006) * w)[:, None]
+        for kk in range(int(d * 0.6)):
+            m = int(SR * 0.3); put(bp(rng.normal(0, 1, m), 1500, 6000) * env(m, 0.02, 0.08) * 0.015, a + rng.random() * d, pan=rng.uniform(-0.8, 0.8))
+        if o.get('popcorn', True):
+            for kk in range(int(d // 3)):
+                for c in range(3):
+                    m = int(SR * 0.04); put(bp(rng.normal(0, 1, m), 1000, 5000) * env(m, 0.001, 0.012) * 0.03, a + 1 + kk * 3 + c * 0.12, pan=-0.3)
+        if o.get('lights') not in (None, False):
+            put(verb(bp(rng.normal(0, 1, int(SR * 0.08)), 200, 2000) * 0.06, 0.5), a + o['lights'] * d)
+    elif sc == 'barbershop':  # clippers buzzing, scissors snipping, room murmur, door street noise
+        out[:] += ((bp(PINK, 200, 1500) * 0.012 + lp(BROWN, 150) * 0.015) * w)[:, None]
+        if o.get('busy', True):
+            bz = win(a + 0.5, b - 1, 0.1, 0.1) * (np.sin(2 * np.pi * T / 7) > -0.2)
+            out[:] += ((bp(np.sign(np.sin(2 * np.pi * 120 * T)) * 1.0, 100, 3000) * 0.006 * bz * w))[:, None] * np.array([0.6, 1.0])
+            tt = a + 0.4
+            while tt < b - 0.3:
+                m = int(SR * 0.03); put(hp(rng.normal(0, 1, m), 3000) * env(m, 0.001, 0.006) * 0.05, tt, pan=0.5); tt += 0.18 + rng.random() * 0.25
+        if o.get('hold') == 'tasbih':
+            for kk in range(int(d * 1.2)):
+                m = int(SR * 0.02); put(bp(rng.normal(0, 1, m), 2000, 6000) * env(m, 0.001, 0.004) * 0.03, a + kk / 1.2)
+    elif sc == 'elevator':  # cabin hum, cable whine rising/falling, wind on the glass, ding
+        k = np.clip((T - a) / d, 0, 1)
+        f = 90 + 40 * k if not o.get('down') else 130 - 40 * k
+        out[:] += ((np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.006 + lp(BROWN, 100) * 0.035 + bp(PINK, 800, 3000) * 0.006) * w)[:, None]
+        put(verb(bell(1318.5, 0.6), 0.4) * 0.05, a + 0.05 * d)
+        m = int(SR * 0.05); put(bp(rng.normal(0, 1, m), 1500, 5000) * env(m, 0.001, 0.01) * 0.05, a + 0.05 * d, pan=0.4)
+    elif sc == 'scooter':  # small engine buzz, tyres on wet asphalt, rain, passing cars
+        out[:] += ((bp(np.sign(np.sin(2 * np.pi * (52 + 3 * np.sin(T * 0.5)) * T)) * 1.0, 60, 900) * 0.012 + lp(BROWN, 200) * 0.03 + bp(PINK, 800, 4000) * 0.012) * w)[:, None]
+        if o.get('rain', True):
+            out[:] += ((bp(PINK, 1500, 9000) * 0.03) * w)[:, None]
+        for kk in range(int(d // 4) + 1):
+            m = int(SR * 2.4); u = np.arange(m) / SR
+            put(bp(rng.normal(0, 1, m), 150, 3000) * np.exp(-((u - 1.2) / 0.4) ** 2) * 0.07, a + 0.5 + kk * 4 + rng.random(), pan=-0.6)
+    elif sc == 'waterfall':  # waterfall roar, splashing, birds, leaves
+        out[:] += ((bp(PINK, 150, 6000) * 0.07 + lp(BROWN, 100) * 0.03) * w)[:, None]
+        for kk in range(int(d * 0.7)):
+            f0 = rng.uniform(2600, 4500); m = int(SR * rng.uniform(0.06, 0.12)); u = np.arange(m) / SR
+            put(verb(np.sin(2 * np.pi * (f0 + rng.uniform(-700, 700) * u / u[-1]) * u) * np.sin(np.pi * u / u[-1]) ** 2, 0.4) * 0.01, a + 0.3 + rng.random() * (d - 0.6), pan=rng.uniform(-0.9, 0.9))
+        hk = o.get('hands', 0.6)
+        if hk is not False:
+            m = int(SR * 0.6); put(bp(rng.normal(0, 1, m), 400, 4000) * env(m, 0.01, 0.15) * 0.05, a + (hk + 0.12) * d)
+    elif sc == 'harbor':  # water lapping on the quay, gulls, creaking ropes, distant engine
+        out[:] += ((bp(PINK, 150, 1200) * 0.03 * (0.6 + 0.4 * np.sin(T * 0.9) ** 2) + lp(BROWN, 80) * 0.025) * w)[:, None]
+        for kk in range(int(d // 2.5)):
+            m = int(SR * 0.35); u = np.arange(m) / SR
+            put(verb(np.sin(2 * np.pi * (1400 - 500 * u / u[-1]) * u + 3 * np.sin(2 * np.pi * 40 * u)) * env(m, 0.02, 0.12), 0.4) * 0.02, a + 0.6 + kk * 2.5 + rng.random(), pan=rng.uniform(-0.2, 0.9))
+        for kk in range(int(d // 3.5)):
+            m = int(SR * 0.6); u = np.arange(m) / SR
+            put(bp(np.sign(np.sin(2 * np.pi * (70 + 30 * u) * u)) * 1.0, 150, 1200) * np.sin(np.pi * u / u[-1]) * 0.01, a + 1 + kk * 3.5 + rng.random(), pan=0.5)
+        if o.get('walk', True):
+            for kk in range(int(d * 1.6)):
+                m = int(SR * 0.08); put(lp(rng.normal(0, 1, m), 900) * env(m, 0.002, 0.02) * 0.03, a + kk / 1.6)
+    elif sc == 'wedding':  # crowd chatter + laughter, cutlery and glasses (no music)
+        out[:] += ((bp(PINK, 250, 2500) * 0.05 * (0.7 + 0.3 * np.sin(T * 0.4)) + lp(BROWN, 120) * 0.015) * w)[:, None]
+        for kk in range(int(d * 1.5)):
+            put(bell(rng.uniform(2500, 4200), 0.04) * 0.012, a + rng.random() * d, pan=rng.uniform(-0.8, 0.8))
+        for kk in range(int(d // 4)):
+            m = int(SR * 0.8); u = np.arange(m) / SR
+            put(bp(np.sin(2 * np.pi * 240 * u) * (np.sin(2 * np.pi * 6 * u) > 0), 300, 2000) * np.sin(np.pi * u / u[-1]) * 0.006, a + 1 + kk * 4 + rng.random(), pan=rng.uniform(-0.7, 0.7))
     elif sc == 'black':
         out[:] += (lp(BROWN, 120) * 0.04 * win(a, b, 1.0, 1.0))[:, None]
     a = b
