@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-07-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Allahu",
+  "akbar.”",
+  "door."
+ ],
+ "post": {
+  "caption": "20 orders tonight. 0 prayers in 4 months. 🤍\n\n9:47 p.m., rain, order 14 of 20. Isha was called an hour ago and you didn’t even hear it. Four months since your last prayer. “Too late now,” you think. Then a red light, and across the street, a green minaret. Still lit.\n\n“Do not despair of the mercy of Allah.” (39:53)\n\nYou park the scooter. Helmet off. Shoes off. Four months away, and He never closed the door.\n\nThis morning: pray Dhuhr on time. Just one. Start there.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #comebacktoallah #tawbah #mercy",
+  "youtube_title": "20 orders tonight. 0 prayers in 4 months 🤍 #islam #salah"
+ },
+ "hook": {
+  "text": "20 orders tonight. 0 prayers in 4 months.",
+  "gold": [
+   "20",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 6.07
+ },
+ "verses": [
+  {
+   "text": "“Do not despair of the mercy of Allah.”",
+   "ref": "Surah Az-Zumar — 39:53",
+   "t0": 36.16,
+   "t1": 44.15
+  }
+ ],
+ "end": {
+  "text": "20 doors knocked for work. When will you knock on His?",
+  "gold": "This morning: pray Dhuhr on time. Just one. Start there.",
+  "t0": 60.93,
+  "goldT0": 62.33,
+  "t1": 70.49
+ },
+ "captions": [
+  [
+   6.17,
+   13.03,
+   "9:47 p.m. Rain. Order 14 of 20."
+  ],
+  [
+   13.13,
+   18.42,
+   "Four minutes to the next door. Always four minutes."
+  ],
+  [
+   18.52,
+   23.13,
+   "Isha was called an hour ago. You didn’t even hear it."
+  ],
+  [
+   23.23,
+   28.76,
+   "Four months since your last prayer. “Too late now,” you think."
+  ],
+  [
+   28.86,
+   35.47,
+   "Red light. Across the street, a green minaret. Still lit."
+  ],
+  [
+   45.15,
+   49.84,
+   "You park the scooter. Helmet off. Shoes off."
+  ],
+  [
+   49.94,
+   55.53,
+   "Wet sleeves. Shaking hands. “Allahu akbar.”"
+  ],
+  [
+   55.63,
+   60.33,
+   "Four months away. And He never closed the door."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "scooter",
+   "dur": 35.77,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.79
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 16.37,
+   "opts": {
+    "night": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.56
+  }
+ ],
+ "hud": [
+  {
+   "label": "ORDERS TONIGHT",
+   "time": "14 / 20",
+   "sub": "PRAYERS: 0 IN 4 MONTHS",
+   "t0": 6.17,
+   "t1": 35.47,
+   "box": true
+  },
+  {
+   "label": "PRAYERS",
+   "time": "1",
+   "sub": "ISHA · 10:12 P.M.",
+   "t0": 45.15,
+   "t1": 60.33,
+   "box": true
+  }
+ ]
+}

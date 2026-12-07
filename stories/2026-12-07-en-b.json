@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-07-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Jumu‘ah",
+  "Friday."
+ ],
+ "post": {
+  "caption": "52 floors for one meeting. 0 steps to Jumu‘ah. 🤍\n\nFriday, 12:58. The meeting of the year. Floor 33: a reminder, “Jumu‘ah, 1:15 p.m.”, swiped away. Third Friday in a row. Floor 52: far below, a green minaret, and men walking toward it.\n\n“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade.” (62:9)\n\nGround floor. “Back at 2.” The deal can wait an hour. This couldn’t wait another Friday.\n\nBefore 5 p.m. today: put Jumu‘ah in your calendar. Every Friday.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #jumuah #friday #salah #career",
+  "youtube_title": "52 floors for one meeting. 0 steps to Jumu‘ah 🤍 #islam #jumuah"
+ },
+ "hook": {
+  "text": "52 floors for one meeting. 0 steps to Jumu‘ah.",
+  "gold": [
+   "52",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 6.09
+ },
+ "verses": [
+  {
+   "text": "“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade.”",
+   "ref": "Surah Al-Jumu'ah — 62:9",
+   "t0": 36.29,
+   "t1": 51.63
+  }
+ ],
+ "end": {
+  "text": "52 floors for a deal. How many steps for Allah?",
+  "gold": "Before 5 p.m. today: put Jumu‘ah in your calendar. Every Friday.",
+  "t0": 66.61,
+  "goldT0": 68.02,
+  "t1": 74.85
+ },
+ "captions": [
+  [
+   6.19,
+   11.9,
+   "Friday, 12:58. Floor 1. The meeting of the year."
+  ],
+  [
+   12.0,
+   15.29,
+   "Floor 18. Your slides, one last time."
+  ],
+  [
+   15.39,
+   23.16,
+   "Floor 33. A reminder: “Jumu‘ah, 1:15 p.m.” Swiped away."
+  ],
+  [
+   23.26,
+   27.63,
+   "Third Friday in a row. “Next week,” you said."
+  ],
+  [
+   27.73,
+   35.59,
+   "Floor 52. Far below, a green minaret. Men walking toward it."
+  ],
+  [
+   52.63,
+   56.28,
+   "Ground floor. You text: “Back at 2.”"
+  ],
+  [
+   56.38,
+   61.36,
+   "Two streets. The courtyard. Cold water on your face."
+  ],
+  [
+   61.46,
+   66.02,
+   "The deal can wait an hour. This couldn’t wait another Friday."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "elevator",
+   "dur": 35.89,
+   "opts": {
+    "floors": [
+     1,
+     52
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 16.14
+  },
+  {
+   "scene": "courtyard",
+   "dur": 14.59,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.23
+  }
+ ],
+ "hud": [
+  {
+   "label": "FRIDAYS MISSED",
+   "time": "3",
+   "sub": "MEETINGS THIS WEEK: 12",
+   "t0": 6.19,
+   "t1": 35.59,
+   "box": true
+  },
+  {
+   "label": "JUMU‘AH",
+   "time": "1:15",
+   "sub": "ON TIME",
+   "t0": 52.63,
+   "t1": 66.02,
+   "box": true
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-07-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah,",
+  "barakah",
+  "du’a"
+ ],
+ "post": {
+  "caption": "200 photos of your sister’s wedding. 0 du’as for her. 🤍\n\n8:40 p.m. Amina on the stage, you behind your phone. Photo, video, story. Then Dad stands up and raises his hands. The hall goes quiet. Everyone is making du’a for her. You’re still recording.\n\n“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.” (2:186)\n\nMidnight, on the balcony. You open her photo. Not to post it. To pray for her. “O Allah, put barakah in her home.”\n\nTonight: one du’a for someone you love. By name.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #nikah #family #sister",
+  "youtube_title": "200 photos of her wedding. 0 du’as for her 🤍 #islam #dua"
+ },
+ "hook": {
+  "text": "200 photos of your sister’s wedding. 0 du’as for her.",
+  "gold": [
+   "200",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 6.32
+ },
+ "verses": [
+  {
+   "text": "“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.”",
+   "ref": "Surah Al-Baqarah — 2:186",
+   "t0": 34.25,
+   "t1": 48.67
+  }
+ ],
+ "end": {
+  "text": "200 photos for her. How many du’as?",
+  "gold": "Tonight: one du’a for someone you love. By name.",
+  "t0": 69.5,
+  "goldT0": 70.9,
+  "t1": 78.63
+ },
+ "captions": [
+  [
+   6.42,
+   14.02,
+   "8:40 p.m. Amina on the stage. You, behind your phone."
+  ],
+  [
+   14.12,
+   21.33,
+   "Photo. Video. Story. 200 shots, every angle."
+  ],
+  [
+   21.43,
+   28.42,
+   "Then Dad stands up. He raises his hands. The hall goes quiet."
+  ],
+  [
+   28.52,
+   33.55,
+   "Everyone is making du’a for her. You’re still recording."
+  ],
+  [
+   49.67,
+   56.66,
+   "Midnight. Back home, on the balcony. The city asleep."
+  ],
+  [
+   56.76,
+   61.89,
+   "You open her photo. Not to post it. To pray for her."
+  ],
+  [
+   61.99,
+   68.9,
+   "“O Allah, put barakah in her home.” Her name. Out loud."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "wedding",
+   "dur": 33.85,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 15.22
+  },
+  {
+   "scene": "balcony",
+   "dur": 20.43,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.13
+  }
+ ],
+ "hud": [
+  {
+   "label": "PHOTOS TAKEN",
+   "time": "200",
+   "sub": "DU’AS FOR AMINA: 0",
+   "t0": 6.42,
+   "t1": 33.55,
+   "box": true
+  },
+  {
+   "label": "DU’AS FOR AMINA",
+   "time": "1",
+   "sub": "12:04 A.M.",
+   "t0": 49.67,
+   "t1": 68.9,
+   "box": true
+  }
+ ]
+}
