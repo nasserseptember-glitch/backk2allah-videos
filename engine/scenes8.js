@@ -196,9 +196,9 @@ function sceneBarber(t, dur, o) {
   const CW = M4.camWorld(cam.pos, cam.target, cam.up);
   if (o.hold === 'phone') { objs.push(...phone(CW, [0.03, -0.25, -0.42], [-0.45, 0, 0.05], scrNotifK(o.clock || '17:20'), null, 1.2), ...povArm(CW, [0.28, -0.7, 0.05], [0.04, -0.32, -0.42], POV_SLEEVE(), POV_SKIN(), [0.4, -0.3, 0])); }
   if (o.hold === 'tasbih') {
-    const HP = [0.02, -0.3, -0.46]; objs.push(...povArm(CW, [0.26, -0.72, 0.05], HP, POV_SLEEVE(), POV_SKIN(), [0.5, -0.2, 0]));
+    const HP = [-0.03, -0.22, -0.5]; objs.push(...povArm(CW, [0.34, -0.7, 0.1], HP, POV_SLEEVE(), POV_SKIN(), [0.5, -0.2, 0]));
     const step = Math.floor(t * 1.2);
-    for (let i = 0; i < 24; i++) { const a = i / 24 * PI * 2 + step * 0.26; objs.push(G(CW, M4.trs([HP[0] + Math.cos(a) * 0.05, HP[1] - 0.05 + Math.sin(a) * 0.06, HP[2] + 0.01], [0, 0, 0], [0.012, 0.012, 0.012]), 'sph', C('#1a5a4a'))); }
+    for (let i = 0; i < 24; i++) { const a = i / 24 * PI * 2 + step * 0.26; objs.push(G(CW, M4.trs([HP[0] + Math.cos(a) * 0.05, HP[1] + 0.06 + Math.sin(a) * 0.06, HP[2] + 0.04], [0, 0, 0], [0.012, 0.012, 0.012]), 'sph', C('#1a5a4a'))); }
   }
   return {
     objs, cam, sun: { dir: [0.2, -1, -0.5], col: C('#fff4e0', eve ? 0 : 0.6), on: !eve, center: [0, 0, -3], ext: 7 },
