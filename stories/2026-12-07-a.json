@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-07-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.99,
+  "text": "2 h 14 de film. 0 minute pour Isha.",
+  "gold": [
+   "Isha"
+  ]
+ },
+ "end": {
+  "text": "2 h 14 pour un film. Et pour Lui ?",
+  "gold": "Ce soir, prie Isha avant d’appuyer sur play.",
+  "t0": 54.45,
+  "goldT0": 55.65,
+  "t1": 61.21
+ },
+ "verses": [
+  {
+   "t0": 28.62,
+   "t1": 39.12,
+   "text": "« Accomplis la Salât pour te souvenir de Moi. »",
+   "ref": "Sourate Tâ-Hâ — 20:14"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "cinema",
+   "opts": {
+    "phone": true,
+    "clock": "18:52",
+    "lights": 0.72
+   },
+   "dur": 28.32
+  },
+  {
+   "scene": "black",
+   "dur": 11.1
+  },
+  {
+   "scene": "mosque_int",
+   "opts": {
+    "night": true,
+    "rows": 2,
+    "povBow": true
+   },
+   "dur": 14.73
+  },
+  {
+   "scene": "black",
+   "dur": 7.16
+  }
+ ],
+ "captions": [
+  [
+   5.07,
+   10.06,
+   "18 h 52. Ta poche vibre : « Isha »."
+  ],
+  [
+   10.14,
+   13.5,
+   "Tu retournes l’écran. « Après le film. »"
+  ],
+  [
+   13.58,
+   18.55,
+   "Une scène. Puis une autre. Puis deux heures."
+  ],
+  [
+   18.63,
+   22.59,
+   "Les lumières se rallument. Le générique défile."
+  ],
+  [
+   22.67,
+   27.99,
+   "Tout a une fin. Même ce film. Même cette vie."
+  ],
+  [
+   39.72,
+   45.05,
+   "21 h 20. La petite mosquée du coin, encore ouverte."
+  ],
+  [
+   45.13,
+   49.84,
+   "Tu ranges ton billet. Tu lèves les mains : Allahu akbar."
+  ],
+  [
+   49.92,
+   53.82,
+   "Quatre rak‘a. Plus courtes que la bande-annonce."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "FILM CE SOIR",
+   "time": "2H14",
+   "sub": "POUR ALLAH : 0 MIN",
+   "t0": 0.2,
+   "t1": 28.22,
+   "box": true
+  },
+  {
+   "label": "ISHA · ENCORE À L’HEURE",
+   "time": "21:20",
+   "sub": "4 RAK‘A · 6 MIN",
+   "t0": 39.62,
+   "t1": 54.05,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Isha",
+  "Salât",
+  "Moi",
+  "Allahu",
+  "akbar",
+  "fin",
+  "Lui"
+ ],
+ "post": {
+  "caption": "2 h 14 de film. 0 minute pour Isha. 🎬\n\n« Accomplis la Salât pour te souvenir de Moi. » (20:14)\n\nLe film a une fin. Cette vie aussi. Quatre rak‘a durent moins longtemps que la bande-annonce. Ce soir, prie Isha avant d’appuyer sur play.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #isha #priere #muslim #coran",
+  "youtube_title": "2 h 14 de film. 0 minute pour Isha. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
