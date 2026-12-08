@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-08-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "end.",
+  "Isha",
+  "chance"
+ ],
+ "post": {
+  "caption": "112 endings watched this year. Not one thought of yours. 🤍\n\nSunday, 4:10 p.m., row M. You guess every twist. The hero gets one last chance, and you love that part. Then the credits roll, the lights come on, and everyone stands. Nobody gets to stay after the end.\n\n“Every soul will taste death.” (3:185)\n\nOutside, snow. Fresh footprints lead to the mosque. Your last chance is still open.\n\nThis evening, before any screen: pray Maghrib on time.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #death #akhirah #salah #screentime",
+  "youtube_title": "112 endings watched. Not one thought of yours 🤍 #islam #reminder"
+ },
+ "hook": {
+  "text": "112 endings watched this year. Not one thought of yours.",
+  "gold": [
+   "112",
+   "yours."
+  ],
+  "t0": 0.3,
+  "t1": 6.47
+ },
+ "verses": [
+  {
+   "text": "“Every soul will taste death.”",
+   "ref": "Surah Al-Imran — 3:185",
+   "t0": 36.36,
+   "t1": 45.48
+  }
+ ],
+ "end": {
+  "text": "112 endings. Are you ready for yours?",
+  "gold": "This evening, before any screen: pray Maghrib on time.",
+  "t0": 62.37,
+  "goldT0": 63.97,
+  "t1": 70.75
+ },
+ "captions": [
+  [
+   6.57,
+   13.21,
+   "Sunday, 4:10 p.m. Row M. The last film of the weekend."
+  ],
+  [
+   13.31,
+   19.03,
+   "Popcorn. Phone on silent. Two hours gone in a blink."
+  ],
+  [
+   19.13,
+   22.32,
+   "You guess every twist before it comes."
+  ],
+  [
+   22.42,
+   27.04,
+   "The hero gets one last chance. You love that part."
+  ],
+  [
+   27.14,
+   30.84,
+   "Then the credits roll. The lights come on."
+  ],
+  [
+   30.94,
+   35.76,
+   "Everyone stands. Nobody gets to stay after the end."
+  ],
+  [
+   47.56,
+   52.91,
+   "Outside, snow. Fresh footprints lead to the mosque."
+  ],
+  [
+   53.01,
+   58.15,
+   "Isha in 20 minutes. Your last chance is still open."
+  ],
+  [
+   58.25,
+   62.07,
+   "You follow the footprints. You don’t look back."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "cinema",
+   "dur": 36.06,
+   "opts": {
+    "lights": 0.753
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11
+  },
+  {
+   "scene": "snow_street",
+   "dur": 15.31,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.68
+  }
+ ],
+ "hud": [
+  {
+   "label": "FILMS THIS YEAR",
+   "time": "112",
+   "sub": "ENDINGS SEEN: 112",
+   "t0": 6.57,
+   "t1": 35.76,
+   "box": true
+  },
+  {
+   "label": "ISHA",
+   "time": "6:32",
+   "sub": "LAST CHANCE · STILL OPEN",
+   "t0": 47.56,
+   "t1": 62.07,
+   "box": true
+  }
+ ]
+}

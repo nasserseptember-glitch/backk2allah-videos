@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-08-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "heart",
+  "SubhanAllah,",
+  "Him."
+ ],
+ "post": {
+  "caption": "17 minutes in the mirror today. 0 for your heart. 🤍\n\nThursday, 4:20 p.m., third in line at the barber. You check your hair in the window, then again. The old man beside you moves his tasbih, bead after bead. He smiles: “The cut lasts three weeks. This, I take with me.”\n\n“Unquestionably, by the remembrance of Allah hearts are assured.” (13:28)\n\nAfter Maghrib: cold water, slow breaths, SubhanAllah 33 times. No mirror needed.\n\nTonight, before Isha: five minutes of dhikr. Just you and Him.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dhikr #heart #tasbih #selfcare",
+  "youtube_title": "17 minutes in the mirror. 0 for your heart 🤍 #islam #dhikr"
+ },
+ "hook": {
+  "text": "17 minutes in the mirror today. 0 for your heart.",
+  "gold": [
+   "17",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 7.17
+ },
+ "verses": [
+  {
+   "text": "“Unquestionably, by the remembrance of Allah hearts are assured.”",
+   "ref": "Surah Ar-Ra'd — 13:28",
+   "t0": 48.25,
+   "t1": 59.3
+  }
+ ],
+ "end": {
+  "text": "17 minutes for your face. How many for your heart?",
+  "gold": "Tonight, before Isha: five minutes of dhikr. Just you and Him.",
+  "t0": 78.16,
+  "goldT0": 79.76,
+  "t1": 88.11
+ },
+ "captions": [
+  [
+   7.27,
+   15.02,
+   "Thursday, 4:20 p.m. Third in line. Clippers buzzing."
+  ],
+  [
+   15.12,
+   19.23,
+   "You check your hair in the window. Then again."
+  ],
+  [
+   19.33,
+   24.96,
+   "The old man beside you whispers. Over and over."
+  ],
+  [
+   25.06,
+   32.03,
+   "His fingers move along his tasbih. Bead after bead."
+  ],
+  [
+   32.13,
+   39.82,
+   "He smiles: “The cut lasts three weeks. This, I take with me.”"
+  ],
+  [
+   39.92,
+   47.65,
+   "Your turn. In the mirror, a face you fixed. A heart you forgot."
+  ],
+  [
+   60.2,
+   67.8,
+   "After Maghrib, the courtyard. Cold water. Slow breaths."
+  ],
+  [
+   67.9,
+   73.99,
+   "SubhanAllah, 33 times. No mirror needed."
+  ],
+  [
+   74.09,
+   77.86,
+   "Only Allah sees this one."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "barbershop",
+   "dur": 47.95,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.75
+  },
+  {
+   "scene": "courtyard",
+   "dur": 18.46,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.25
+  }
+ ],
+ "hud": [
+  {
+   "label": "IN THE MIRROR TODAY",
+   "time": "17 MIN",
+   "sub": "FOR YOUR HEART: 0 MIN",
+   "t0": 7.27,
+   "t1": 47.65,
+   "box": true
+  },
+  {
+   "label": "DHIKR",
+   "time": "5 MIN",
+   "sub": "SUBHANALLAH × 33",
+   "t0": 60.2,
+   "t1": 77.86,
+   "box": true
+  }
+ ],
+ "capBoxAlpha": 0.72
+}

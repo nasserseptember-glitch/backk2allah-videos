@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-08-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Fajr.",
+  "fifty",
+  "50"
+ ],
+ "post": {
+  "caption": "You’ve said “later” to Allah for 9 years. 🤍\n\n5:38 a.m., the harbour. Old Hamid mends his nets, like every morning. You tell him: “One day I’ll pray. When life slows down.” He laughs: “Son, the tide never waited for anyone.” Then the adhan rolls down from the hill. He drops the net and walks up.\n\n“Indeed, Allah loves those who are constantly repentant.” (2:222)\n\nYou follow him. Nine years of “later”, ended in fifty steps.\n\nToday, before Dhuhr: make wudu and pray two rak‘ahs.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tawbah #repentance #salah #fajr",
+  "youtube_title": "9 years of “later” for Allah. The tide doesn’t wait 🤍 #islam #tawbah"
+ },
+ "hook": {
+  "text": "You’ve said “later” to Allah for 9 years.",
+  "gold": [
+   "“later”",
+   "9"
+  ],
+  "t0": 0.3,
+  "t1": 5.47
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah loves those who are constantly repentant.”",
+   "ref": "Surah Al-Baqarah — 2:222",
+   "t0": 43.08,
+   "t1": 54.21
+  }
+ ],
+ "end": {
+  "text": "Still waiting for “later”?",
+  "gold": "Today, before Dhuhr: make wudu and pray two rak‘ahs.",
+  "t0": 66.45,
+  "goldT0": 68.05,
+  "t1": 75.28
+ },
+ "captions": [
+  [
+   5.57,
+   12.23,
+   "5:38 a.m. The harbour. You couldn’t sleep again."
+  ],
+  [
+   12.33,
+   19.83,
+   "Old Hamid mends his nets. Every morning, 5:40 sharp."
+  ],
+  [
+   19.93,
+   26.21,
+   "You tell him: “One day I’ll pray. When life slows down.”"
+  ],
+  [
+   26.31,
+   31.59,
+   "He laughs. “Son, the tide never waited for anyone.”"
+  ],
+  [
+   31.69,
+   37.56,
+   "Then the adhan rolls down from the hill. Fajr."
+  ],
+  [
+   37.66,
+   42.48,
+   "He drops the net. Wipes his hands. Walks up."
+  ],
+  [
+   55.11,
+   59.8,
+   "You follow him. Fifty steps up the hill."
+  ],
+  [
+   59.9,
+   66.15,
+   "9 years of “later.” Ended in 50 steps."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "harbor",
+   "dur": 42.78,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.83
+  },
+  {
+   "scene": "mosque_ext",
+   "dur": 11.84,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.13
+  }
+ ],
+ "hud": [
+  {
+   "label": "YEARS OF “LATER”",
+   "time": "9",
+   "sub": "BOATS OUT: 5:40",
+   "t0": 5.57,
+   "t1": 42.48,
+   "box": true
+  },
+  {
+   "label": "STEPS TO FAJR",
+   "time": "50",
+   "sub": "TODAY · NOT LATER",
+   "t0": 55.11,
+   "t1": 66.15,
+   "box": true
+  }
+ ]
+}
