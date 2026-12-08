@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-08-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.57,
+  "text": "47 commandes. Et toi, qui te porte ?",
+  "gold": [
+   "te",
+   "porte"
+  ]
+ },
+ "end": {
+  "text": "47 commandes. Et ce poids, tu le confies à qui ?",
+  "gold": "Ce soir, avant ta prochaine course : une sajda.",
+  "t0": 53.16,
+  "goldT0": 54.36,
+  "t1": 61.34
+ },
+ "verses": [
+  {
+   "t0": 25.29,
+   "t1": 37.53,
+   "text": "« Allah n'impose à aucune âme une charge supérieure à sa capacité. »",
+   "ref": "Sourate Al-Baqara — 2:286"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "scooter",
+   "opts": {},
+   "dur": 24.99
+  },
+  {
+   "scene": "black",
+   "dur": 12.85
+  },
+  {
+   "scene": "mosque_int",
+   "opts": {
+    "night": true,
+    "rows": 2,
+    "povBow": true
+   },
+   "dur": 14.93
+  },
+  {
+   "scene": "black",
+   "dur": 8.68
+  }
+ ],
+ "captions": [
+  [
+   4.65,
+   10.9,
+   "20 h 15. Il pleut. La 47ᵉ commande refroidit."
+  ],
+  [
+   10.98,
+   14.96,
+   "Le loyer est en retard. Ta mère a appelé deux fois."
+  ],
+  [
+   15.04,
+   20.24,
+   "Un feu rouge. Puis un autre. Puis tu n’en peux plus."
+  ],
+  [
+   20.32,
+   24.66,
+   "Au coin de la rue, la mosquée est encore allumée."
+  ],
+  [
+   38.23,
+   43.92,
+   "Tu poses le casque près de la porte. Ton cœur bat encore."
+  ],
+  [
+   44.0,
+   48.35,
+   "Le front au sol. Tu déposes tout ce que tu portais."
+  ],
+  [
+   48.43,
+   52.38,
+   "Quatre minutes. Puis tu repars, plus léger."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "COMMANDES AUJOURD’HUI",
+   "time": "47",
+   "sub": "PAUSES POUR ALLAH : 0",
+   "t0": 0.2,
+   "t1": 24.89,
+   "box": true
+  },
+  {
+   "label": "ISHA · ENTRE DEUX COURSES",
+   "time": "20:41",
+   "sub": "4 RAK‘A · 4 MIN",
+   "t0": 38.13,
+   "t1": 52.66,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "capacité",
+  "sajda",
+  "léger",
+  "front"
+ ],
+ "post": {
+  "caption": "47 commandes. Et toi, qui te porte ? 🛵\n\n« Allah n’impose à aucune âme une charge supérieure à sa capacité. » (2:286)\n\nLe loyer, la pluie, les appels manqués… Tu portes tout, tout seul. Ce soir, avant ta prochaine course, arrête-toi : une sajda. Pose tout.",
+  "hashtags": "#rappel #islam #rappelislamique #sabr #salat #rizq #muslim #coran",
+  "youtube_title": "47 commandes. Et toi, qui te porte ? #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

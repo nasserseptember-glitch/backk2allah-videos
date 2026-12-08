@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-08-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.84,
+  "text": "35 minutes à parler d’elle. Combien à parler à Allah ?",
+  "gold": [
+   "Allah"
+  ]
+ },
+ "end": {
+  "text": "35 minutes à parler d’elle. Et à Lui ?",
+  "gold": "Ce soir, quand ça commence : change de sujet.",
+  "t0": 55.01,
+  "goldT0": 56.21,
+  "t1": 61.65
+ },
+ "verses": [
+  {
+   "t0": 27.24,
+   "t1": 37.74,
+   "text": "« La Salât préserve de la turpitude et du blâmable. »",
+   "ref": "Sourate Al-ʿAnkabût — 29:45"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "wedding",
+   "opts": {
+    "couple": true
+   },
+   "dur": 26.94
+  },
+  {
+   "scene": "black",
+   "dur": 11.1
+  },
+  {
+   "scene": "courtyard",
+   "opts": {
+    "time": "night"
+   },
+   "dur": 16.56
+  },
+  {
+   "scene": "black",
+   "dur": 7.14
+  }
+ ],
+ "captions": [
+  [
+   5.92,
+   11.21,
+   "21 h 10. Le mariage de ton cousin. Table 7."
+  ],
+  [
+   11.29,
+   14.42,
+   "Quelqu’un chuchote : « Tu sais pourquoi elle a divorcé ? »"
+  ],
+  [
+   14.5,
+   18.24,
+   "Un rire. Puis un détail. Puis cent."
+  ],
+  [
+   18.32,
+   22.4,
+   "Elle est assise trois tables plus loin. Elle sourit."
+  ],
+  [
+   22.48,
+   26.61,
+   "Ton téléphone vibre : « Isha — pas encore priée »."
+  ],
+  [
+   38.44,
+   42.78,
+   "Tu te lèves. « Je reviens. » La mosquée est juste à côté."
+  ],
+  [
+   42.86,
+   47.8,
+   "L’eau de la fontaine. La fraîcheur. Le silence."
+  ],
+  [
+   47.88,
+   54.23,
+   "Quatre rak‘a. Et ta langue se repose enfin."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "À PARLER D’ELLE",
+   "time": "35 MIN",
+   "sub": "À PARLER À ALLAH : 0",
+   "t0": 0.2,
+   "t1": 26.84,
+   "box": true
+  },
+  {
+   "label": "ISHA · À CÔTÉ DE LA SALLE",
+   "time": "21:52",
+   "sub": "LA LANGUE AU REPOS",
+   "t0": 38.34,
+   "t1": 54.51,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Isha",
+  "Salât",
+  "Lui",
+  "rak‘a",
+  "silence"
+ ],
+ "post": {
+  "caption": "35 minutes à parler d’elle. Combien à parler à Allah ? 💍\n\n« La Salât préserve de la turpitude et du blâmable. » (29:45)\n\nUn mariage, une table, une rumeur. Puis l’adhan dans ta poche. La prochaine fois que la médisance commence à table, change de sujet. Et va prier.",
+  "hashtags": "#rappel #islam #rappelislamique #medisance #ghiba #salat #muslim #coran",
+  "youtube_title": "35 minutes à parler d’elle. Et à Allah ? #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

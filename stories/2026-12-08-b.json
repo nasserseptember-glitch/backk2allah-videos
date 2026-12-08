@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-08-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.58,
+  "text": "21 jours sans prier. Tu crois qu’Il t’a oublié ?",
+  "gold": [
+   "Il"
+  ]
+ },
+ "end": {
+  "text": "21 jours. Tu crois encore qu’Il t’a oublié ?",
+  "gold": "Ce soir, à Isha : deux rak‘a. Juste deux.",
+  "t0": 52.96,
+  "goldT0": 54.16,
+  "t1": 59.66
+ },
+ "verses": [
+  {
+   "t0": 27.41,
+   "t1": 37.91,
+   "text": "« Ton Seigneur ne t'a ni abandonné, ni détesté. »",
+   "ref": "Sourate Ad-Duhâ — 93:3"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "laundromat",
+   "opts": {
+    "phone": true
+   },
+   "dur": 27.11
+  },
+  {
+   "scene": "black",
+   "dur": 11.1
+  },
+  {
+   "scene": "waterfall",
+   "opts": {
+    "hands": 0.45
+   },
+   "dur": 14.36
+  },
+  {
+   "scene": "black",
+   "dur": 7.19
+  }
+ ],
+ "captions": [
+  [
+   4.66,
+   9.39,
+   "23 h 40. La laverie. Ton linge tourne."
+  ],
+  [
+   9.47,
+   14.21,
+   "Trois semaines. Tu as arrêté sans vraiment le décider."
+  ],
+  [
+   14.29,
+   18.48,
+   "Un jour raté. Puis deux. Puis la honte."
+  ],
+  [
+   18.56,
+   21.45,
+   "Et cette petite voix : « Il ne veut plus de toi. »"
+  ],
+  [
+   21.53,
+   26.78,
+   "Le tambour s’arrête. Tout est propre. Sauf ton cœur."
+  ],
+  [
+   38.61,
+   42.4,
+   "Samedi, 8 h. Tu marches jusqu’à la cascade."
+  ],
+  [
+   42.48,
+   46.81,
+   "L’eau glacée sur tes mains. Tes gestes reviennent."
+  ],
+  [
+   46.89,
+   52.18,
+   "Deux rak‘a sur un rocher. Il ne t’a jamais quitté."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "SANS PRIER",
+   "time": "21 JOURS",
+   "sub": "TAPIS : AU FOND DE L’ARMOIRE",
+   "t0": 0.2,
+   "t1": 27.01,
+   "box": true
+  },
+  {
+   "label": "RETOUR",
+   "time": "JOUR 1",
+   "sub": "2 RAK‘A · 4 MIN",
+   "t0": 38.51,
+   "t1": 52.46,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Seigneur",
+  "Isha",
+  "rak‘a",
+  "Il",
+  "jamais"
+ ],
+ "post": {
+  "caption": "21 jours sans prier. Tu crois qu’Il t’a oublié ? 🤍\n\n« Ton Seigneur ne t’a ni abandonné, ni détesté. » (93:3)\n\nLa honte te dit de rester loin. Lui t’attend. Pas besoin de tout rattraper ce soir : commence par Isha. Deux rak‘a. Juste deux.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #tawba #espoir #muslim #coran",
+  "youtube_title": "21 jours sans prier. Tu crois qu’Il t’a oublié ? #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
