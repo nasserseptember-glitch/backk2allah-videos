@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-09-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Allah.",
+  "du’a",
+  "Isha",
+  "Isha.",
+  "Karim",
+  "tongue."
+ ],
+ "post": {
+  "caption": "You prayed Isha. Then spent 40 minutes on his divorce. 🤍\n\nSaturday night, table nine at your cousin’s wedding. His divorce, his debts, his ex-wife’s family. You added a detail. Then Karim walked over, hugged you, and said: “Pray for me, brother. It’s been a hard year.”\n\n“Indeed, prayer prohibits immorality and wrongdoing.” (29:45)\n\nDriving home, you said his name again. This time, to Allah.\n\nToday, before Dhuhr: one du’a for the person you talked about.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #backbiting #gheebah #dua #salah",
+  "youtube_title": "40 minutes on his divorce. 0 du’as for him 🤍 #islam #reminder"
+ },
+ "hook": {
+  "text": "You prayed Isha. Then spent 40 minutes on his divorce.",
+  "gold": [
+   "Isha.",
+   "40"
+  ],
+  "t0": 0.3,
+  "t1": 5.3
+ },
+ "verses": [
+  {
+   "text": "“Indeed, prayer prohibits immorality and wrongdoing.”",
+   "ref": "Surah Al-Ankabut — 29:45",
+   "t0": 44.48,
+   "t1": 54.98
+  }
+ ],
+ "end": {
+  "text": "40 minutes about him. How many in du’a for him?",
+  "gold": "Today, before Dhuhr: one du’a for the person you talked about.",
+  "t0": 70.56,
+  "goldT0": 72.16,
+  "t1": 78.75
+ },
+ "captions": [
+  [
+   5.4,
+   11.19,
+   "Saturday, 10:40 p.m. Your cousin’s wedding. Table nine."
+  ],
+  [
+   11.29,
+   20.18,
+   "Someone whispers: “Did you hear about Karim?”"
+  ],
+  [
+   20.28,
+   25.41,
+   "His divorce. His debts. His ex-wife’s family."
+  ],
+  [
+   25.51,
+   28.95,
+   "You add a detail. Everyone leans in."
+  ],
+  [
+   29.05,
+   33.46,
+   "Forty minutes. Then Karim walks over to your table."
+  ],
+  [
+   33.56,
+   38.14,
+   "He hugs you: “Pray for me, brother. It’s been a hard year.”"
+  ],
+  [
+   38.24,
+   43.93,
+   "You prayed Isha an hour ago. It never reached your tongue."
+  ],
+  [
+   55.83,
+   60.35,
+   "Driving home. Rain. The radio off."
+  ],
+  [
+   60.45,
+   65.64,
+   "You say his name again. This time, to Allah."
+  ],
+  [
+   65.74,
+   70.31,
+   "“O Allah, make his hard year easy.”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "wedding",
+   "dur": 44.18,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.3
+  },
+  {
+   "scene": "car_night",
+   "dur": 15.08,
+   "opts": {
+    "clock": "23:52"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.49
+  }
+ ],
+ "hud": [
+  {
+   "label": "TALKING ABOUT KARIM",
+   "time": "40 MIN",
+   "sub": "DU’A FOR HIM: 0",
+   "t0": 5.4,
+   "t1": 43.93,
+   "box": true
+  },
+  {
+   "label": "DU’A FOR KARIM",
+   "time": "1",
+   "sub": "THE FIRST ONE TONIGHT",
+   "t0": 55.83,
+   "t1": 70.31,
+   "box": true
+  }
+ ]
+}

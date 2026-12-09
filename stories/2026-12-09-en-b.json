@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-09-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "SubhanAllah.",
+  "SubhanAllah",
+  "qibla.",
+  "Asr.",
+  "His",
+  "look."
+ ],
+ "post": {
+  "caption": "1,500 photos of His creation. Not one “SubhanAllah.” 🤍\n\nNinety minutes of trail to reach the falls, and you saw it all through a screen. Then the battery died. Silence. Cold water on your hands. For the first time, you actually looked.\n\n“So remember Me; I will remember you.” (2:152)\n\nFurther up, a flat rock. Asr. No photo. Just your forehead on His earth.\n\nBefore Maghrib today: step outside, look up, and say “SubhanAllah” 33 times.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #subhanallah #dhikr #nature #creation",
+  "youtube_title": "1,500 photos of His creation. Not one SubhanAllah 🤍 #islam #dhikr"
+ },
+ "hook": {
+  "text": "1,500 photos of His creation. Not one “SubhanAllah.”",
+  "gold": [
+   "1,500",
+   "“SubhanAllah.”"
+  ],
+  "t0": 0.3,
+  "t1": 5.8
+ },
+ "verses": [
+  {
+   "text": "“So remember Me; I will remember you.”",
+   "ref": "Surah Al-Baqarah — 2:152",
+   "t0": 42.02,
+   "t1": 52.52
+  }
+ ],
+ "end": {
+  "text": "1,500 photos. How many “SubhanAllah”?",
+  "gold": "Before Maghrib today: step outside, look up, and say “SubhanAllah” 33 times.",
+  "t0": 67.99,
+  "goldT0": 69.59,
+  "t1": 77.8
+ },
+ "captions": [
+  [
+   5.9,
+   12.65,
+   "Sunday, 2:40 p.m. Ninety minutes of trail. Finally, the falls."
+  ],
+  [
+   12.75,
+   18.84,
+   "Phone up. Photo. Video. Panorama. Again."
+  ],
+  [
+   18.94,
+   25.35,
+   "1,500 shots this year. Mountains, seas, skies."
+  ],
+  [
+   25.45,
+   28.26,
+   "Not once did you ask who made them."
+  ],
+  [
+   28.36,
+   33.76,
+   "Then your battery dies. Silence. Only the water."
+  ],
+  [
+   33.86,
+   37.94,
+   "You kneel. The water is so cold it hurts."
+  ],
+  [
+   38.04,
+   41.47,
+   "For the first time today, you actually look."
+  ],
+  [
+   53.37,
+   56.94,
+   "Further up, a flat rock. You face the qibla."
+  ],
+  [
+   57.04,
+   61.86,
+   "Asr. No photo. Just your forehead on His earth."
+  ],
+  [
+   61.96,
+   67.74,
+   "SubhanAllah. 33 times. One for each thing you saw."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "waterfall",
+   "dur": 41.72,
+   "opts": {
+    "hands": 0.81
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.3
+  },
+  {
+   "scene": "mountain",
+   "dur": 14.97,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 10.11
+  }
+ ],
+ "hud": [
+  {
+   "label": "PHOTOS THIS YEAR",
+   "time": "1,500",
+   "sub": "SUBHANALLAH: 0",
+   "t0": 5.9,
+   "t1": 41.47,
+   "box": true
+  },
+  {
+   "label": "SUBHANALLAH",
+   "time": "33",
+   "sub": "PHOTOS: 0",
+   "t0": 53.37,
+   "t1": 67.74,
+   "box": true
+  }
+ ]
+}

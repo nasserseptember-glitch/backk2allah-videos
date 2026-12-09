@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-09-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "He",
+  "Him.",
+  "Isha.",
+  "adhan.",
+  "back."
+ ],
+ "post": {
+  "caption": "Your 29th birthday. 3 messages. Allah never forgot you. 🤍\n\n10:40 p.m., overtime again, the glass lift climbing over a million lights. Not one of them waiting for you. Then, faint, from the street below: the adhan for Isha. You hadn’t prayed it, and still He called you.\n\n“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].” (93:3)\n\nTwenty minutes later, the last row. An old man beside you: “Salam, son.”\n\nTonight, after Isha: raise your hands. Tell Him about your day.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #loneliness #dua #isha #hope",
+  "youtube_title": "29 today. 3 messages. Allah never forgot you 🤍 #islam #reminder"
+ },
+ "hook": {
+  "text": "Your 29th birthday. 3 messages. Allah never forgot you.",
+  "gold": [
+   "29th",
+   "3",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 7.58
+ },
+ "verses": [
+  {
+   "text": "“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].”",
+   "ref": "Surah Ad-Duha — 93:3",
+   "t0": 40.9,
+   "t1": 51.4
+  }
+ ],
+ "end": {
+  "text": "3 messages today. Have you spoken to Him?",
+  "gold": "Tonight, after Isha: raise your hands. Tell Him about your day.",
+  "t0": 65.9,
+  "goldT0": 67.5,
+  "t1": 74.53
+ },
+ "captions": [
+  [
+   7.68,
+   14.19,
+   "10:40 p.m. Overtime again. The glass lift climbs."
+  ],
+  [
+   14.29,
+   18.72,
+   "Your phone: three messages. One is from your bank."
+  ],
+  [
+   18.82,
+   24.83,
+   "Below you, a million lights. Not one is waiting for you."
+  ],
+  [
+   24.93,
+   29.84,
+   "No cake. No candles. Just the hum of the lift."
+  ],
+  [
+   29.94,
+   34.39,
+   "Then, faint, from the street below: the adhan."
+  ],
+  [
+   34.49,
+   40.35,
+   "Isha. You haven’t prayed it. And still, He calls you."
+  ],
+  [
+   52.25,
+   56.1,
+   "Twenty minutes later. The last row of Isha."
+  ],
+  [
+   56.2,
+   61.2,
+   "An old man beside you: “Salam, son. Haven’t seen you before.”"
+  ],
+  [
+   61.3,
+   65.65,
+   "Twenty-nine years. And still, He brought you back."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "elevator",
+   "dur": 40.6,
+   "opts": {
+    "time": "night",
+    "floors": [
+     3,
+     41
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.3
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 14.0,
+   "opts": {
+    "night": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.93
+  }
+ ],
+ "hud": [
+  {
+   "label": "BIRTHDAY MESSAGES",
+   "time": "3",
+   "sub": "YOUR DU’A TODAY: 0",
+   "t0": 7.68,
+   "t1": 40.35,
+   "box": true
+  },
+  {
+   "label": "ISHA",
+   "time": "PRAYED",
+   "sub": "LAST ROW — NOT ALONE",
+   "t0": 52.25,
+   "t1": 65.65,
+   "box": true
+  }
+ ]
+}
