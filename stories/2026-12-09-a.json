@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-09-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.89,
+  "text": "52 étages en 8 ans. Vers Allah : 0 marche.",
+  "gold": [
+   "Allah",
+   "0",
+   "marche"
+  ]
+ },
+ "end": {
+  "text": "52 étages en 8 ans. Et vers Allah, combien de marches ?",
+  "gold": "Aujourd’hui : Maghrib à l’heure. Même au bureau.",
+  "t0": 56.23,
+  "goldT0": 57.43,
+  "t1": 63.0
+ },
+ "verses": [
+  {
+   "t0": 31.17,
+   "t1": 39.17,
+   "text": "« Toute âme goûtera la mort. »",
+   "ref": "Sourate Âl ʿImrân — 3:185"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "elevator",
+   "opts": {},
+   "dur": 30.67
+  },
+  {
+   "scene": "black",
+   "dur": 8.9
+  },
+  {
+   "scene": "office",
+   "opts": {
+    "screen": "mail",
+    "typing": false
+   },
+   "dur": 16.36
+  },
+  {
+   "scene": "black",
+   "dur": 7.37
+  }
+ ],
+ "captions": [
+  [
+   5.97,
+   10.2,
+   "16 h 31. Ton nouveau badge : « Directeur adjoint »."
+  ],
+  [
+   10.28,
+   13.62,
+   "Huit ans de soirées au bureau pour ce bouton."
+  ],
+  [
+   13.7,
+   20.96,
+   "18ᵉ. 30ᵉ. 41ᵉ. La ville rapetisse sous tes pieds."
+  ],
+  [
+   21.04,
+   26.98,
+   "En bas, un minaret s’allume. Maghrib. Tu ne l’entends plus d’ici."
+  ],
+  [
+   27.06,
+   30.34,
+   "Un jour, tous les ascenseurs redescendent."
+  ],
+  [
+   39.87,
+   45.62,
+   "Ton nouveau bureau. Avant d’ouvrir l’ordinateur, tu cherches la qibla."
+  ],
+  [
+   45.7,
+   51.88,
+   "Ta veste en guise de tapis. Trois rak‘a, face à la ville."
+  ],
+  [
+   51.96,
+   55.6,
+   "Le plus haut que tu sois monté aujourd’hui : le front au sol."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "ÉTAGE · NOUVEAU POSTE",
+   "time": "52",
+   "sub": "VERS ALLAH : 0 MARCHE",
+   "t0": 0.2,
+   "t1": 30.57,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB · 52ᵉ ÉTAGE",
+   "time": "16:44",
+   "sub": "LE FRONT AU SOL",
+   "t0": 39.77,
+   "t1": 55.83,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "qibla",
+  "Maghrib",
+  "front",
+  "sol",
+  "redescendent"
+ ],
+ "post": {
+  "caption": "52 étages en 8 ans. Vers Allah : 0 marche. 🏙️\n\n« Toute âme goûtera la mort. » (3:185)\n\nLa promotion, le badge, le bureau au 52ᵉ… Un jour, tous les ascenseurs redescendent. Aujourd’hui, prie Maghrib à l’heure. Même au bureau. Le plus haut que tu puisses monter, c’est le front au sol.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #maghrib #travail #muslim #coran",
+  "youtube_title": "52 étages en 8 ans. Vers Allah : 0 marche. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

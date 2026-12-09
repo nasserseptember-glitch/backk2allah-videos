@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-09-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.85,
+  "text": "312 € dépensés cette semaine. 0 € pour Allah.",
+  "gold": [
+   "0",
+   "€",
+   "Allah"
+  ]
+ },
+ "end": {
+  "text": "312 € pour toi cette semaine. Et pour Allah ?",
+  "gold": "Ce soir, donne cinq euros. En secret.",
+  "t0": 57.53,
+  "goldT0": 58.73,
+  "t1": 64.12
+ },
+ "verses": [
+  {
+   "t0": 45.98,
+   "t1": 56.83,
+   "text": "« Quiconque fait un bien fût-ce du poids d'un atome, le verra. »",
+   "ref": "Sourate Az-Zalzala — 99:7"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "checkout",
+   "opts": {
+    "pay": 0.8
+   },
+   "dur": 31.54
+  },
+  {
+   "scene": "scooter",
+   "opts": {},
+   "dur": 13.94
+  },
+  {
+   "scene": "black",
+   "dur": 11.75
+  },
+  {
+   "scene": "black",
+   "dur": 7.19
+  }
+ ],
+ "captions": [
+  [
+   6.93,
+   13.62,
+   "Hier, 21 h 40. La caisse du supermarché. Ton panier déborde."
+  ],
+  [
+   13.7,
+   18.76,
+   "Devant toi, un livreur, casque à la main, compte ses pièces."
+  ],
+  [
+   18.84,
+   23.95,
+   "Il lui manque 6,40 €. Il repose le lait. Puis le pain."
+  ],
+  [
+   24.03,
+   28.69,
+   "Il ne lève pas les yeux. Ta carte est déjà dans ta main."
+  ],
+  [
+   28.77,
+   31.21,
+   "« Mettez les siens avec les miens. »"
+  ],
+  [
+   31.84,
+   35.52,
+   "Lui repart sous la pluie. Quatorze courses encore."
+  ],
+  [
+   35.6,
+   39.99,
+   "Il ne connaît pas ton nom. Ce soir, il mange quand même."
+  ],
+  [
+   40.07,
+   45.15,
+   "Personne ne l’a vu. Sauf Celui qui voit tout."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "DÉPENSÉ CETTE SEMAINE",
+   "time": "312 €",
+   "sub": "SADAQA : 0 €",
+   "t0": 0.2,
+   "t1": 31.44,
+   "box": true
+  },
+  {
+   "label": "SADAQA · HIER SOIR",
+   "time": "6,40 €",
+   "sub": "PERSONNE NE L’A VU",
+   "t0": 31.74,
+   "t1": 45.38,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Celui",
+  "atome",
+  "secret",
+  "pain",
+  "Allah"
+ ],
+ "post": {
+  "caption": "312 € dépensés cette semaine. 0 € pour Allah. 🛒\n\n« Quiconque fait un bien fût-ce du poids d'un atome, le verra. » (99:7)\n\nUn livreur repose le pain à la caisse. Il lui manque 6,40 €. Personne ne l’a vu… sauf Celui qui voit tout. Ce soir, donne cinq euros. En secret.",
+  "hashtags": "#rappel #islam #rappelislamique #sadaqa #aumone #generosite #muslim #coran",
+  "youtube_title": "312 € dépensés cette semaine. 0 € pour Allah. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

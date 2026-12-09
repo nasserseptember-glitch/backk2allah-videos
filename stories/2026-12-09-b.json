@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-09-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 3.83,
+  "text": "19 jours sans appeler ta mère. Elle, elle compte.",
+  "gold": [
+   "mère",
+   "compte"
+  ]
+ },
+ "end": {
+  "text": "19 jours sans l’appeler. Elle t’a cité dans chaque dua.",
+  "gold": "Appelle-la ce soir. Avant Isha.",
+  "t0": 56.7,
+  "goldT0": 57.9,
+  "t1": 61.88
+ },
+ "verses": [
+  {
+   "t0": 31.06,
+   "t1": 41.63,
+   "text": "« Je suis tout proche : Je réponds à l'appel de celui qui Me prie quand il Me prie. »",
+   "ref": "Sourate Al-Baqara — 2:186"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "bus_stop",
+   "opts": {
+    "phone": true
+   },
+   "dur": 10.35
+  },
+  {
+   "scene": "barbershop",
+   "opts": {
+    "hold": "phone",
+    "time": "evening"
+   },
+   "dur": 20.21
+  },
+  {
+   "scene": "black",
+   "dur": 11.47
+  },
+  {
+   "scene": "balcony",
+   "opts": {
+    "time": "night",
+    "tea": false
+   },
+   "dur": 14.37
+  },
+  {
+   "scene": "black",
+   "dur": 5.78
+  }
+ ],
+ "captions": [
+  [
+   3.91,
+   10.02,
+   "Samedi, 16 h 50. Il pleut. Tu réponds à trois groupes."
+  ],
+  [
+   10.65,
+   15.63,
+   "Chez le coiffeur, un vieux monsieur décroche : « Oui, mon fils. »"
+  ],
+  [
+   15.71,
+   21.68,
+   "Il sourit : « Il m’appelle chaque samedi. Depuis quinze ans. »"
+  ],
+  [
+   21.76,
+   25.59,
+   "Ton journal d’appels : « Maman — il y a 19 jours »."
+  ],
+  [
+   25.67,
+   30.23,
+   "Elle, chaque nuit, elle appelle Quelqu’un. Pour toi."
+  ],
+  [
+   42.33,
+   46.51,
+   "19 h 02. Le balcon. Tu appuies sur « Maman »."
+  ],
+  [
+   46.59,
+   51.0,
+   "Une sonnerie. Elle décroche déjà : « Mon fils ! »"
+  ],
+  [
+   51.08,
+   56.07,
+   "Tu ne dis rien d’important. Elle, elle pleure un peu."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "DERNIER APPEL · MAMAN",
+   "time": "19 J",
+   "sub": "SES DUA POUR TOI : CHAQUE NUIT",
+   "t0": 0.2,
+   "t1": 10.25,
+   "box": true
+  },
+  {
+   "label": "DERNIER APPEL · MAMAN",
+   "time": "19 J",
+   "sub": "SES DUA POUR TOI : CHAQUE NUIT",
+   "t0": 10.55,
+   "t1": 30.46,
+   "box": true
+  },
+  {
+   "label": "APPEL EN COURS · MAMAN",
+   "time": "38 MIN",
+   "sub": "« QU’ALLAH TE PROTÈGE »",
+   "t0": 42.23,
+   "t1": 56.3,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Maman",
+  "Quelqu’un",
+  "proche",
+  "fils",
+  "dua",
+  "Isha"
+ ],
+ "post": {
+  "caption": "19 jours sans appeler ta mère. Elle, elle compte. 📞\n\n« Je suis tout proche : Je réponds à l'appel de celui qui Me prie quand il Me prie. » (2:186)\n\nToi, tu réponds à tout le monde. Elle, chaque nuit, elle parle de toi à Allah. Appelle-la ce soir. Avant Isha. Tu n’as rien d’important à dire : ta voix lui suffit.",
+  "hashtags": "#rappel #islam #rappelislamique #parents #mere #dua #muslim #coran",
+  "youtube_title": "19 jours sans appeler ta mère. Elle, elle compte. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
