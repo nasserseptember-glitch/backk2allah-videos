@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-10-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.53,
+  "text": "41 fois tes mails aujourd’hui. Et Allah, tu Lui as demandé ?",
+  "gold": [
+   "41",
+   "Allah"
+  ]
+ },
+ "end": {
+  "text": "41 fois tes mails. Et une seule fois, Lui ?",
+  "gold": "Ce soir, avant de dormir : deux rak’as. Dis-Lui tout.",
+  "t0": 57.48,
+  "goldT0": 58.78,
+  "t1": 64.84
+ },
+ "verses": [
+  {
+   "t0": 27.05,
+   "t1": 36.85,
+   "text": "« À côté de la difficulté est, certes, une facilité. »",
+   "ref": "Sourate Ash-Sharh — 94:5-6"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "waterfall",
+   "dur": 26.75,
+   "opts": {
+    "hands": 0.6
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "mountain",
+   "dur": 20.03
+  },
+  {
+   "scene": "black",
+   "dur": 7.66
+  }
+ ],
+ "captions": [
+  [
+   6.61,
+   12.44,
+   "L’entretien était mardi. Toujours rien. Ton pouce, lui, rafraîchit."
+  ],
+  [
+   12.52,
+   16.94,
+   "Samedi, 14 h 20. Ton ami t’a traîné en forêt."
+  ],
+  [
+   17.02,
+   22.47,
+   "Tu t’agenouilles. L’eau est glacée. Tu respires, enfin."
+  ],
+  [
+   22.55,
+   26.42,
+   "Tu as tout demandé aux gens. Jamais à Lui."
+  ],
+  [
+   37.6,
+   44.98,
+   "Dimanche, à l’aube. Le sommet. Tu as prié Fajr sur un rocher."
+  ],
+  [
+   45.06,
+   51.15,
+   "Puis tu Lui as tout dit. Le poste. Le loyer. La peur."
+  ],
+  [
+   51.23,
+   56.7,
+   "La réponse n’est pas encore venue. La paix, si."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "BOÎTE MAIL · VÉRIFIÉE",
+   "time": "41×",
+   "sub": "DUA POUR CE POSTE : 0",
+   "t0": 0.2,
+   "t1": 26.55,
+   "box": true
+  },
+  {
+   "label": "FAJR · 1 412 M",
+   "time": "DUA",
+   "sub": "RÉPONSE : ENTRE SES MAINS",
+   "t0": 37.35,
+   "t1": 57.08,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Lui",
+  "Allah",
+  "Fajr",
+  "paix",
+  "rak’as"
+ ],
+ "post": {
+  "caption": "41 fois tes mails aujourd’hui. Et Allah, tu Lui as demandé ? 🌊\n\n« À côté de la difficulté est, certes, une facilité. » (94:5-6)\n\nTu as tout demandé aux gens. Jamais à Lui. Ce soir, avant de dormir : deux rak’as. Dis-Lui tout : le poste, le loyer, la peur.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #tawakkul #confiance #muslim #coran",
+  "youtube_title": "41 fois tes mails aujourd’hui. Et Allah ? #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

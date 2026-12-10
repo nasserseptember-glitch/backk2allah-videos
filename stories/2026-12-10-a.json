@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-10-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.3,
+  "text": "Elle avait 6 ans hier. Ce soir, elle se marie.",
+  "gold": [
+   "6",
+   "marie"
+  ]
+ },
+ "end": {
+  "text": "Elle avait 6 ans hier. Demain, tu en auras 60.",
+  "gold": "Ce soir, prie Isha. Et nomme-la dans ta dua.",
+  "t0": 53.69,
+  "goldT0": 54.99,
+  "t1": 61.09
+ },
+ "verses": [
+  {
+   "t0": 32.82,
+   "t1": 42.62,
+   "text": "« La vie présente n'est que jouissance trompeuse. »",
+   "ref": "Sourate Al-Hadîd — 57:20"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "kids_room",
+   "dur": 14.49,
+   "opts": {
+    "tuck": 0.45
+   }
+  },
+  {
+   "scene": "wedding",
+   "dur": 18.03
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "wudu",
+   "dur": 10.47
+  },
+  {
+   "scene": "black",
+   "dur": 7.7
+  }
+ ],
+ "captions": [
+  [
+   5.38,
+   10.31,
+   "2008. Tu bordais ta petite sœur sous les étoiles du plafond."
+  ],
+  [
+   10.39,
+   14.45,
+   "Tu te disais : « Plus tard, je serai un homme pieux. »"
+  ],
+  [
+   14.53,
+   21.02,
+   "Ce soir, 22 h 47. Elle est en blanc, sous l’arche de fleurs."
+  ],
+  [
+   21.1,
+   25.21,
+   "Dix-huit ans. Comme un clignement d’yeux."
+  ],
+  [
+   25.29,
+   28.63,
+   "Elle te serre fort : « Prie pour moi, grand frère. »"
+  ],
+  [
+   28.71,
+   32.19,
+   "Tu souris. Ta dernière prière date de l’été."
+  ],
+  [
+   43.37,
+   49.16,
+   "23 h 58. Ton appartement. L’eau froide sur tes mains."
+  ],
+  [
+   49.24,
+   52.91,
+   "Ta première dua depuis des mois : son prénom."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "ELLE AVAIT 6 ANS · ELLE EN A 24",
+   "time": "18 ANS",
+   "sub": "TA PRIÈRE : « PLUS TARD »",
+   "t0": 0.2,
+   "t1": 32.32,
+   "box": true
+  },
+  {
+   "label": "WUDU · 23:58",
+   "time": "DUA",
+   "sub": "SON PRÉNOM EN PREMIER",
+   "t0": 43.120000000000005,
+   "t1": 53.29,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "sœur",
+  "Prie",
+  "dua",
+  "Isha",
+  "prière",
+  "pieux"
+ ],
+ "post": {
+  "caption": "Elle avait 6 ans hier. Ce soir, elle se marie. 🤍\n\n« La vie présente n'est que jouissance trompeuse. » (57:20)\n\n18 ans sont passés comme un clignement d’yeux. Et ton « plus tard » n’a pas bougé d’un jour. Ce soir, prie Isha. Et nomme-la dans ta dua.",
+  "hashtags": "#rappel #islam #rappelislamique #temps #famille #priere #dua #muslim",
+  "youtube_title": "Elle avait 6 ans hier. Ce soir, elle se marie. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
