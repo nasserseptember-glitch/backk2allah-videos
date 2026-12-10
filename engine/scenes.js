@@ -475,6 +475,7 @@ function sceneLiving(t, dur, o) {
   objs.push(B([-1.2, 1.9, -4.24], [0.8, 0.55, 0.03], C('#d9b25a'))); objs.push(B([-1.2, 1.9, -4.22], [0.7, 0.45, 0.03], C('#1f3a2c')));
   // camera on sofa
   let pos = [0.45, 1.18, 1.0], target = [0.1, 0.95, -2.5], up = [0, 1, 0];
+  if (o.lookMother) { const k = 0.9 + 0.1 * Math.sin(tl * 0.12); target = lerp3([0.1, 0.95, -2.5], [-1.85, 0.9, -1.1], 0.85 * k); }  // opt: frame the mother in her armchair
   const breathe = Math.sin(tl * 1.4) * 0.006;
   pos = add(pos, [0, breathe, 0]);
   // collapse: tilt sideways, fall to the left onto sofa

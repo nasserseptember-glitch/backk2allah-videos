@@ -115,7 +115,7 @@ Brand **Back2Allah ARB, blogId 7763307** (Instagram @back2allah_arb, TikTok @Bac
 - `segments`: lijst van `{scene, dur, opts}`; scenes:
   - `bed_dawn` — in bed, vóór zonsopgang. opts: `phone: "alarm"|"feed"|"none"`, `clock`, `sub` (tekst op alarmscherm), `snoozeAt` (s, duim drukt "Répéter"), `lowerPhone` (telefoon zakt op het einde)
   - `street` — wandelen door de stad met telefoon. opts: `dayFrom`/`dayTo` (0 = middag, 1 = zonsondergang), `clock` (op telefoonscherm), `phone: false`
-  - `living` — woonkamer 's avonds, moeder in zetel, tv, kaars. opts: `collapseAt` (s; camera valt om, zwart — alleen voor "dood"-verhalen)
+  - `living` — woonkamer 's avonds, moeder in zetel, tv, kaars. opts: `collapseAt` (s; camera valt om, zwart — alleen voor "dood"-verhalen), `lookMother: true` (camera kijkt naar de moeder in de zetel i.p.v. de tv)
   - `grave` — donker graf, liggend naar boven. opts: `pulses` (s, lichtpulsen bij grote tekst), `flashEnd`
   - `bed_morning` — wakker worden in ochtendzon, gebedskleed in zonnestraal. opts: `clock`, `sub`, `flashIn`, `wake: false` (geen wazig-openen)
   - `mosque_ext` — naar de moskee wandelen, minaretten, verlichte deur. opts: `time: "night"|"dawn"`, `speed`
