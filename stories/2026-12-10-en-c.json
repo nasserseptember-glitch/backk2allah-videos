@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-10-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Him.",
+  "Him?",
+  "forgiveness.",
+  "rak’ahs"
+ ],
+ "post": {
+  "caption": "40 nights awake at 3 a.m. for her. 0 for Allah. 🤍\n\n3:12 a.m. She cries, and you’re up before the second sob. Bottle. Rocking. The same lullaby for the fortieth night. At dawn on the quay, an old fisherman folds his prayer mat: “Up all night too? I spent mine with Him.”\n\n“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.” (51:17-18)\n\nSame hour. Same tired eyes. Now, for both of you.\n\nTonight, when she wakes: after the bottle, two rak’ahs.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tahajjud #parenthood #muslimparents #qiyam",
+  "youtube_title": "40 nights awake at 3 a.m. for her. 0 for Allah 🤍 #islam #reminder #tahajjud"
+ },
+ "hook": {
+  "text": "40 nights awake at 3 a.m. for her. 0 for Allah.",
+  "gold": [
+   "40",
+   "3",
+   "0",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 7.13
+ },
+ "verses": [
+  {
+   "text": "“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.”",
+   "ref": "Surah Adh-Dhariyat — 51:17-18",
+   "t0": 42.13,
+   "t1": 56.92
+  }
+ ],
+ "end": {
+  "text": "40 nights awake for her. One for Him?",
+  "gold": "Tonight, when she wakes: after the bottle, two rak’ahs.",
+  "t0": 74.21,
+  "goldT0": 75.81,
+  "t1": 83.52
+ },
+ "captions": [
+  [
+   7.23,
+   13.02,
+   "3:12 a.m. She cries. You’re up before the second sob."
+  ],
+  [
+   13.12,
+   18.78,
+   "Bottle. Rocking. The same lullaby, for the fortieth night."
+  ],
+  [
+   18.88,
+   23.61,
+   "Your eyes burn. You’d still do a thousand more."
+  ],
+  [
+   24.31,
+   29.16,
+   "6:40. You walk the quay so she stays asleep."
+  ],
+  [
+   29.26,
+   32.22,
+   "The fishermen have been up since four."
+  ],
+  [
+   32.32,
+   36.18,
+   "An old one folds his prayer mat on a crate."
+  ],
+  [
+   36.28,
+   41.33,
+   "“Up all night too?” he smiles. “I spent mine with Him.”"
+  ],
+  [
+   57.62,
+   62.96,
+   "That night, 3:12. She falls asleep on your shoulder."
+  ],
+  [
+   63.06,
+   67.65,
+   "Cold water on your hands. Two rak’ahs by her bed."
+  ],
+  [
+   67.75,
+   73.51,
+   "Same hour. Same tired eyes. Now, for both of you."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "kids_room",
+   "dur": 24.01,
+   "opts": {
+    "tuck": 0.55
+   }
+  },
+  {
+   "scene": "harbor",
+   "dur": 17.72
+  },
+  {
+   "scene": "black",
+   "dur": 15.59
+  },
+  {
+   "scene": "wudu",
+   "dur": 16.59,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.81
+  }
+ ],
+ "hud": [
+  {
+   "label": "NIGHTS UP AT 3 A.M.",
+   "time": "40",
+   "sub": "FOR ALLAH: 0",
+   "t0": 7.23,
+   "t1": 23.61,
+   "box": true
+  },
+  {
+   "label": "3:12 A.M.",
+   "time": "2 RAK’AHS",
+   "sub": "SHE SLEEPS · YOU ASK",
+   "t0": 57.62,
+   "t1": 73.51,
+   "box": true
+  }
+ ]
+}

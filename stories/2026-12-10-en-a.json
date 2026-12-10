@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-10-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Him.",
+  "patient.",
+  "SubhanAllah.",
+  "SubhanAllah",
+  "ambulance."
+ ],
+ "post": {
+  "caption": "9 horn blasts before 9 a.m. 0 “SubhanAllah.” 🤍\n\n8:41 a.m., the E40 at a standstill. Horn. Again. A ninth time. Then blue lights in the mirror: an ambulance. Someone in there would give anything to be stuck where you are.\n\n“Indeed, Allah is with the patient.” (2:153)\n\nLater, at the barber: “Forty minutes, brother.” This time, no sighing. The beads move instead.\n\nYour next wait today, in line or in traffic: 33 SubhanAllah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #patience #sabr #dhikr #subhanallah",
+  "youtube_title": "9 horn blasts before 9 a.m. 0 SubhanAllah 🤍 #islam #reminder #sabr"
+ },
+ "hook": {
+  "text": "9 horn blasts before 9 a.m. 0 “SubhanAllah.”",
+  "gold": [
+   "9",
+   "0",
+   "“SubhanAllah.”"
+  ],
+  "t0": 0.3,
+  "t1": 7.26
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah is with the patient.”",
+   "ref": "Surah Al-Baqarah — 2:153",
+   "t0": 31.8,
+   "t1": 41.17
+  }
+ ],
+ "end": {
+  "text": "9 horn blasts today. How many SubhanAllah?",
+  "gold": "Your next wait today, in line or in traffic: 33 SubhanAllah.",
+  "t0": 63.14,
+  "goldT0": 64.74,
+  "t1": 74.39
+ },
+ "captions": [
+  [
+   7.36,
+   12.33,
+   "8:41 a.m. The E40 is a parking lot again."
+  ],
+  [
+   12.43,
+   17.53,
+   "You hit the horn. Then again. Then a ninth time."
+  ],
+  [
+   17.63,
+   21.87,
+   "Your jaw is tight. Your coffee is cold."
+  ],
+  [
+   21.97,
+   26.65,
+   "Then, in the mirror: blue lights. An ambulance."
+  ],
+  [
+   26.75,
+   31.0,
+   "Someone in there would give anything to be stuck here."
+  ],
+  [
+   41.87,
+   46.46,
+   "11:20. The barber: “Forty minutes, brother.”"
+  ],
+  [
+   46.56,
+   51.15,
+   "Old you would sigh. Check the time. Complain."
+  ],
+  [
+   51.25,
+   57.5,
+   "Today, the beads move instead. SubhanAllah ×33."
+  ],
+  [
+   57.6,
+   62.44,
+   "Forty minutes of waiting. Forty minutes with Him."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "highway",
+   "dur": 31.4,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.17
+  },
+  {
+   "scene": "barbershop",
+   "dur": 21.27,
+   "opts": {
+    "hold": "tasbih"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.75
+  }
+ ],
+ "hud": [
+  {
+   "label": "HORN BLASTS TODAY",
+   "time": "9",
+   "sub": "SUBHANALLAH: 0",
+   "t0": 7.36,
+   "t1": 31.0,
+   "box": true
+  },
+  {
+   "label": "WAITING AT THE BARBER",
+   "time": "40 MIN",
+   "sub": "SUBHANALLAH: 33 · 66 · 99",
+   "t0": 41.87,
+   "t1": 62.44,
+   "box": true
+  }
+ ]
+}

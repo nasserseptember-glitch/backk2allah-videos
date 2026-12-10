@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-10-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Him",
+  "Him.",
+  "Asr.",
+  "open.",
+  "again."
+ ],
+ "post": {
+  "caption": "104 weeks at the gym. Prayer? Quit on day 3. 11 times. 🤍\n\nYou never skip leg day. Sore? You come back. Tired? You come back. But prayer… three good days, and you stop. Saturday night, seat F12, your phone lights up: Isha. You swipe it away. “Monday.” For the twelfth time.\n\n“Allah does not charge a soul except [with that within] its capacity.” (2:286)\n\nNot five prayers. Just one. Like your first day at the gym: light weight, just show up. Day one, again. His door is still open.\n\nBefore Maghrib today: one prayer. Just Asr. Tomorrow, two.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #prayer #startagain #consistency",
+  "youtube_title": "104 weeks at the gym. Prayer? Quit on day 3 🤍 #islam #reminder #salah"
+ },
+ "hook": {
+  "text": "104 weeks at the gym. Prayer? Quit on day 3. 11 times.",
+  "gold": [
+   "104",
+   "3.",
+   "11"
+  ],
+  "t0": 0.3,
+  "t1": 7.32
+ },
+ "verses": [
+  {
+   "text": "“Allah does not charge a soul except [with that within] its capacity.”",
+   "ref": "Surah Al-Baqarah — 2:286",
+   "t0": 38.94,
+   "t1": 50.42
+  }
+ ],
+ "end": {
+  "text": "104 weeks for your body. One day for Him?",
+  "gold": "Before Maghrib today: one prayer. Just Asr. Tomorrow, two.",
+  "t0": 67.08,
+  "goldT0": 68.68,
+  "t1": 75.99
+ },
+ "captions": [
+  [
+   7.42,
+   12.12,
+   "5:10 p.m. Treadmill. You never skip leg day."
+  ],
+  [
+   12.22,
+   17.42,
+   "Sore? You come back. Tired? You come back."
+  ],
+  [
+   17.52,
+   21.54,
+   "But prayer… three good days, and you stop. Again."
+  ],
+  [
+   22.24,
+   26.18,
+   "Saturday night. Seat F12. The film starts."
+  ],
+  [
+   26.28,
+   30.05,
+   "Your phone lights up: “Isha — 18:24.”"
+  ],
+  [
+   30.15,
+   34.74,
+   "You swipe it away. “Monday.” For the twelfth time."
+  ],
+  [
+   34.84,
+   38.14,
+   "You think you’ve failed Him too often to try again."
+  ],
+  [
+   51.12,
+   56.85,
+   "Sunday, 4 p.m. Not five prayers. Just one: Asr."
+  ],
+  [
+   56.95,
+   61.05,
+   "Like your first day at the gym. Light weight. Just show up."
+  ],
+  [
+   61.15,
+   66.38,
+   "Day one. Again. And His door is still open."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gym",
+   "dur": 21.94
+  },
+  {
+   "scene": "cinema",
+   "dur": 16.6,
+   "opts": {
+    "phone": true,
+    "clock": "18:24",
+    "popcorn": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 12.28
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 15.96
+  },
+  {
+   "scene": "black",
+   "dur": 9.41
+  }
+ ],
+ "hud": [
+  {
+   "label": "GYM STREAK",
+   "time": "104 WKS",
+   "sub": "PRAYER STREAK: 3 DAYS · RESET ×11",
+   "t0": 7.42,
+   "t1": 21.54,
+   "box": true
+  },
+  {
+   "label": "PRAYER STREAK",
+   "time": "DAY 1",
+   "sub": "START #12 — IT COUNTS",
+   "t0": 51.12,
+   "t1": 66.38,
+   "box": true
+  }
+ ]
+}
