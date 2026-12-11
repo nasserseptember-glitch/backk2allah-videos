@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-11-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "“Astaghfirullah.”",
+  "Astaghfirullah.",
+  "100.",
+  "Him?"
+ ],
+ "post": {
+  "caption": "You said “sorry” 16 times today. Not once to Allah. 🤍\n\nTo your boss. Your sister. A stranger on the stairs. 10:40 p.m. at the laundromat, an old woman folds her shirts and whispers with every fold: “Astaghfirullah.” “Clothes come out clean,” she says. “So should we.”\n\n“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.” (71:10-11)\n\nNext day at the barber: no scrolling. The beads move. 33. 66. 100.\n\nBefore Maghrib today: one hundred “Astaghfirullah.” Five minutes.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #istighfar #astaghfirullah #tawbah #dhikr",
+  "youtube_title": "You said sorry 16 times today. Not once to Allah 🤍 #islam #reminder #istighfar"
+ },
+ "hook": {
+  "text": "You said “sorry” 16 times today. Not once to Allah.",
+  "gold": [
+   "16",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 5.25
+ },
+ "verses": [
+  {
+   "text": "“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.”",
+   "ref": "Surah Nuh — 71:10-11",
+   "t0": 32.54,
+   "t1": 48.35
+  }
+ ],
+ "end": {
+  "text": "16 “sorry”s for people. One for your Lord?",
+  "gold": "Before Maghrib today: one hundred “Astaghfirullah.” Five minutes.",
+  "t0": 68.17,
+  "goldT0": 69.77,
+  "t1": 76.5
+ },
+ "captions": [
+  [
+   5.35,
+   9.81,
+   "10:40 p.m. The laundromat. Phone in your hand."
+  ],
+  [
+   9.91,
+   14.95,
+   "To your boss. Your sister. A stranger on the stairs."
+  ],
+  [
+   15.05,
+   19.8,
+   "“Sorry, running late.” “Sorry, my bad.” Sixteen times."
+  ],
+  [
+   19.9,
+   24.07,
+   "An old woman folds her shirts. Her lips are moving."
+  ],
+  [
+   24.17,
+   27.9,
+   "Each fold, a whisper: “Astaghfirullah.”"
+  ],
+  [
+   28.0,
+   31.84,
+   "“Clothes come out clean,” she says. “So should we.”"
+  ],
+  [
+   49.45,
+   54.23,
+   "Next day. The barber. Twenty minutes of waiting."
+  ],
+  [
+   54.33,
+   57.77,
+   "No scrolling. The beads move in your hand."
+  ],
+  [
+   57.87,
+   63.61,
+   "Astaghfirullah. 33. 66. 100."
+  ],
+  [
+   63.71,
+   67.47,
+   "Outside, it starts to rain. You smile."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "laundromat",
+   "dur": 32.24,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 16.61
+  },
+  {
+   "scene": "barbershop",
+   "dur": 19.02,
+   "opts": {
+    "hold": "tasbih"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.93
+  }
+ ],
+ "hud": [
+  {
+   "label": "“SORRY” SAID TODAY",
+   "time": "16",
+   "sub": "ASTAGHFIRULLAH: 0",
+   "t0": 5.35,
+   "t1": 31.84,
+   "box": true
+  },
+  {
+   "label": "ASTAGHFIRULLAH",
+   "time": "100",
+   "sub": "WHILE YOU WAIT · 20 MIN",
+   "t0": 49.45,
+   "t1": 67.47,
+   "box": true
+  }
+ ]
+}

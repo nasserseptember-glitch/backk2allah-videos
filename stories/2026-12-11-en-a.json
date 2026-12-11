@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-11-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Allah.",
+  "“Hasbiyallah.”",
+  "Him?",
+  "yours."
+ ],
+ "post": {
+  "caption": "25 answers rehearsed. 0 words to the One who decides. 🤍\n\n7:48, the metro. Your interview is at nine and you mouth the same answers again. Floor 22: a cleaner steps into the glass elevator, sees the folder shaking in your hands and smiles: “I hand mine to Allah first. Then I just do my part.”\n\n“And whoever relies upon Allah - then He is sufficient for him.” (65:3)\n\nYour part is done. The rest was never yours.\n\nThis morning, before your next big moment: “Hasbiyallah.” Then do your part.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tawakkul #hasbiyallah #jobinterview #trustallah",
+  "youtube_title": "25 answers rehearsed. 0 words to the One who decides 🤍 #islam #reminder #tawakkul"
+ },
+ "hook": {
+  "text": "25 answers rehearsed. 0 words to the One who decides.",
+  "gold": [
+   "25",
+   "0",
+   "One"
+  ],
+  "t0": 0.3,
+  "t1": 7.08
+ },
+ "verses": [
+  {
+   "text": "“And whoever relies upon Allah - then He is sufficient for him.”",
+   "ref": "Surah At-Talaq — 65:3",
+   "t0": 54.84,
+   "t1": 65.13
+  }
+ ],
+ "end": {
+  "text": "25 answers for them. One sentence for Him?",
+  "gold": "This morning, before your next big moment: “Hasbiyallah.” Then do your part.",
+  "t0": 82.81,
+  "goldT0": 84.41,
+  "t1": 92.87
+ },
+ "captions": [
+  [
+   7.18,
+   12.22,
+   "7:48. The metro. Your interview is at nine."
+  ],
+  [
+   12.32,
+   17.48,
+   "Your notes app: twenty-five answers, word for word."
+  ],
+  [
+   17.58,
+   21.33,
+   "“Tell us about a weakness.” You mouth it again."
+  ],
+  [
+   21.43,
+   25.63,
+   "Your palms are wet. Your heart is already there."
+  ],
+  [
+   26.63,
+   34.41,
+   "8:52. A glass elevator. Floor 34 is the one."
+  ],
+  [
+   34.51,
+   40.43,
+   "Floor 22. The doors open. A cleaner steps in."
+  ],
+  [
+   40.53,
+   44.17,
+   "She sees the folder shaking in your hands."
+  ],
+  [
+   44.27,
+   49.83,
+   "“Big day?” she smiles. “I hand mine to Allah first.”"
+  ],
+  [
+   49.93,
+   54.14,
+   "“Then I just do my part.” Floor 34."
+  ],
+  [
+   66.23,
+   70.27,
+   "At the door, you whispered it: “Hasbiyallah.”"
+  ],
+  [
+   70.37,
+   77.49,
+   "11:20. The river. No answer yet. No knot either."
+  ],
+  [
+   77.59,
+   82.11,
+   "Your part is done. The rest was never yours."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "train",
+   "dur": 26.03
+  },
+  {
+   "scene": "elevator",
+   "dur": 28.51,
+   "opts": {
+    "floors": [
+     12,
+     34
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.09
+  },
+  {
+   "scene": "river",
+   "dur": 16.88,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.67
+  }
+ ],
+ "hud": [
+  {
+   "label": "ANSWERS REHEARSED",
+   "time": "25",
+   "sub": "DU‘A: 0",
+   "t0": 7.18,
+   "t1": 25.63,
+   "box": true
+  },
+  {
+   "label": "BEFORE THE DOOR",
+   "time": "1 SENTENCE",
+   "sub": "HASBIYALLAH · DONE",
+   "t0": 66.23,
+   "t1": 82.11,
+   "box": true
+  }
+ ]
+}

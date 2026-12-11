@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-11-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Him",
+  "Him?",
+  "everything.",
+  "Isha."
+ ],
+ "post": {
+  "caption": "300 guests tonight. Nobody saw you. Allah did. 🤍\n\nYour cousin’s wedding. Sixty photos, sixty smiles, not one of them real. Your message from this morning still says “seen.” Then the music stops, and an uncle calls the adhan for Isha.\n\n“We are closer to him than [his] jugular vein.” (50:16)\n\nAn empty balcony. Two rak’ahs. In sujood, you tell Him everything. No photo. No “seen.” Just the One who was there all along.\n\nTonight, after Isha: two minutes in sujood. Tell Him everything.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #loneliness #sujood #allahisnear #dua",
+  "youtube_title": "300 guests tonight. Nobody saw you. Allah did 🤍 #islam #reminder #sujood"
+ },
+ "hook": {
+  "text": "300 guests tonight. Nobody saw you. Allah did.",
+  "gold": [
+   "300",
+   "Allah",
+   "did."
+  ],
+  "t0": 0.3,
+  "t1": 6.7
+ },
+ "verses": [
+  {
+   "text": "“We are closer to him than [his] jugular vein.”",
+   "ref": "Surah Qaf — 50:16",
+   "t0": 38.91,
+   "t1": 47.1
+  }
+ ],
+ "end": {
+  "text": "300 people around you. Who was closest?",
+  "gold": "Tonight, after Isha: two minutes in sujood. Tell Him everything.",
+  "t0": 65.11,
+  "goldT0": 66.71,
+  "t1": 75.36
+ },
+ "captions": [
+  [
+   7.2,
+   12.25,
+   "Your cousin’s wedding. Table 14. The music, too loud."
+  ],
+  [
+   12.35,
+   18.07,
+   "Sixty photos. Sixty smiles. Not one of them real."
+  ],
+  [
+   18.17,
+   22.58,
+   "Your message from this morning still says “seen.”"
+  ],
+  [
+   22.68,
+   27.95,
+   "Everyone is laughing. You’ve never felt this alone."
+  ],
+  [
+   28.05,
+   32.98,
+   "You film the couple. Behind the phone, your eyes burn."
+  ],
+  [
+   33.08,
+   38.21,
+   "The music stops. An uncle calls the adhan for Isha."
+  ],
+  [
+   48.2,
+   52.64,
+   "You find the empty balcony. The minaret is lit."
+  ],
+  [
+   52.74,
+   57.62,
+   "Two rak’ahs. In sujood, you tell Him everything."
+  ],
+  [
+   57.72,
+   64.41,
+   "No photo. No “seen.” Just the One who was there all along."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 7.1
+  },
+  {
+   "scene": "wedding",
+   "dur": 31.51,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.99
+  },
+  {
+   "scene": "balcony",
+   "dur": 17.21,
+   "opts": {
+    "time": "night",
+    "tea": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.85
+  }
+ ],
+ "hud": [
+  {
+   "label": "SMILES FOR PHOTOS",
+   "time": "60",
+   "sub": "REAL ONES: 0",
+   "t0": 7.2,
+   "t1": 38.21,
+   "box": true
+  },
+  {
+   "label": "AFTER ISHA",
+   "time": "2 RAK’AHS",
+   "sub": "HE HEARD ALL OF IT",
+   "t0": 48.2,
+   "t1": 64.41,
+   "box": true
+  }
+ ]
+}
