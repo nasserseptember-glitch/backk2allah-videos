@@ -503,7 +503,7 @@ function sceneGasStation(t, dur, o) {
   };
   pump(0, -4, 1); pump(-4.4, -4, -1);
   // pump display (counting)
-  const L = fill ? Math.max(0, (t - 0.8) * 0.65) : 0, E = L * 1.89;
+  const L = fill ? Math.min(Math.max(0, (t - 0.8) * 0.65), o.stopAt ? o.stopAt / 1.89 : 1e9) : 0, E = L * 1.89;
   const DM = M4.trs([0, 1.5, -4 + 0.281], [0, 0, 0]);
   const fmt = (v) => { const s = v.toFixed(2).replace('.', ','); return s.padStart(6, ' '); };
   t7Digits(objs, M4.mul(DM, M4.trs([0, 0, 0.002])), fmt(E), -0.15, 0.07, 0.1, C('#ffe080', 2.2));

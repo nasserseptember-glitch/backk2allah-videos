@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-11-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.35,
+  "text": "47 refus en 3 mois. Tu as arrêté de prier au 10e.",
+  "gold": [
+   "47",
+   "prier"
+  ]
+ },
+ "end": {
+  "text": "47 refus. Et Allah, tu L’as quitté pour ça ?",
+  "gold": "Demain, Fajr d’abord. Puis la 48e.",
+  "t0": 61.51,
+  "goldT0": 62.81,
+  "t1": 68.8
+ },
+ "verses": [
+  {
+   "t0": 30.27,
+   "t1": 38.53,
+   "text": "« Ne vous laissez pas abattre, ne vous affligez pas. »",
+   "ref": "Sourate Âl ʿImrân — 3:139"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "gas_station",
+   "opts": {
+    "stopAt": 10
+   },
+   "dur": 29.97
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "harbor",
+   "opts": {},
+   "dur": 20.84
+  },
+  {
+   "scene": "black",
+   "dur": 7.79
+  }
+ ],
+ "captions": [
+  [
+   5.43,
+   12.67,
+   "Jeudi, 0 h 30. La station-service. Le compteur s’arrête à 10 €."
+  ],
+  [
+   12.75,
+   17.96,
+   "Ton téléphone vibre. « Nous ne donnerons pas suite. » Le 47e."
+  ],
+  [
+   18.04,
+   23.44,
+   "Tu as cru qu’Allah t’avait fermé la porte. Alors tu as fermé la tienne."
+  ],
+  [
+   23.52,
+   29.59,
+   "À côté, un chauffeur de taxi compte ses pièces. Il murmure : « Alhamdulillah. »"
+  ],
+  [
+   40.87,
+   48.6,
+   "6 h 40. Le port. Tu as prié Fajr. La première fois depuis 2 mois."
+  ],
+  [
+   48.68,
+   54.24,
+   "Les pêcheurs partent sans savoir ce qu’ils ramèneront. Ils partent quand même."
+  ],
+  [
+   54.32,
+   60.83,
+   "Sur ton téléphone, candidature n° 48. Avant d’envoyer : « Bismillah. »"
+  ]
+ ],
+ "hud": [
+  {
+   "label": "CANDIDATURES REFUSÉES",
+   "time": "47",
+   "sub": "PRIÈRE : ARRÊTÉE AU 10E",
+   "box": true,
+   "t0": 0.2,
+   "t1": 29.77
+  },
+  {
+   "label": "FAJR · PRIÉ",
+   "time": "N° 48",
+   "sub": "AVANT D’ENVOYER : BISMILLAH",
+   "box": true,
+   "t0": 40.72,
+   "t1": 61.01
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Fajr",
+  "Alhamdulillah",
+  "Bismillah",
+  "48e"
+ ],
+ "post": {
+  "caption": "47 refus en 3 mois. Tu as arrêté de prier au 10e. 🌅\n\n« Ne vous laissez pas abattre, ne vous affligez pas. » (3:139)\n\nAllah ne t’a pas fermé la porte. Demain, Fajr d’abord. Puis la 48e candidature. Bismillah.",
+  "hashtags": "#rappel #islam #rappelislamique #sabr #tawakkul #fajr #muslim #coran",
+  "youtube_title": "47 refus en 3 mois. Tu as arrêté de prier au 10e. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

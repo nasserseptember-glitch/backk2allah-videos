@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-11-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 3.79,
+  "text": "26 recherches sur tes symptômes. 0 dua.",
+  "gold": [
+   "26",
+   "dua"
+  ]
+ },
+ "end": {
+  "text": "26 recherches. Et Lui, tu L’as appelé ?",
+  "gold": "Avant de chercher, demande-Lui. Ce soir, deux minutes.",
+  "t0": 58.7,
+  "goldT0": 60.0,
+  "t1": 65.97
+ },
+ "verses": [
+  {
+   "t0": 30.56,
+   "t1": 35.89,
+   "text": "« Invoquez-Moi, Je vous répondrai. »",
+   "ref": "Sourate Ghâfir — 40:60"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "waiting_room",
+   "opts": {
+    "ticket": "A052",
+    "now": "A047",
+    "call": 0.825
+   },
+   "dur": 30.26
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "elevator",
+   "opts": {
+    "floors": [
+     1,
+     18
+    ]
+   },
+   "dur": 17.74
+  },
+  {
+   "scene": "black",
+   "dur": 7.77
+  }
+ ],
+ "captions": [
+  [
+   3.87,
+   11.07,
+   "Mardi, 16 h 05. La salle d’attente. Ticket A052."
+  ],
+  [
+   11.15,
+   17.13,
+   "Toute la nuit, tu as cherché. Des forums. Des vidéos. Le pire scénario."
+  ],
+  [
+   17.21,
+   21.62,
+   "Tu as demandé à Google, à ton cousin, à ton collègue."
+  ],
+  [
+   21.7,
+   24.89,
+   "Mais à Celui qui a créé ton corps ? Pas un mot."
+  ],
+  [
+   24.97,
+   29.88,
+   "« A052. » C’est ton tour. Ton cœur cogne."
+  ],
+  [
+   41.16,
+   45.44,
+   "L’ascenseur. 18 étages jusqu’au cabinet du médecin."
+  ],
+  [
+   45.52,
+   49.28,
+   "Pour la première fois, tu ne cherches rien. Tu Lui parles."
+  ],
+  [
+   49.36,
+   54.54,
+   "« Ya Allah, quoi qu’il y ait derrière cette porte, sois avec moi. »"
+  ],
+  [
+   54.62,
+   58.02,
+   "Les portes s’ouvrent. Tu n’entres plus seul."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "RECHERCHES · SYMPTÔMES",
+   "time": "26",
+   "sub": "DUA : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 30.06
+  },
+  {
+   "label": "AVANT LA PORTE",
+   "time": "1 DUA",
+   "sub": "RECHERCHES : 0",
+   "box": true,
+   "t0": 41.01,
+   "t1": 58.2
+  }
+ ],
+ "goldWords": [
+  "dua",
+  "Celui",
+  "Lui",
+  "Allah",
+  "seul"
+ ],
+ "post": {
+  "caption": "26 recherches sur tes symptômes. 0 dua. 🤲\n\n« Invoquez-Moi, Je vous répondrai. » (40:60)\n\nTu as demandé à Google, à ton cousin, à ton collègue… Avant de chercher, demande-Lui. Ce soir, deux minutes.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #tawakkul #muslim #coran #sabr",
+  "youtube_title": "26 recherches sur tes symptômes. 0 dua. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

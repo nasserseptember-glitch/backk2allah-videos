@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-11-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.88,
+  "text": "3 ans sans parler à ton frère. Pour 200 €.",
+  "gold": [
+   "3",
+   "frère"
+  ]
+ },
+ "end": {
+  "text": "3 ans de silence. Ça valait 200 € ?",
+  "gold": "Écris-lui ce soir. Un seul message.",
+  "t0": 61.49,
+  "goldT0": 62.79,
+  "t1": 67.75
+ },
+ "verses": [
+  {
+   "t0": 33.52,
+   "t1": 40.32,
+   "text": "« Allah aime ceux qui se repentent. »",
+   "ref": "Sourate Al-Baqara — 2:222"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "cinema",
+   "opts": {
+    "phone": true,
+    "clock": "21:40"
+   },
+   "dur": 33.22
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "bus_stop",
+   "opts": {
+    "phone": true,
+    "bus": 12.59
+   },
+   "dur": 17.57
+  },
+  {
+   "scene": "black",
+   "dur": 6.76
+  }
+ ],
+ "captions": [
+  [
+   4.96,
+   13.33,
+   "Samedi, 21 h 40. Le cinéma. Le siège à côté de toi est vide."
+  ],
+  [
+   13.41,
+   20.91,
+   "Avant, c’était sa place. Chaque samedi. Lui, le popcorn. Toi, les billets."
+  ],
+  [
+   20.99,
+   26.52,
+   "Ton téléphone vibre. Ta mère t’envoie une photo. Son fils est né."
+  ],
+  [
+   26.6,
+   32.84,
+   "Chaque soir, tu demandes pardon à Allah. Mais toi, tu ne pardonnes pas."
+  ],
+  [
+   44.12,
+   51.84,
+   "23 h 10. L’arrêt de bus. La pluie. Ton pouce au-dessus de son nom."
+  ],
+  [
+   51.92,
+   56.23,
+   "« Félicitations, grand frère. Je peux venir le voir ? » Envoyé."
+  ],
+  [
+   56.31,
+   60.81,
+   "Le bus arrive. Et sous ton message : trois petits points."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "SILENCE AVEC TON FRÈRE",
+   "time": "3 ANS",
+   "sub": "« PARDONNE-MOI, ALLAH » : CHAQUE SOIR",
+   "box": true,
+   "t0": 0.2,
+   "t1": 33.02
+  },
+  {
+   "label": "MESSAGE À TON FRÈRE",
+   "time": "ENVOYÉ",
+   "sub": "APRÈS 3 ANS · 1 MESSAGE",
+   "box": true,
+   "t0": 43.97,
+   "t1": 60.99
+  }
+ ],
+ "goldWords": [
+  "frère",
+  "Allah",
+  "pardon",
+  "pardonnes",
+  "Envoyé",
+  "neveu"
+ ],
+ "post": {
+  "caption": "3 ans sans parler à ton frère. Pour 200 €. 💔\n\n« Allah aime ceux qui se repentent. » (2:222)\n\nChaque soir, tu demandes pardon à Allah… mais toi, tu ne pardonnes pas. Écris-lui ce soir. Un seul message.",
+  "hashtags": "#rappel #islam #rappelislamique #famille #pardon #tawba #muslim #coran",
+  "youtube_title": "3 ans sans parler à ton frère. Pour 200 €. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
