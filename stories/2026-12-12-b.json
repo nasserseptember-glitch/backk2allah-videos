@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-12-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.96,
+  "text": "143 photos de la cascade. 0 « Alhamdulillah ».",
+  "gold": [
+   "143",
+   "Alhamdulillah"
+  ]
+ },
+ "end": {
+  "text": "143 photos. Et un merci pour Celui qui l’a créée ?",
+  "gold": "Ce soir, dix « Alhamdulillah ». Pour dix bienfaits.",
+  "t0": 55.85,
+  "goldT0": 57.15,
+  "t1": 63.18
+ },
+ "verses": [
+  {
+   "t0": 26.71,
+   "t1": 34.71,
+   "text": "« Souvenez-vous de Moi, Je vous récompenserai. »",
+   "ref": "Sourate Al-Baqara — 2:152"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 5.26
+  },
+  {
+   "scene": "waterfall",
+   "opts": {
+    "hands": false
+   },
+   "dur": 21.15
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "river",
+   "opts": {
+    "walk": false
+   },
+   "dur": 18.64
+  },
+  {
+   "scene": "black",
+   "dur": 7.93
+  }
+ ],
+ "captions": [
+  [
+   5.26,
+   10.16,
+   "Dimanche, 15 h. Deux heures de route pour cette cascade."
+  ],
+  [
+   10.24,
+   15.85,
+   "Tu cherches le bon angle. Tu effaces. Tu recommences."
+  ],
+  [
+   15.93,
+   21.71,
+   "Un vieil homme s’agenouille au bord de l’eau. Il murmure : « SubhanAllah. »"
+  ],
+  [
+   21.79,
+   25.93,
+   "Toi, tu as tout photographié. Et tu n’as rien regardé."
+  ],
+  [
+   36.91,
+   45.29,
+   "Lundi, 7 h 30. La petite rivière derrière chez toi. Tu passes ici depuis des années."
+  ],
+  [
+   45.37,
+   49.84,
+   "Le téléphone reste dans ta poche. Tu regardes l’eau. Vraiment."
+  ],
+  [
+   49.92,
+   55.07,
+   "Dix bienfaits, un par un. Pour chacun : « Alhamdulillah. »"
+  ]
+ ],
+ "hud": [
+  {
+   "label": "PHOTOS · CASCADE",
+   "time": "143",
+   "sub": "ALHAMDULILLAH : 0",
+   "t0": 5.46,
+   "t1": 26.21,
+   "box": true
+  },
+  {
+   "label": "PHOTOS CE MATIN",
+   "time": "0",
+   "sub": "ALHAMDULILLAH : 10",
+   "t0": 37.11,
+   "t1": 55.35,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Alhamdulillah",
+  "SubhanAllah",
+  "Allah",
+  "regardes"
+ ],
+ "post": {
+  "caption": "143 photos de la cascade. 0 « Alhamdulillah ». 🌊\n\n« Souvenez-vous de Moi, Je vous récompenserai. » (2:152)\n\nTu as tout photographié, mais as-tu remercié Celui qui l’a créée ? Ce soir, compte dix bienfaits. Dix fois « Alhamdulillah ».",
+  "hashtags": "#rappel #islam #rappelislamique #alhamdulillah #gratitude #dhikr #muslim #coran",
+  "youtube_title": "143 photos de la cascade. 0 « Alhamdulillah ». #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

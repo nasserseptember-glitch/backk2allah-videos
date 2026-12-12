@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-12-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 7.12,
+  "text": "17 minutes sur Yassine. Il n’était pas là. Allah, si.",
+  "gold": [
+   "17",
+   "Allah"
+  ]
+ },
+ "end": {
+  "text": "17 minutes sur lui. Et une dua pour lui, devant Allah ?",
+  "gold": "Ce soir, une dua pour celui dont tu as parlé.",
+  "t0": 68.9,
+  "goldT0": 70.2,
+  "t1": 75.43
+ },
+ "verses": [
+  {
+   "t0": 37.65,
+   "t1": 45.65,
+   "text": "« Ne désespérez pas de la miséricorde d'Allah. »",
+   "ref": "Sourate Az-Zumar — 39:53"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "barbershop",
+   "opts": {
+    "hold": "phone"
+   },
+   "dur": 37.35
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "cafe",
+   "opts": {
+    "friends": 1
+   },
+   "dur": 20.75
+  },
+  {
+   "scene": "black",
+   "dur": 7.13
+  }
+ ],
+ "captions": [
+  [
+   7.2,
+   15.65,
+   "Samedi, 17 h 20. Le coiffeur. Trois clients, une seule conversation."
+  ],
+  [
+   15.73,
+   20.43,
+   "« T’as vu ce qu’il a fait, Yassine ? » Tout le monde rit. Toi aussi."
+  ],
+  [
+   20.51,
+   26.42,
+   "Tu ajoutes un détail. Puis un autre. Puis tu en inventes un."
+  ],
+  [
+   26.5,
+   33.44,
+   "Ton téléphone vibre. Yassine : « Frère, tu viens ce soir ? J’ai besoin de toi. »"
+  ],
+  [
+   33.52,
+   36.87,
+   "Tu regardes ton écran. Tu ne ris plus."
+  ],
+  [
+   47.85,
+   56.0,
+   "21 h. Le café. Yassine est en face de toi. Il a perdu son travail."
+  ],
+  [
+   56.08,
+   61.76,
+   "Tu ne dis rien de cet après-midi. Tu écoutes. Tu paies son thé."
+  ],
+  [
+   61.84,
+   68.12,
+   "En rentrant, tu murmures : « Astaghfirullah. » Puis une dua, pour lui."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "TEMPS À PARLER DE LUI",
+   "time": "17 MIN",
+   "sub": "DUA POUR LUI : 0",
+   "t0": 0.2,
+   "t1": 37.15,
+   "box": true
+  },
+  {
+   "label": "PAROLES SUR YASSINE",
+   "time": "0",
+   "sub": "DUA POUR LUI : 1",
+   "t0": 48.05,
+   "t1": 68.4,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Astaghfirullah",
+  "dua",
+  "Yassine"
+ ],
+ "post": {
+  "caption": "17 minutes sur Yassine. Il n’était pas là. Allah, si. ✂️\n\n« Ne désespérez pas de la miséricorde d'Allah. » (39:53)\n\nCelui dont tu parles a peut-être besoin de toi. Ce soir, remplace la médisance par une dua pour lui.",
+  "hashtags": "#rappel #islam #rappelislamique #medisance #ghiba #dua #muslim #coran",
+  "youtube_title": "17 minutes sur Yassine. Il n’était pas là. Allah, si. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

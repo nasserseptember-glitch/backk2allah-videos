@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-12-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.12,
+  "text": "180 chansons par cœur. Et combien de sourates ?",
+  "gold": [
+   "180",
+   "sourates"
+  ]
+ },
+ "end": {
+  "text": "180 chansons. Et une page pour Allah ?",
+  "gold": "Une page. Ce soir, avant de dormir.",
+  "t0": 65.86,
+  "goldT0": 67.16,
+  "t1": 72.64
+ },
+ "verses": [
+  {
+   "t0": 34.72,
+   "t1": 43.53,
+   "text": "« N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? »",
+   "ref": "Sourate Ar-Raʿd — 13:28"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "scooter",
+   "opts": {},
+   "dur": 34.42
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "study",
+   "opts": {
+    "reach": 0.4
+   },
+   "dur": 20.64
+  },
+  {
+   "scene": "black",
+   "dur": 7.38
+  }
+ ],
+ "captions": [
+  [
+   5.2,
+   11.75,
+   "Vendredi, 22 h 10. La pluie. Livraison 14 sur 20."
+  ],
+  [
+   11.83,
+   16.66,
+   "Dans tes écouteurs, la même playlist. Tu connais chaque mot."
+  ],
+  [
+   16.74,
+   21.64,
+   "Feu rouge. Tu chantes encore. Sans même y penser."
+  ],
+  [
+   21.72,
+   30.52,
+   "Message de ta mère : « Tu te souviens ? » Une photo. Toi, 9 ans, ton Coran ouvert."
+  ],
+  [
+   30.6,
+   33.94,
+   "Le feu passe au vert. Tu ne chantes plus."
+  ],
+  [
+   44.92,
+   52.41,
+   "23 h 40. Ta chambre. Ce Coran est là, en haut. Sous la poussière."
+  ],
+  [
+   52.49,
+   57.42,
+   "Tu souffles dessus. Ton prénom, écrit de ta main d’enfant."
+  ],
+  [
+   57.5,
+   65.08,
+   "Al-Fatiha, lentement. Puis une page. Les écouteurs restent sur la table."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "CHANSONS PAR CŒUR",
+   "time": "180",
+   "sub": "SOURATES : 3",
+   "t0": 0.2,
+   "t1": 34.22,
+   "box": true
+  },
+  {
+   "label": "CE SOIR",
+   "time": "1 PAGE",
+   "sub": "ÉCOUTEURS SUR LA TABLE",
+   "t0": 45.12,
+   "t1": 65.36,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Coran",
+  "Allah",
+  "Al-Fatiha",
+  "page"
+ ],
+ "post": {
+  "caption": "180 chansons par cœur. Et combien de sourates ? 📖\n\n« N’est-ce point par l’évocation d’Allah que se tranquillisent les cœurs ? » (13:28)\n\nTon vieux Coran t’attend, avec ton prénom écrit dedans. Une page. Ce soir, avant de dormir.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #quran #dhikr #muslim #sourate",
+  "youtube_title": "180 chansons par cœur. Et combien de sourates ? #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
