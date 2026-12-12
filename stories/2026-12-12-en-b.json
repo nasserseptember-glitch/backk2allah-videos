@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-12-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Mom.",
+  "Mom",
+  "habibi.",
+  "voice.",
+  "voice.”",
+  "This",
+  "won’t."
+ ],
+ "post": {
+  "caption": "3 missed calls from Mom. One day, there won’t be a 4th. 🤍\n\n6:41 p.m., the office. “Mom” lights up your phone, and you turn it face down. Three times. At 9:58, in the elevator going down, you finally play her voicemail: “Nothing urgent, habibi. I just wanted to hear your voice.”\n\n“And what is the worldly life except the enjoyment of delusion.” (57:20)\n\nThe report will be forgotten by Friday. Twenty minutes in her kitchen won’t.\n\nThis evening: call her. Just to hear her voice.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #mother #parents #family #birrulwalidayn",
+  "youtube_title": "3 missed calls from Mom. One day, there won’t be a 4th 🤍 #islam #reminder #mother"
+ },
+ "hook": {
+  "text": "3 missed calls from Mom. One day, there won’t be a 4th.",
+  "gold": [
+   "3",
+   "4th."
+  ],
+  "t0": 0.3,
+  "t1": 5.96
+ },
+ "verses": [
+  {
+   "text": "“And what is the worldly life except the enjoyment of delusion.”",
+   "ref": "Surah Al-Hadid — 57:20",
+   "t0": 53.55,
+   "t1": 64.05
+  }
+ ],
+ "end": {
+  "text": "3 calls from Mom. How many back?",
+  "gold": "This evening: call her. Just to hear her voice.",
+  "t0": 85.76,
+  "goldT0": 87.36,
+  "t1": 93.4
+ },
+ "captions": [
+  [
+   6.06,
+   12.84,
+   "6:41 p.m. The office. The report is due at eight."
+  ],
+  [
+   12.94,
+   18.09,
+   "Your phone lights up: “Mom.” You turn it face down."
+  ],
+  [
+   18.19,
+   23.87,
+   "7:02. “Mom” again. You text: “Busy. Later.”"
+  ],
+  [
+   23.97,
+   29.65,
+   "7:30. A third time. You don’t even look."
+  ],
+  [
+   30.65,
+   36.55,
+   "9:58. Report sent. The elevator goes down."
+  ],
+  [
+   36.65,
+   41.67,
+   "One voicemail. Forty seconds. You press play."
+  ],
+  [
+   41.77,
+   46.34,
+   "“Nothing urgent, habibi. I just wanted to hear your voice.”"
+  ],
+  [
+   46.44,
+   52.55,
+   "Floor 12. Floor 9. She sounds older than you remember."
+  ],
+  [
+   65.15,
+   70.84,
+   "10:31. Her kitchen. You came instead of calling."
+  ],
+  [
+   70.94,
+   74.62,
+   "She’s already making tea, as if she knew."
+  ],
+  [
+   74.72,
+   79.85,
+   "Twenty minutes about nothing. Her laugh. Your name."
+  ],
+  [
+   79.95,
+   84.76,
+   "The report will be forgotten by Friday. This won’t."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "office",
+   "dur": 30.65,
+   "opts": {
+    "screen": "mail"
+   }
+  },
+  {
+   "scene": "elevator",
+   "dur": 22.6,
+   "opts": {
+    "time": "night",
+    "down": true,
+    "floors": [
+     3,
+     24
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.6
+  },
+  {
+   "scene": "kitchen",
+   "dur": 20.61,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.24
+  }
+ ],
+ "hud": [
+  {
+   "label": "MISSED CALLS · MOM",
+   "time": "3",
+   "sub": "CALLED BACK: 0",
+   "t0": 6.06,
+   "t1": 52.55,
+   "box": true
+  },
+  {
+   "label": "WITH MOM",
+   "time": "20 MIN",
+   "sub": "PHONE: FACE DOWN",
+   "t0": 70.94,
+   "t1": 84.76,
+   "box": true
+  }
+ ]
+}

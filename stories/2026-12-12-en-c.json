@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-12-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Allah.",
+  "Fajr",
+  "hands.",
+  "lighter.",
+  "Him?"
+ ],
+ "post": {
+  "caption": "You checked your balance 14 times. You asked Allah 0. 🤍\n\n11:20 p.m., a gas station. Your hours were cut today. You stop the pump at €10, exactly. €412 left, rent is €650. At dawn, at the harbor, an old fisherman with nothing caught yet sets down his crate when the adhan rises — and goes to Allah first.\n\n“So do not weaken and do not grieve.” (3:139)\n\nAfter Fajr, you don’t open the app. You open your hands. The number is the same. Your chest is lighter.\n\nTonight after Isha: tell Allah exactly what worries you.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #rizq #tawakkul #dua #money",
+  "youtube_title": "You checked your balance 14 times. You asked Allah 0 🤍 #islam #reminder #rizq"
+ },
+ "hook": {
+  "text": "You checked your balance 14 times. You asked Allah 0.",
+  "gold": [
+   "14",
+   "0.",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 8.35
+ },
+ "verses": [
+  {
+   "text": "“So do not weaken and do not grieve.”",
+   "ref": "Surah Al-Imran — 3:139",
+   "t0": 62.63,
+   "t1": 73.13
+  }
+ ],
+ "end": {
+  "text": "14 checks of your balance. How many talks with Him?",
+  "gold": "Tonight after Isha: tell Allah exactly what worries you.",
+  "t0": 99.64,
+  "goldT0": 101.24,
+  "t1": 110.14
+ },
+ "captions": [
+  [
+   8.45,
+   15.24,
+   "11:20 p.m. A gas station. Your hours were cut today."
+  ],
+  [
+   15.34,
+   21.87,
+   "The pump counts up. You stop it at €10. Exactly."
+  ],
+  [
+   21.97,
+   30.06,
+   "Your banking app, again: €412. Rent is €650."
+  ],
+  [
+   30.16,
+   35.02,
+   "Fifteenth time today. The number doesn’t change."
+  ],
+  [
+   36.02,
+   42.32,
+   "5:40 a.m. No sleep. You drove until the sea."
+  ],
+  [
+   42.42,
+   48.39,
+   "An old fisherman loads his boat. No catch promised."
+  ],
+  [
+   48.49,
+   55.69,
+   "Then the adhan rises from the hill. He sets down his crate."
+  ],
+  [
+   55.79,
+   61.63,
+   "Nothing caught yet. And still, he goes to Allah first."
+  ],
+  [
+   74.23,
+   79.95,
+   "You follow him up the hill. Your first Fajr in weeks."
+  ],
+  [
+   80.05,
+   86.0,
+   "After the prayer, you don’t open the app. You open your hands."
+  ],
+  [
+   86.1,
+   93.08,
+   "“Ya Allah, my rent, my job — You know them all.”"
+  ],
+  [
+   93.18,
+   98.64,
+   "The number is the same. Your chest is lighter."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gas_station",
+   "dur": 36.02,
+   "opts": {
+    "stopAt": 10
+   }
+  },
+  {
+   "scene": "harbor",
+   "dur": 26.31
+  },
+  {
+   "scene": "black",
+   "dur": 11.6
+  },
+  {
+   "scene": "mosque_ext",
+   "dur": 25.41,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.1
+  }
+ ],
+ "hud": [
+  {
+   "label": "BALANCE CHECKED TODAY",
+   "time": "14×",
+   "sub": "DU‘A FOR RIZQ: 0",
+   "t0": 8.45,
+   "t1": 61.63,
+   "box": true
+  },
+  {
+   "label": "AFTER FAJR",
+   "time": "1 DU‘A",
+   "sub": "BALANCE CHECKED: 0",
+   "t0": 80.05,
+   "t1": 98.64,
+   "box": true
+  }
+ ]
+}

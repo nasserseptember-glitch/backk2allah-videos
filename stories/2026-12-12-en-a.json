@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-12-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Allah?",
+  "sadaqa.",
+  "sadaqa",
+  "€5",
+  "bench"
+ ],
+ "post": {
+  "caption": "€31 on one film night. €0 for Allah this month. 🤍\n\nFriday, 11:34 p.m. The bus stop in the rain. A man at the end of the bench asks for a coffee, and you check your phone until the bus comes. All night, his wet sleeves stay in your head.\n\n“So whoever does an atom's weight of good will see it.” (99:7)\n\nSaturday morning, at the till: one bag for the food bank, and one hot coffee to go. You know which bench it’s for.\n\nBefore noon today: give €5 for Allah. Small counts.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #sadaqa #charity #givingback #smalldeeds",
+  "youtube_title": "€31 on one film night. €0 for Allah this month 🤍 #islam #reminder #sadaqa"
+ },
+ "hook": {
+  "text": "€31 on one film night. €0 for Allah this month.",
+  "gold": [
+   "€31",
+   "€0",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 8.48
+ },
+ "verses": [
+  {
+   "text": "“So whoever does an atom's weight of good will see it.”",
+   "ref": "Surah Az-Zalzalah — 99:7",
+   "t0": 59.56,
+   "t1": 70.06
+  }
+ ],
+ "end": {
+  "text": "€31 for one night. And for Allah?",
+  "gold": "Before noon today: give €5 for Allah. Small counts.",
+  "t0": 92.68,
+  "goldT0": 94.28,
+  "t1": 103.83
+ },
+ "captions": [
+  [
+   8.58,
+   15.8,
+   "Friday, 11:10 p.m. Row K. The credits roll."
+  ],
+  [
+   15.9,
+   24.47,
+   "Tickets, popcorn, a drink: €31.40. You didn’t blink."
+  ],
+  [
+   24.57,
+   29.94,
+   "You try to remember your last sadaqa. You can’t."
+  ],
+  [
+   30.94,
+   37.46,
+   "11:34. The bus stop. Rain on the glass."
+  ],
+  [
+   37.56,
+   43.34,
+   "A man at the end of the bench. Soaked sleeves."
+  ],
+  [
+   43.44,
+   48.37,
+   "“Brother, anything for a coffee?” You check your phone."
+  ],
+  [
+   48.47,
+   53.82,
+   "The bus comes. You get on. You don’t look back."
+  ],
+  [
+   53.92,
+   58.56,
+   "All night, his wet sleeves stay in your head."
+  ],
+  [
+   71.16,
+   76.0,
+   "Saturday, 9:52. The supermarket."
+  ],
+  [
+   76.1,
+   83.79,
+   "At the till, a box: “Food bank — one bag, €5.”"
+  ],
+  [
+   83.89,
+   89.03,
+   "This time, you add one. And one hot coffee to go."
+  ],
+  [
+   89.13,
+   91.68,
+   "You know which bench it’s for."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "cinema",
+   "dur": 30.94,
+   "opts": {
+    "popcorn": true
+   }
+  },
+  {
+   "scene": "bus_stop",
+   "dur": 28.32,
+   "opts": {
+    "bus": 19.03
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.6
+  },
+  {
+   "scene": "checkout",
+   "dur": 21.52
+  },
+  {
+   "scene": "black",
+   "dur": 11.75
+  }
+ ],
+ "hud": [
+  {
+   "label": "SPENT FRIDAY NIGHT",
+   "time": "€31.40",
+   "sub": "SADAQA THIS MONTH: €0",
+   "t0": 8.58,
+   "t1": 58.56,
+   "box": true
+  },
+  {
+   "label": "SADAQA TODAY",
+   "time": "€5",
+   "sub": "+ ONE HOT COFFEE",
+   "t0": 76.1,
+   "t1": 91.68,
+   "box": true
+  }
+ ]
+}
