@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-13-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.94,
+  "text": "9 films avec ton fils cette année. 0 prière avec lui.",
+  "gold": [
+   "9 films",
+   "0 prière"
+  ]
+ },
+ "end": {
+  "text": "9 films ensemble. Et combien de prières ?",
+  "gold": "Ce soir, prie Isha avec ton enfant.",
+  "t0": 70.26,
+  "goldT0": 71.66,
+  "t1": 76.73
+ },
+ "verses": [
+  {
+   "t0": 42.63,
+   "t1": 51.13,
+   "text": "« Accomplis la Salât pour te souvenir de Moi. »",
+   "ref": "Sourate Tâ-Hâ — 20:14"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "kids_room",
+   "dur": 26.13,
+   "opts": {
+    "tuck": 0.25
+   }
+  },
+  {
+   "scene": "cinema",
+   "dur": 15.85
+  },
+  {
+   "scene": "black",
+   "dur": 9.75
+  },
+  {
+   "scene": "wudu",
+   "dur": 18.08,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.42
+  }
+ ],
+ "captions": [
+  [
+   7.02,
+   15.04,
+   "21 h. Tu le bordes. Il a 7 ans. Il te regarde, sérieux."
+  ],
+  [
+   15.12,
+   20.8,
+   "« Papa, à l’école, Ilyes prie avec son père. Nous, on prie comment ? »"
+  ],
+  [
+   20.88,
+   25.85,
+   "Tu dis : « Demain, inchaAllah. » Comme la semaine dernière."
+  ],
+  [
+   26.48,
+   31.07,
+   "Samedi, au cinéma. Il connaissait chaque réplique du film."
+  ],
+  [
+   31.15,
+   36.7,
+   "Il les a apprises à côté de toi. Il apprend tout à côté de toi."
+  ],
+  [
+   36.78,
+   41.7,
+   "Alors la prière… il l’apprendra à côté de qui ?"
+  ],
+  [
+   52.08,
+   57.44,
+   "Le lendemain, 7 h 20. Deux paires de mains sous le robinet."
+  ],
+  [
+   57.52,
+   63.8,
+   "Tu lui montres : trois fois, la droite d’abord. Il rit, l’eau est froide."
+  ],
+  [
+   63.88,
+   69.53,
+   "Fajr. Lui à ta droite, sur un tapis trop grand pour lui."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "FILMS ENSEMBLE · CETTE ANNÉE",
+   "time": "9",
+   "sub": "PRIÈRES ENSEMBLE : 0",
+   "t0": 0.2,
+   "t1": 41.78,
+   "box": true
+  },
+  {
+   "label": "PRIÈRES ENSEMBLE",
+   "time": "1",
+   "sub": "FAJR · 7 H 20",
+   "t0": 51.93,
+   "t1": 69.61,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Fajr",
+  "Isha",
+  "prière",
+  "inchaAllah",
+  "Allah"
+ ],
+ "post": {
+  "caption": "9 films avec ton fils cette année. 0 prière avec lui. 🎬\n\n« Accomplis la Salât pour te souvenir de Moi. » (20:14)\n\nTes enfants apprennent tout à côté de toi, même la prière. Ce soir, prie Isha avec ton enfant (ou ton petit frère, ta petite sœur).",
+  "hashtags": "#rappel #islam #rappelislamique #priere #salat #parents #muslim #coran",
+  "youtube_title": "9 films avec ton fils cette année. 0 prière avec lui. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}

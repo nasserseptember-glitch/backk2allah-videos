@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-13-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.71,
+  "text": "10 ans dans le même ascenseur. Tu ne connais pas son prénom.",
+  "gold": [
+   "ascenseur",
+   "prénom"
+  ]
+ },
+ "end": {
+  "text": "Et ton voisin, tu connais son prénom ?",
+  "gold": "Frappe chez un voisin. Aujourd’hui, avant Maghrib.",
+  "t0": 71.71,
+  "goldT0": 73.11,
+  "t1": 79.27
+ },
+ "verses": [
+  {
+   "t0": 42.45,
+   "t1": 51.06,
+   "text": "« Nous sommes plus près de lui que sa veine jugulaire. »",
+   "ref": "Sourate Qâf — 50:16"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "elevator",
+   "dur": 41.8,
+   "opts": {
+    "time": "night",
+    "floors": [
+     0,
+     12
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.86
+  },
+  {
+   "scene": "kitchen",
+   "dur": 19.6,
+   "opts": {
+    "time": "night",
+    "mother": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.51
+  }
+ ],
+ "captions": [
+  [
+   5.79,
+   13.33,
+   "Chaque soir, 19 h 10. L’ascenseur. Elle monte au 12ᵉ, avec son cabas."
+  ],
+  [
+   13.41,
+   19.95,
+   "Elle te dit : « Bonsoir, mon fils. » Toi, « bonsoir », les yeux sur ton écran."
+  ],
+  [
+   20.03,
+   26.75,
+   "Elle connaît ta voix, tes horaires. Toi, même pas son prénom."
+  ],
+  [
+   26.83,
+   33.66,
+   "Ce soir, elle n’est pas là. Ni hier. Ni avant-hier."
+  ],
+  [
+   33.74,
+   41.52,
+   "Au 12ᵉ, sa boîte aux lettres déborde. Derrière sa porte, la télé. Rien d’autre."
+  ],
+  [
+   52.01,
+   57.78,
+   "20 h. Dans ta cuisine, tu remplis une assiette. Encore chaude."
+  ],
+  [
+   57.86,
+   64.71,
+   "Tu montes. Tu frappes. Elle ouvre, en robe de chambre, surprise."
+  ],
+  [
+   64.79,
+   70.98,
+   "« Je m’appelle Fatima. » Personne n’avait frappé chez elle depuis deux semaines."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "VOISINE DU 12ᵉ",
+   "time": "10 ANS",
+   "sub": "SON PRÉNOM : ?",
+   "t0": 0.2,
+   "t1": 41.6,
+   "box": true
+  },
+  {
+   "label": "VOISINE DU 12ᵉ",
+   "time": "FATIMA",
+   "sub": "VISITES : 1",
+   "t0": 51.86,
+   "t1": 71.06,
+   "box": true
+  }
+ ],
+ "goldWords": [
+  "Fatima",
+  "prénom",
+  "Allah",
+  "Maghrib"
+ ],
+ "post": {
+  "caption": "10 ans dans le même ascenseur. Tu ne connais pas son prénom. 🏢\n\n« Nous sommes plus près de lui que sa veine jugulaire. » (50:16)\n\nQuelqu’un, à quelques mètres de toi, n’a vu personne depuis des jours. Aujourd’hui, avant Maghrib, frappe chez un voisin. Une assiette, un bonjour, un prénom.",
+  "hashtags": "#rappel #islam #rappelislamique #voisin #bonté #muslim #coran #sadaqa",
+  "youtube_title": "10 ans dans le même ascenseur. Tu ne connais pas son prénom. #rappel #islam"
+ },
+ "hookBox": true,
+ "capBox": true
+}
