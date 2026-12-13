@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-13-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Monday.",
+  "Mondays?”",
+  "Him.",
+  "Who"
+ ],
+ "post": {
+  "caption": "5 snacks before 4 p.m. 0 fasts since Ramadan. 🤍\n\n4:52 p.m., order 14 of 20 in the rain. A kebab at one red light, crisps at the next. Then a reminder you set in April: “Keep fasting after Ramadan. Mondays?” Eight months of swiping it away. Tomorrow is Monday.\n\n“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.” (2:186)\n\nTonight: set the alarm for suhoor. Fast this Monday.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #fasting #sunnah #monday #suhoor",
+  "youtube_title": "5 snacks before 4 p.m. 0 fasts since Ramadan 🤍 #islam #reminder #fasting"
+ },
+ "hook": {
+  "text": "5 snacks before 4 p.m. 0 fasts since Ramadan.",
+  "gold": [
+   "5",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 5.93
+ },
+ "verses": [
+  {
+   "text": "“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.”",
+   "ref": "Surah Al-Baqarah — 2:186",
+   "t0": 35.87,
+   "t1": 48.07
+  }
+ ],
+ "end": {
+  "text": "5 snacks today. One fast tomorrow?",
+  "gold": "Tonight: set the alarm for suhoor. Fast this Monday.",
+  "t0": 71.16,
+  "goldT0": 72.96,
+  "t1": 79.41
+ },
+ "captions": [
+  [
+   6.03,
+   11.99,
+   "4:52 p.m. Order 14 of 20. The rain won’t stop."
+  ],
+  [
+   12.09,
+   16.21,
+   "A kebab at one red light. Crisps at the next."
+  ],
+  [
+   16.31,
+   20.51,
+   "You carry other people’s dinners. You eat without counting."
+  ],
+  [
+   20.61,
+   24.77,
+   "Then your phone buzzes. A reminder you set in April."
+  ],
+  [
+   24.87,
+   28.36,
+   "“Keep fasting after Ramadan. Mondays?”"
+  ],
+  [
+   28.46,
+   32.37,
+   "Eight months. You swiped it away every single week."
+  ],
+  [
+   32.47,
+   34.97,
+   "Tomorrow is Monday."
+  ],
+  [
+   48.77,
+   53.84,
+   "11:08 p.m. The kitchen. Everyone’s asleep."
+  ],
+  [
+   53.94,
+   60.39,
+   "Three dates on a plate. A glass of water. Alarm: 5:40."
+  ],
+  [
+   60.49,
+   65.66,
+   "Not for a diet. Not for anyone to see. For Him."
+  ],
+  [
+   65.76,
+   70.26,
+   "Tomorrow, when your stomach growls, you’ll remember Who it’s for."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "scooter",
+   "dur": 35.57,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 12.8
+  },
+  {
+   "scene": "kitchen",
+   "dur": 22.49,
+   "opts": {
+    "time": "night",
+    "mother": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.85
+  }
+ ],
+ "hud": [
+  {
+   "label": "SNACKS TODAY",
+   "time": "5",
+   "sub": "FASTS SINCE RAMADAN: 0",
+   "t0": 5.93,
+   "t1": 34.97,
+   "box": true
+  },
+  {
+   "label": "SUHOOR ALARM",
+   "time": "5:40",
+   "sub": "MONDAY: FASTING",
+   "t0": 53.94,
+   "t1": 70.26,
+   "box": true
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-13-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah.",
+  "Slowly.",
+  "Him.",
+  "lightest."
+ ],
+ "post": {
+  "caption": "Fajr in 90 seconds. Then 3 hours to stare at a waterfall. 🤍\n\n6:52 a.m.: a rushed wudu, two quick rak‘as, keys, door, gone. 10:14: twenty minutes standing completely still in front of a waterfall. And it hits you: you’ve never stood like this before Allah.\n\n“Establish prayer for My remembrance.” (20:14)\n\nToday at Dhuhr: slow down. Stay in sujood three breaths longer.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #khushu #prayer #dhuhr",
+  "youtube_title": "Fajr in 90 seconds. 3 hours for a waterfall 🤍 #islam #reminder #salah"
+ },
+ "hook": {
+  "text": "Fajr in 90 seconds. Then 3 hours to stare at a waterfall.",
+  "gold": [
+   "90",
+   "3"
+  ],
+  "t0": 0.3,
+  "t1": 6.69
+ },
+ "verses": [
+  {
+   "text": "“Establish prayer for My remembrance.”",
+   "ref": "Surah Ta-Ha — 20:14",
+   "t0": 58.38,
+   "t1": 68.28
+  }
+ ],
+ "end": {
+  "text": "90 seconds for Fajr. How long for Dhuhr?",
+  "gold": "Today at Dhuhr: slow down. Stay in sujood three breaths longer.",
+  "t0": 93.68,
+  "goldT0": 95.48,
+  "t1": 105.01
+ },
+ "captions": [
+  [
+   6.79,
+   13.79,
+   "6:52 a.m. Water on your face. Twice, not three times."
+  ],
+  [
+   13.89,
+   18.53,
+   "Two rak‘as. Your mind is already in the car."
+  ],
+  [
+   18.63,
+   25.32,
+   "Salam right, salam left. Keys. Door. Gone."
+  ],
+  [
+   26.02,
+   32.47,
+   "10:14. The trail ends. You hear it before you see it."
+  ],
+  [
+   32.57,
+   39.08,
+   "The water falls. And falls. Your phone stays in your pocket."
+  ],
+  [
+   39.18,
+   45.33,
+   "Twenty minutes. Still. Silent. Completely there."
+  ],
+  [
+   45.43,
+   50.89,
+   "Then it hits you: you’ve never stood like this before Allah."
+  ],
+  [
+   50.99,
+   57.48,
+   "You kneel. The water is cold. You make wudu again. Slowly."
+  ],
+  [
+   68.98,
+   74.92,
+   "12:41. A small mosque by the parking lot. Dhuhr."
+  ],
+  [
+   75.02,
+   81.8,
+   "Four rak‘as. In sujood, you count three breaths. Then five."
+  ],
+  [
+   81.9,
+   87.66,
+   "No keys in your mind. Nothing to rush to. Only Him."
+  ],
+  [
+   87.76,
+   92.78,
+   "The slowest six minutes of your week. And the lightest."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "wudu",
+   "dur": 25.92,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "waterfall",
+   "dur": 32.16,
+   "opts": {
+    "hands": 0.78
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 24.8,
+   "opts": {
+    "ruku": [
+     [
+      6.5,
+      9.5
+     ]
+    ],
+    "povBow": true,
+    "rows": 2
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.93
+  }
+ ],
+ "hud": [
+  {
+   "label": "FAJR · TIME TAKEN",
+   "time": "1:30",
+   "sub": "HIKE TODAY: 3 H",
+   "t0": 6.69,
+   "t1": 57.48,
+   "box": true
+  },
+  {
+   "label": "DHUHR · TIME TAKEN",
+   "time": "6:40",
+   "sub": "PHONE: IN THE BAG",
+   "t0": 75.02,
+   "t1": 92.78,
+   "box": true
+  }
+ ]
+}
