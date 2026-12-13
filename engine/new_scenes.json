@@ -1,14 +1,14 @@
 {
- "week": "2026-12-07",
- "file": "engine/scenes8.js",
+ "week": "2026-12-14",
+ "file": "engine/scenes9.js",
  "scenes": [
-  "cinema",
-  "barbershop",
-  "elevator",
-  "scooter",
-  "waterfall",
-  "harbor",
-  "wedding"
+  "newyear",
+  "mall",
+  "playground",
+  "pier",
+  "halaqa",
+  "janaza",
+  "factory"
  ],
  "history": [
   {
@@ -77,6 +77,19 @@
     "farm",
     "moving",
     "gas_station"
+   ]
+  },
+  {
+   "week": "2026-12-07",
+   "file": "engine/scenes8.js",
+   "scenes": [
+    "cinema",
+    "barbershop",
+    "elevator",
+    "scooter",
+    "waterfall",
+    "harbor",
+    "wedding"
    ]
   }
  ]

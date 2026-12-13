@@ -456,6 +456,76 @@ for sg in S['segments']:
         for kk in range(int(d // 4)):
             m = int(SR * 0.8); u = np.arange(m) / SR
             put(bp(np.sin(2 * np.pi * 240 * u) * (np.sin(2 * np.pi * 6 * u) > 0), 300, 2000) * np.sin(np.pi * u / u[-1]) * 0.006, a + 1 + kk * 4 + rng.random(), pan=rng.uniform(-0.7, 0.7))
+    elif sc == 'newyear':  # big crowd murmur rising to the countdown, cheer at midnight, firework bangs + crackle
+        tm = a + o.get('midnight', 0.35) * d
+        rise = np.clip((T - a) / max(tm - a, 0.1), 0, 1)
+        cheer = win(tm, b, 0.15, 0.8) * np.clip(1 - (T - tm) / 6, 0.35, 1)
+        out[:] += ((bp(PINK, 200, 2500) * (0.03 + 0.03 * rise) + bp(PINK, 400, 4000) * 0.09 * cheer + lp(BROWN, 120) * 0.02) * w)[:, None]
+        for kk in range(int(max(0, b - tm) / 0.42)):
+            t0 = tm + 0.25 + kk * 0.42 + rng.random() * 0.3
+            if t0 > b - 0.2: break
+            put(boom(1.6, 55 + rng.random() * 20, 0.09), t0, pan=rng.uniform(-0.6, 0.6))
+            m = int(SR * 1.2); u = np.arange(m) / SR
+            put(hp(rng.normal(0, 1, m), 2500) * (rng.random(m) < 0.02) * np.exp(-u / 0.5) * 0.08, t0 + 0.1, pan=rng.uniform(-0.6, 0.6))
+    elif sc == 'mall':  # large reverberant crowd murmur, escalator hum, footsteps, soft announcement chime
+        out[:] += ((bp(PINK, 250, 3000) * 0.04 + np.sin(2 * np.pi * 50 * T) * 0.004 + lp(BROWN, 90) * 0.02) * w)[:, None]
+        for kk in range(int(d * 2)):
+            m = int(SR * 0.09); put(verb(lp(rng.normal(0, 1, m), 2000) * env(m, 0.002, 0.025) * 0.03, 0.5), a + rng.random() * d, pan=rng.uniform(-0.8, 0.8))
+        for k2, f in enumerate([659.25, 523.25, 783.99]):
+            put(verb(bell(f, 0.8), 0.6) * 0.03, a + 0.25 * d + k2 * 0.35)
+    elif sc == 'playground':  # distant kids playing, swing chain creak, birds, breeze
+        out[:] += ((bp(PINK, 300, 3000) * 0.02 * (0.6 + 0.4 * np.sin(T * 0.7) ** 2) + lp(BROWN, 150) * 0.02) * w)[:, None]
+        per = 2 * np.pi / 1.9
+        tt = a + (0.6 / 1.9 * 0)
+        for kk in range(int(d / per * 2) + 1):
+            m = int(SR * 0.35); u = np.arange(m) / SR
+            put(bp(np.sin(2 * np.pi * (900 + 300 * u / u[-1]) * u) * (np.sin(2 * np.pi * 30 * u) > 0), 600, 3000) * np.sin(np.pi * u / u[-1]) * 0.006, a + 0.3 + kk * per / 2, pan=-0.2)
+        for kk in range(int(d * 0.8)):
+            f0 = rng.uniform(2800, 4500); m = int(SR * 0.1); u = np.arange(m) / SR
+            put(np.sin(2 * np.pi * (f0 + 800 * u / u[-1]) * u) * np.sin(np.pi * u / u[-1]) ** 2 * 0.008, a + rng.random() * d, pan=rng.uniform(-0.9, 0.9))
+        if o.get('push', True):
+            for kk in range(int(d / per) + 1):
+                m = int(SR * 0.12); put(lp(rng.normal(0, 1, m), 500) * env(m, 0.005, 0.04) * 0.04, a + 0.9 + kk * per)
+    elif sc == 'pier':  # very soft lapping, morning birds, distant loon-like call, plop at the bite
+        out[:] += ((bp(PINK, 200, 1000) * 0.015 * (0.6 + 0.4 * np.sin(T * 0.6) ** 2) + lp(BROWN, 80) * 0.015) * w)[:, None]
+        for kk in range(int(d * 0.5)):
+            f0 = rng.uniform(2500, 4000); m = int(SR * 0.15); u = np.arange(m) / SR
+            put(verb(np.sin(2 * np.pi * (f0 - 600 * u / u[-1]) * u) * np.sin(np.pi * u / u[-1]) ** 2, 0.5) * 0.008, a + rng.random() * d, pan=rng.uniform(-0.9, 0.9))
+        m = int(SR * 1.6); u = np.arange(m) / SR
+        put(verb(np.sin(2 * np.pi * (700 + 200 * np.sin(np.pi * u / u[-1])) * u) * np.sin(np.pi * u / u[-1]) ** 2, 0.7) * 0.012, a + 0.3 * d, pan=0.6)
+        bt = o.get('bite', 0.65)
+        if bt is not False:
+            m = int(SR * 0.25); put(verb(bp(rng.normal(0, 1, m), 300, 2500) * env(m, 0.002, 0.05) * 0.08, 0.4), a + bt * d)
+            for c in range(10):
+                m = int(SR * 0.015); put(hp(rng.normal(0, 1, m), 3000) * env(m, 0.001, 0.004) * 0.04, a + bt * d + 0.3 + c * 0.06, pan=0.3)
+    elif sc == 'halaqa':  # room tone, soft indistinct voices of children reading (no melody), page turns
+        out[:] += ((lp(BROWN, 100) * 0.015 + bp(PINK, 250, 1200) * 0.012 * (0.7 + 0.3 * np.sin(T * 2.4) ** 2)) * w)[:, None]
+        for kk in range(int(d // 3.2) + 1):
+            m = int(SR * 0.35); put(bp(rng.normal(0, 1, m), 1500, 7000) * env(m, 0.02, 0.1) * 0.012, a + 3.1 + kk * 3.2, pan=0.2)
+        for kk in range(int(d * 0.4)):
+            m = int(SR * 0.4); put(verb(bp(rng.normal(0, 1, m), 2000, 6000) * env(m, 0.03, 0.12) * 0.01, 0.4), a + rng.random() * d, pan=rng.uniform(-0.8, 0.8))
+    elif sc == 'janaza':  # quiet open air, wind, distant pigeons cooing, cloth rustle at each takbir
+        out[:] += ((bp(PINK, 150, 1200) * 0.018 * (0.5 + 0.5 * np.sin(T * 0.3) ** 2) + lp(BROWN, 80) * 0.02) * w)[:, None]
+        for kk in range(int(d // 3)):
+            m = int(SR * 0.7); u = np.arange(m) / SR
+            put(verb(lp(np.sin(2 * np.pi * 320 * u) * (0.5 + 0.5 * np.sin(2 * np.pi * 3 * u)), 600) * np.sin(np.pi * u / u[-1]) ** 2, 0.4) * 0.006, a + 1 + kk * 3 + rng.random(), pan=rng.uniform(-0.6, 0.6))
+        tk = o.get('takbir', [0.12, 0.36, 0.6, 0.84])
+        if tk is not False:
+            for f in tk:
+                m = int(SR * 0.6); put(verb(bp(rng.normal(0, 1, m), 800, 6000) * env(m, 0.1, 0.2) * 0.04, 0.3), a + f * d)
+    elif sc == 'factory':  # machine hum, conveyor rattle, pneumatic hiss, beeps, forklift
+        out[:] += ((np.sin(2 * np.pi * 60 * T) * 0.008 + np.sin(2 * np.pi * 120 * T) * 0.004 + lp(BROWN, 150) * 0.04 + bp(PINK, 400, 3000) * 0.015) * w)[:, None]
+        tt = a + 0.2
+        while tt < b - 0.1:
+            m = int(SR * 0.03); put(bp(rng.normal(0, 1, m), 800, 4000) * env(m, 0.001, 0.01) * 0.02, tt, pan=rng.uniform(-0.5, 0.5)); tt += 0.11
+        for kk in range(int(d // 3.5) + 1):
+            m = int(SR * 0.5); put(hp(rng.normal(0, 1, m), 3000) * env(m, 0.01, 0.15) * 0.03, a + 1 + kk * 3.5, pan=-0.5)
+        for kk in range(int(d // 6) + 1):
+            for c in range(3):
+                n2 = int(SR * 0.12); put(np.sin(2 * np.pi * 1800 * np.arange(n2) / SR) * env(n2, 0.002, 0.05) * 0.015, a + 2 + kk * 6 + c * 0.5, pan=0.5)
+        if o.get('hands', True):
+            for kk in range(int(d // 4.5) + 1):
+                m = int(SR * 0.15); put(lp(rng.normal(0, 1, m), 800) * env(m, 0.002, 0.04) * 0.05, a + kk * 4.5 + 0.2 * 4.5)
     elif sc == 'black':
         out[:] += (lp(BROWN, 120) * 0.04 * win(a, b, 1.0, 1.0))[:, None]
     a = b
