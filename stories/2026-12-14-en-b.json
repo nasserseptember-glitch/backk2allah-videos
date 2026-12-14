@@ -121,7 +121,7 @@
  ],
  "hud": [
   {
-   "label": "HOURS WAITING FOR A FISH",
+   "label": "HOURS FOR ONE FISH",
    "time": "4",
    "sub": "DAYS OF DU‘A BEFORE QUITTING: 4",
    "t0": 7.23,
