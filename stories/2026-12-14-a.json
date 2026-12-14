@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-14-a",
+ "captions": [
+  [
+   6.47,
+   13.75,
+   "3 h 40. L’usine. Le tapis roule, les cartons ne s’arrêtent jamais."
+  ],
+  [
+   13.83,
+   20.95,
+   "À côté de toi, Karim. 41 ans, trois enfants, toujours le sourire."
+  ],
+  [
+   21.03,
+   28.25,
+   "Chaque nuit, à 6 h 50, il pose ses gants. Un carton par terre, et il prie."
+  ],
+  [
+   28.33,
+   33.48,
+   "« Viens, frère. Deux minutes. » Toi : « Après, inchallah. »"
+  ],
+  [
+   33.56,
+   40.04,
+   "Mercredi, sa place est vide. Le chef dit : « Son cœur. Cette nuit. »"
+  ],
+  [
+   40.72,
+   48.11,
+   "Vendredi, après Joumou’a. Tu lèves les mains avec les autres. Allahou akbar."
+  ],
+  [
+   48.19,
+   54.69,
+   "Devant toi, le brancard sous le drap vert. Hier, il te disait : « Viens. »"
+  ],
+  [
+   65.57,
+   72.42,
+   "La nuit suivante, 6 h 50. Tu poses tes gants. L’eau froide sur tes mains."
+  ],
+  [
+   72.5,
+   77.14,
+   "Tu prends son carton. Et tu pries, là où il priait."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "NUITS À CÔTÉ DE KARIM",
+   "time": "600",
+   "sub": "PRIÈRES ENSEMBLE : 0",
+   "t0": 0.2,
+   "t1": 40.22,
+   "box": true
+  },
+  {
+   "label": "FAJR · À L’USINE",
+   "time": "6:50",
+   "sub": "« VIENS, FRÈRE. »",
+   "t0": 65.42,
+   "t1": 77.32,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 55.47,
+   "t1": 63.97,
+   "text": "« Toute âme goûtera la mort. »",
+   "ref": "Sourate Âl ʿImrân — 3:185"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "factory",
+   "dur": 40.42,
+   "opts": {
+    "clock": "03:40"
+   }
+  },
+  {
+   "scene": "janaza",
+   "dur": 14.65
+  },
+  {
+   "scene": "black",
+   "dur": 10.2
+  },
+  {
+   "scene": "wudu",
+   "dur": 12.25,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.68
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.39,
+  "text": "600 nuits à côté de lui. 4 takbirs pour lui dire adieu.",
+  "gold": [
+   "nuits",
+   "takbirs"
+  ]
+ },
+ "end": {
+  "text": "Et toi, qui t’a dit « viens » ?",
+  "t0": 77.82,
+  "goldT0": 79.22,
+  "gold": "La prochaine prière, à l’heure. Dès Dhuhr, aujourd’hui.",
+  "t1": 85.9
+ },
+ "goldWords": [
+  "Karim",
+  "prie",
+  "Allahou",
+  "akbar",
+  "Viens",
+  "Allah"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "600 nuits à côté de lui à l’usine. 4 takbirs pour lui dire adieu. 🕊️\n\n« Toute âme goûtera la mort. » (3:185)\n\nChaque nuit, il te disait : « Viens, frère. Deux minutes. » Et toi : « Après. » Quelqu’un t’a dit « viens » ? La prochaine prière, à l’heure. Dès Dhuhr, aujourd’hui.",
+  "hashtags": "#rappel #islam #rappelislamique #priere #salat #muslim #coran #mort #janaza",
+  "youtube_title": "600 nuits à côté de lui. 4 takbirs pour lui dire adieu. #rappel #islam"
+ }
+}

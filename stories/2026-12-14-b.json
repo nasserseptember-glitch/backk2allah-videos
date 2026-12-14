@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-14-b",
+ "captions": [
+  [
+   5.23,
+   12.13,
+   "31 décembre, 23 h 59. La place est pleine. Tout le monde filme."
+  ],
+  [
+   12.21,
+   19.55,
+   "Dans tes notes : sport, moins d’écran, épargne, anglais, 10 kilos."
+  ],
+  [
+   19.63,
+   28.84,
+   "Dix… neuf… huit… Tout le monde crie. Le ciel explose."
+  ],
+  [
+   28.92,
+   34.16,
+   "Pas une ligne pour Allah. « L’année prochaine, je m’y mets vraiment. »"
+  ],
+  [
+   34.84,
+   42.26,
+   "Ce soir, 14 décembre, tu rouvres la note. Rien n’est coché. Il reste 17 jours."
+  ],
+  [
+   51.93,
+   59.49,
+   "Jeudi, 18 h. Le cours de Coran de la mosquée. Tu t’assois au fond, entre deux enfants."
+  ],
+  [
+   59.57,
+   66.89,
+   "Ton doigt suit la ligne, lentement. Le petit à côté de toi t’aide à lire."
+  ],
+  [
+   66.97,
+   71.81,
+   "Une seule résolution, cette fois. Une page par jour. Pour Lui."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "RÉSOLUTIONS 2026 · TENUES",
+   "time": "0 / 5",
+   "sub": "POUR ALLAH : 0",
+   "t0": 0.2,
+   "t1": 34.34,
+   "box": true
+  },
+  {
+   "label": "RÉSOLUTION POUR ALLAH",
+   "time": "1",
+   "sub": "UNE PAGE PAR JOUR",
+   "t0": 51.78,
+   "t1": 71.99,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 42.44,
+   "t1": 51.03,
+   "text": "« Quiconque fait un bien fût-ce du poids d'un atome, le verra. »",
+   "ref": "Sourate Az-Zalzala — 99:7"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "newyear",
+   "dur": 34.54,
+   "opts": {
+    "year": 2026,
+    "midnight": 0.8
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 17.09
+  },
+  {
+   "scene": "halaqa",
+   "dur": 20.56,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.46
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.15,
+  "text": "5 résolutions pour 2026. Combien pour Allah ?",
+  "gold": [
+   "résolutions",
+   "Allah"
+  ]
+ },
+ "end": {
+  "text": "Et ton bilan avec Allah, il ressemble à quoi ?",
+  "t0": 72.49,
+  "goldT0": 73.89,
+  "gold": "Commence ta résolution ce soir. Pas le 1er janvier.",
+  "t1": 79.35
+ },
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "page",
+  "Coran"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "5 résolutions pour 2026. Combien pour Allah ? 🎆\n\n« Quiconque fait un bien fût-ce du poids d’un atome, le verra. » (99:7)\n\nIl reste 17 jours avant la nouvelle année. Pas besoin d’attendre le 1er janvier : une seule résolution pour Lui. Une page de Coran par jour. Commence ce soir.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #resolutions #nouvelleannee #muslim #deen",
+  "youtube_title": "5 résolutions pour 2026. Combien pour Allah ? #rappel #islam"
+ }
+}
