@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-14-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "patience",
+  "Lord.",
+  "asking.",
+  "quieter."
+ ],
+ "post": {
+  "caption": "4 hours waiting for one fish. 4 days of du‘a, then you quit. 🤍\n\n6:10 a.m. on the pier. Three months without work. You asked Allah for a job four nights in a row… then stopped. But for a fish, you’d wait all day.\n\n“For indeed, with hardship [will be] ease.” (94:5)\n\nSame du‘a. Day five. Day six. No answer yet, but your heart is quieter.\n\nBefore Maghrib today: raise your hands. Ask Him again.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #sabr #patience #tawakkul",
+  "youtube_title": "4 hours for a fish. 4 days of du‘a, then you quit 🤍 #islam #reminder #dua"
+ },
+ "hook": {
+  "text": "4 hours waiting for one fish. 4 days of du‘a, then you quit.",
+  "gold": [
+   "4"
+  ],
+  "t0": 0.3,
+  "t1": 7.23
+ },
+ "verses": [
+  {
+   "text": "“For indeed, with hardship [will be] ease.”",
+   "ref": "Surah Ash-Sharh — 94:5",
+   "t0": 37.81,
+   "t1": 48.21
+  }
+ ],
+ "end": {
+  "text": "Hours for a fish. How long for Allah?",
+  "gold": "Before Maghrib today: raise your hands. Ask Him again.",
+  "t0": 69.57,
+  "goldT0": 71.37,
+  "t1": 78.36
+ },
+ "captions": [
+  [
+   7.33,
+   13.42,
+   "6:10 a.m. The lake is still. So is the float."
+  ],
+  [
+   13.52,
+   17.5,
+   "Three months without work. Fishing is free."
+  ],
+  [
+   17.6,
+   21.72,
+   "You asked Allah for a job. Four nights in a row."
+  ],
+  [
+   21.82,
+   26.19,
+   "Then silence. So you stopped asking."
+  ],
+  [
+   26.29,
+   30.56,
+   "But here? You’d wait all day for one tug."
+  ],
+  [
+   30.66,
+   33.16,
+   "The red float dips under."
+  ],
+  [
+   33.26,
+   36.91,
+   "You gave a fish more patience than your Lord."
+  ],
+  [
+   48.91,
+   54.91,
+   "Asr. The mosque courtyard. Cold water on your wrists."
+  ],
+  [
+   55.01,
+   59.23,
+   "Same du‘a. Day five. Then day six."
+  ],
+  [
+   59.33,
+   64.98,
+   "No answer yet. But your heart is quieter."
+  ],
+  [
+   65.08,
+   68.67,
+   "This time, you’re not leaving the water early."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "pier",
+   "dur": 37.51,
+   "opts": {
+    "bite": 0.809
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "courtyard",
+   "dur": 20.76,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.39
+  }
+ ],
+ "hud": [
+  {
+   "label": "HOURS WAITING FOR A FISH",
+   "time": "4",
+   "sub": "DAYS OF DU‘A BEFORE QUITTING: 4",
+   "t0": 7.23,
+   "t1": 36.91,
+   "box": true
+  },
+  {
+   "label": "DU‘A · SAME REQUEST",
+   "time": "DAY 6",
+   "sub": "STILL ASKING",
+   "t0": 48.91,
+   "t1": 68.67,
+   "box": true
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-14-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“Daddy…",
+  "Allah?”",
+  "Him.”",
+  "asked",
+  "Him"
+ ],
+ "post": {
+  "caption": "She asks you 300 questions a day. You answered 299. 🤍\n\nSaturday, on the swing: “Daddy… where is Allah?” And you just kept pushing. Because you never really asked Him either.\n\n“Call upon Me; I will respond to you.” (40:60)\n\nOne Qur’an class together. Small fingers moving right to left. That night, you had the answer.\n\nThis morning: teach her one du‘a. Say it together.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #muslimparents #parenting #dua #muslimkids",
+  "youtube_title": "“Daddy, where is Allah?” — question 300 🤍 #islam #reminder #parenting"
+ },
+ "hook": {
+  "text": "She asks you 300 questions a day. You answered 299.",
+  "gold": [
+   "300",
+   "299."
+  ],
+  "t0": 0.3,
+  "t1": 7.13
+ },
+ "verses": [
+  {
+   "text": "“Call upon Me; I will respond to you.”",
+   "ref": "Surah Ghafir — 40:60",
+   "t0": 41.77,
+   "t1": 52.17
+  }
+ ],
+ "end": {
+  "text": "300 questions. Can you answer hers?",
+  "gold": "This morning: teach her one du‘a. Say it together.",
+  "t0": 79.41,
+  "goldT0": 81.21,
+  "t1": 88.53
+ },
+ "captions": [
+  [
+   7.23,
+   13.12,
+   "Number 300: “Daddy… where is Allah?”"
+  ],
+  [
+   13.22,
+   20.57,
+   "Saturday, 4:15 p.m. The swing. Your hands on her back."
+  ],
+  [
+   20.67,
+   27.01,
+   "Why is the sky blue? Why do leaves fall? Easy."
+  ],
+  [
+   27.11,
+   31.3,
+   "But this one… you just keep pushing."
+  ],
+  [
+   31.4,
+   36.5,
+   "“Later, habibti.” She looks at you. She waits."
+  ],
+  [
+   36.6,
+   40.87,
+   "And you realise: you never really asked Him either."
+  ],
+  [
+   52.87,
+   58.33,
+   "Next Saturday, 10 a.m. The mosque’s Qur’an class."
+  ],
+  [
+   58.43,
+   63.85,
+   "Little desks. Small fingers moving right to left."
+  ],
+  [
+   63.95,
+   68.4,
+   "She sits next to you. You follow the same line."
+  ],
+  [
+   68.5,
+   74.26,
+   "That night, she asks again. This time you answer:"
+  ],
+  [
+   74.36,
+   78.51,
+   "“He hears you. Every time you call Him.”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "playground",
+   "dur": 41.47,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "halaqa",
+   "dur": 26.64,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.72
+  }
+ ],
+ "hud": [
+  {
+   "label": "HER QUESTIONS TODAY",
+   "time": "300",
+   "sub": "ABOUT ALLAH ANSWERED: 0",
+   "t0": 7.13,
+   "t1": 40.87,
+   "box": true
+  },
+  {
+   "label": "DU‘AS LEARNED TOGETHER",
+   "time": "1",
+   "sub": "SATURDAY QUR’AN CLASS",
+   "t0": 58.43,
+   "t1": 78.51,
+   "box": true
+  }
+ ]
+}

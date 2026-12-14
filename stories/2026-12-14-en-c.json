@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-14-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "lighter",
+  "aren’t.",
+  "Yusuf."
+ ],
+ "post": {
+  "caption": "1,140 boxes lifted tonight. Not one sujood. 🤍\n\n3:40 a.m., night shift. Your back burns, your chest is heavy. Break bell: everyone grabs their phone. Except Yusuf. A flat cardboard box, facing the qibla. He comes back lighter than he left.\n\n“Unquestionably, by the remembrance of Allah hearts are assured.” (13:28)\n\nNext break: cold water, Fajr on cardboard. The boxes are still heavy. You aren’t.\n\nTonight, on your break: five minutes. Give them to Allah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #nightshift #workandprayer #dhikr",
+  "youtube_title": "1,140 boxes lifted. Not one sujood 🤍 #islam #reminder #salah"
+ },
+ "hook": {
+  "text": "1,140 boxes lifted tonight. Not one sujood.",
+  "gold": [
+   "1,140",
+   "sujood."
+  ],
+  "t0": 0.3,
+  "t1": 7.81
+ },
+ "verses": [
+  {
+   "text": "“Unquestionably, by the remembrance of Allah hearts are assured.”",
+   "ref": "Surah Ar-Ra'd — 13:28",
+   "t0": 39.77,
+   "t1": 51.29
+  }
+ ],
+ "end": {
+  "text": "1,140 boxes. Room for one sujood?",
+  "gold": "Tonight, on your break: five minutes. Give them to Allah.",
+  "t0": 75.11,
+  "goldT0": 76.91,
+  "t1": 85.77
+ },
+ "captions": [
+  [
+   7.91,
+   14.11,
+   "3:40 a.m. Night shift. The belt never stops."
+  ],
+  [
+   14.21,
+   19.2,
+   "Your back burns. Your chest feels heavier."
+  ],
+  [
+   19.3,
+   24.0,
+   "Isha? Skipped. “No time on the line.”"
+  ],
+  [
+   24.1,
+   27.84,
+   "Break bell. Everyone grabs their phone."
+  ],
+  [
+   27.94,
+   35.23,
+   "Except Yusuf. A flat cardboard box. He faces the qibla."
+  ],
+  [
+   35.33,
+   38.87,
+   "He comes back lighter than he left."
+  ],
+  [
+   51.99,
+   58.64,
+   "6:20 a.m. Next break. The cold tap in the washroom."
+  ],
+  [
+   58.74,
+   65.06,
+   "Water on tired hands. On your face. On your feet."
+  ],
+  [
+   65.16,
+   70.21,
+   "Fajr, on a cardboard prayer mat, next to Yusuf."
+  ],
+  [
+   70.31,
+   74.21,
+   "The boxes are still heavy. You aren’t."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "factory",
+   "dur": 39.47,
+   "opts": {
+    "clock": "03:40"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 12.12
+  },
+  {
+   "scene": "wudu",
+   "dur": 23.22,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.26
+  }
+ ],
+ "hud": [
+  {
+   "label": "BOXES LIFTED TONIGHT",
+   "time": "1,140",
+   "sub": "SUJOOD: 0",
+   "t0": 7.81,
+   "t1": 38.87,
+   "box": true
+  },
+  {
+   "label": "FAJR · ON YOUR BREAK",
+   "time": "5 MIN",
+   "sub": "SUJOOD: 4",
+   "t0": 58.74,
+   "t1": 74.21,
+   "box": true
+  }
+ ]
+}
