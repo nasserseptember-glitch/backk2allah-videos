@@ -41,6 +41,7 @@ function hud(g, t, S) {
   for (const h of (S.hud || [])) {
     if (t < h.t0 || t > h.t1) continue;
     let a = fadeA(t, h.t0, h.t1, 0.35) * (h.alpha || 1);
+    g.save(); if (h.dy) g.translate(0, h.dy);  // optional vertical offset (px) when the HUD would cover something in the scene
     let time = h.time;
     if (h.clock) { const k = clamp((t - h.t0) / (h.t1 - h.t0), 0, 1); time = fmt(lerp(toMin(h.clock[0]), toMin(h.clock[1]), k)); }
     let label = h.label;
@@ -57,6 +58,7 @@ function hud(g, t, S) {
     g.letterSpacing = '0px'; g.fillStyle = '#fff'; g.font = '500 60px LoraUI'; if (time) g.fillText(time, 62, 932);
     if (h.sub) { g.font = '600 17px InterUI'; g.letterSpacing = '3px'; g.fillStyle = 'rgba(255,255,255,0.75)'; g.fillText(h.sub, 64, 966); }
     }
+    g.restore();
     g.restore();
   }
 }
