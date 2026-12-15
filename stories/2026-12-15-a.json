@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-15-a",
+ "captions": [
+  [
+   6.45,
+   13.72,
+   "Samedi, 16 h 20. Le parc. Tu pousses Lina sur la balançoire."
+  ],
+  [
+   13.8,
+   20.43,
+   "« Papa, plus haut ! » Tu la filmes encore. Photo 1 215."
+  ],
+  [
+   20.51,
+   27.4,
+   "Tout ton téléphone est à elle. Ses premiers pas, ses dents, ses dessins."
+  ],
+  [
+   27.48,
+   32.85,
+   "Elle lâche une main. Elle tombe. Ton cœur s’arrête."
+  ],
+  [
+   32.93,
+   37.88,
+   "Un genou écorché. Rien de grave. Tu la serres fort."
+  ],
+  [
+   37.96,
+   42.39,
+   "Mais demain, tu ne seras pas toujours là pour la rattraper."
+  ],
+  [
+   54.99,
+   60.83,
+   "21 h. Elle dort. Tu remontes sa couverture."
+  ],
+  [
+   60.91,
+   64.6,
+   "Pour la première fois, tu lèves les mains pour elle."
+  ],
+  [
+   64.68,
+   68.86,
+   "« Ya Allah, protège-la là où je ne serai pas. »"
+  ]
+ ],
+ "hud": [
+  {
+   "label": "PHOTOS DE LINA",
+   "time": "1 214",
+   "sub": "DUAS POUR ELLE : 0",
+   "t0": 0.2,
+   "t1": 42.67,
+   "box": true
+  },
+  {
+   "label": "DUAS POUR LINA",
+   "time": "1",
+   "sub": "CE SOIR",
+   "t0": 54.94,
+   "t1": 69.14,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 43.17,
+   "t1": 54.24,
+   "text": "« Je suis tout proche : Je réponds à l'appel de celui qui Me prie quand il Me prie. »",
+   "ref": "Sourate Al-Baqara — 2:186"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "playground",
+   "dur": 42.87,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.87
+  },
+  {
+   "scene": "kids_room",
+   "dur": 14.6,
+   "opts": {
+    "tuck": 0.12
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.95
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.37,
+  "text": "1 214 photos de ta fille. Combien de duas pour elle ?",
+  "gold": [
+   "photos",
+   "duas"
+  ]
+ },
+ "end": {
+  "text": "Et toi, combien de duas pour tes enfants ?",
+  "t0": 69.74,
+  "goldT0": 71.24,
+  "gold": "Ce soir, une dua pour chacun de tes enfants. Une minute.",
+  "t1": 78.79
+ },
+ "goldWords": [
+  "Allah",
+  "dua",
+  "duas",
+  "mains"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "1 214 photos de ta fille. Combien de duas pour elle ? 🤲\n\n« Je suis tout proche : Je réponds à l’appel de celui qui Me prie quand il Me prie. » (2:186)\n\nTu ne pourras pas toujours la rattraper. Mais Celui qui la protège entend chaque dua. Ce soir, une dua pour chacun de tes enfants. Une minute.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #parents #enfants #muslim #deen",
+  "youtube_title": "1 214 photos de ta fille. Combien de duas pour elle ? #rappel #islam"
+ }
+}

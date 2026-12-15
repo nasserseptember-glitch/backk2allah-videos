@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-15-b",
+ "captions": [
+  [
+   5.19,
+   11.25,
+   "7 h 05. Fin de poste. Tu conduis, les yeux qui brûlent."
+  ],
+  [
+   11.33,
+   17.79,
+   "À 6 h 48, ton appli a sonné : « Fajr ». Tu l’as glissée."
+  ],
+  [
+   17.87,
+   22.55,
+   "« Je prierai à la maison. » Bouchon sur l’E40."
+  ],
+  [
+   22.63,
+   28.09,
+   "Un camion devant. La radio. Tes paupières tombent."
+  ],
+  [
+   28.17,
+   34.97,
+   "8 h 41. Le soleil se lève sur l’autoroute. Fajr est passé."
+  ],
+  [
+   35.05,
+   39.77,
+   "Tu as donné ta nuit entière. Il ne restait pas 4 minutes."
+  ],
+  [
+   54.01,
+   59.65,
+   "La nuit suivante. 6 h 48. Ton appli sonne."
+  ],
+  [
+   59.73,
+   63.55,
+   "Tu poses le carton. Tu enlèves tes gants."
+  ],
+  [
+   63.63,
+   70.02,
+   "Un carton à plat dans le vestiaire. Quatre minutes. Le chef peut attendre."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "NUIT DE TRAVAIL",
+   "time": "8 H",
+   "sub": "POUR FAJR : 0 MIN",
+   "t0": 0.2,
+   "t1": 40.05,
+   "box": true
+  },
+  {
+   "label": "FAJR · 6 H 48",
+   "time": "4 MIN",
+   "sub": "POUR ALLAH",
+   "t0": 53.96,
+   "t1": 70.3,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 40.55,
+   "t1": 53.26,
+   "text": "« Allah n'impose à aucune âme une charge supérieure à sa capacité. »",
+   "ref": "Sourate Al-Baqara — 2:286"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "highway",
+   "dur": 40.25,
+   "opts": {
+    "time": "dawn",
+    "truckSpeed": 0.55
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 13.51
+  },
+  {
+   "scene": "factory",
+   "dur": 16.74,
+   "opts": {
+    "clock": "06:48"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.73
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.11,
+  "text": "8 h de nuit pour ton patron. Et 4 minutes pour Fajr ?",
+  "gold": [
+   "patron",
+   "Fajr"
+  ]
+ },
+ "end": {
+  "text": "Ta nuit pour ton patron. Et pour Lui ?",
+  "t0": 70.9,
+  "goldT0": 72.4,
+  "gold": "Demain, à l’appel de Fajr, pose tout. Quatre minutes.",
+  "t1": 79.73
+ },
+ "goldWords": [
+  "Allah",
+  "Fajr",
+  "Lui",
+  "minutes"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "8 h de nuit pour ton patron. Et 4 minutes pour Fajr ? 🌅\n\n« Allah n’impose à aucune âme une charge supérieure à sa capacité. » (2:286)\n\nIl sait que tu es fatigué. Et Il sait que tu peux Lui donner quatre minutes. Demain, à l’appel de Fajr, pose tout.",
+  "hashtags": "#rappel #islam #rappelislamique #fajr #salat #travail #muslim #deen",
+  "youtube_title": "8 h de nuit pour ton patron. Et 4 minutes pour Fajr ? #rappel #islam"
+ }
+}

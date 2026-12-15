@@ -177,7 +177,7 @@ function sceneHighway(t, dur, o) {
   // traffic: truck ahead, cars overtaking on the left, oncoming headlights across the median
   const lit = !day;
   if (traffic) {
-    t7Car(objs, 1.8, zc - 42 + t * 0.9, -1, '#f2f2f0', lit, true);
+    t7Car(objs, 1.8, zc - 42 + t * (o.truckSpeed != null ? o.truckSpeed : 0.9), -1, '#f2f2f0', lit, true);  // truckSpeed: closing speed (m/s) of the truck ahead; lower it for segments > 35 s
     for (let i = 0; i < 3; i++) { const z = zc + 20 - mod(t * 9 + i * 70, 210); t7Car(objs, -1.8, z, -1, ['#3a4a6a', '#a82a2a', '#d8d8dc'][i], lit); }
     for (let i = 0; i < 5; i++) { const z = zc - 320 + mod(t * 52 + i * 64, 330); t7Car(objs, i % 2 ? -7.6 : -11.0, z, 1, ['#2a2a30', '#6a6a70', '#e0e0e0', '#3a5a3a', '#7a2a2a'][i], lit, i === 3); }
   }

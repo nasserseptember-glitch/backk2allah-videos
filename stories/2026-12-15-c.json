@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-15-c",
+ "captions": [
+  [
+   8.28,
+   15.44,
+   "Samedi, 15 h. Nouvelle ville, nouveau travail. Le centre commercial."
+  ],
+  [
+   15.52,
+   22.4,
+   "Tu montes l’escalator. Un sac, pour toi. Personne d’autre."
+  ],
+  [
+   22.48,
+   26.88,
+   "Toutes les dix minutes, tu regardes ton écran. Rien."
+  ],
+  [
+   26.96,
+   35.37,
+   "Des rires, des familles, des amis. Et toi, seul au milieu."
+  ],
+  [
+   35.45,
+   40.77,
+   "Tu ranges le téléphone. Et une petite voix murmure : « Et Lui ? »"
+  ],
+  [
+   53.1,
+   63.4,
+   "Dimanche, 8 h 40. Le lac. Personne. Et ça ne fait plus mal."
+  ],
+  [
+   63.48,
+   70.05,
+   "Tu Lui racontes tout. Le silence du téléphone. La peur d’être seul."
+  ],
+  [
+   70.13,
+   76.94,
+   "Le flotteur bouge. Tu souris. Tu n’as jamais été seul."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "MESSAGES REÇUS · 21 JOURS",
+   "time": "0",
+   "sub": "NOUVELLE VILLE",
+   "t0": 0.2,
+   "t1": 41.05,
+   "box": true
+  },
+  {
+   "label": "PARLÉ À ALLAH",
+   "time": "20 MIN",
+   "sub": "AU BORD DU LAC",
+   "t0": 53.05,
+   "t1": 77.22,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 41.55,
+   "t1": 52.35,
+   "text": "« Ton Seigneur ne t'a ni abandonné, ni détesté. »",
+   "ref": "Sourate Ad-Duhâ — 93:3"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 7.98
+  },
+  {
+   "scene": "mall",
+   "dur": 33.27,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.6
+  },
+  {
+   "scene": "pier",
+   "dur": 24.57,
+   "opts": {
+    "bite": 0.716
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.72
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 7.73,
+  "text": "3 semaines ici. 0 message. Même Allah t’a oublié ?",
+  "gold": [
+   "0 message",
+   "Allah"
+  ]
+ },
+ "end": {
+  "text": "Tu crois vraiment qu’Allah t’a oublié ?",
+  "t0": 77.82,
+  "goldT0": 79.32,
+  "gold": "Ce soir, raconte-Lui ta journée. Cinq minutes.",
+  "t1": 85.64
+ },
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "seul"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "3 semaines ici. 0 message. Même Allah t’a oublié ? 🌙\n\n« Ton Seigneur ne t’a ni abandonné, ni détesté. » (93:3)\n\nQuand personne n’écrit, Lui écoute toujours. Ce soir, raconte-Lui ta journée. Cinq minutes.",
+  "hashtags": "#rappel #islam #rappelislamique #solitude #dua #coran #muslim #deen",
+  "youtube_title": "3 semaines ici. 0 message. Même Allah t’a oublié ? #rappel #islam"
+ }
+}
