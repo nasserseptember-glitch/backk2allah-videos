@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-15-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“Prayer",
+  "room.”",
+  "doesn’t."
+ ],
+ "post": {
+  "caption": "6 hours in the mall. Dhuhr, Asr: “after this shop.” 🤍\n\nSix bags. Two you’ll return. One you’ve already forgotten. Your phone buzzes: Maghrib, 4:39 p.m. You swipe it away. On the escalator, a security guard with wet sleeves walks to a small door: “Prayer room.”\n\n“So remember Me; I will remember you.” (2:152)\n\nYou leave the bags in the car. Maghrib, last row. Your feet still hurt. Your heart doesn’t.\n\nMaghrib is in 40 minutes. Wherever you are, pray it there.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #maghrib #dhikr #shopping",
+  "youtube_title": "6 hours in the mall. Prayer? “After this shop” 🤍 #islam #salah"
+ },
+ "hook": {
+  "text": "6 hours in the mall. Dhuhr, Asr: “after this shop.”",
+  "gold": [
+   "6",
+   "hours",
+   "“after",
+   "this",
+   "shop.”"
+  ],
+  "t0": 0.3,
+  "t1": 7.95
+ },
+ "verses": [
+  {
+   "text": "“So remember Me; I will remember you.”",
+   "ref": "Surah Al-Baqarah — 2:152",
+   "t0": 42.45,
+   "t1": 51.59
+  }
+ ],
+ "end": {
+  "text": "6 hours in the mall. 10 minutes for Allah?",
+  "gold": "Maghrib is in 40 minutes. Wherever you are, pray it there.",
+  "t0": 67.3,
+  "goldT0": 68.9,
+  "t1": 75.08
+ },
+ "captions": [
+  [
+   8.05,
+   14.07,
+   "Saturday, 3:51 p.m. Fourth floor. Everything is “-70%.”"
+  ],
+  [
+   14.17,
+   19.26,
+   "Six bags. Two you’ll return. One you’ve already forgotten."
+  ],
+  [
+   19.36,
+   25.47,
+   "Your phone buzzes: “Maghrib · 4:39 p.m.” You swipe it away."
+  ],
+  [
+   25.57,
+   31.52,
+   "On the escalator, a security guard. Wet sleeves. Wet beard."
+  ],
+  [
+   31.62,
+   36.36,
+   "He’s just made wudu. He walks to a small door: “Prayer room.”"
+  ],
+  [
+   36.46,
+   41.75,
+   "Six hours for things. Not ten minutes for the One who gave them."
+  ],
+  [
+   52.39,
+   54.25,
+   "You leave the bags in the car."
+  ],
+  [
+   54.35,
+   60.93,
+   "Snow on the pavement. Someone’s footprints, ahead of you, to the masjid."
+  ],
+  [
+   61.03,
+   66.6,
+   "Maghrib, last row. Your feet still hurt. Your heart doesn’t."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "mall",
+   "dur": 42.15,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.74
+  },
+  {
+   "scene": "snow_street",
+   "dur": 15.21,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.28
+  }
+ ],
+ "hud": [
+  {
+   "label": "TIME IN THE MALL",
+   "time": "6H 02",
+   "sub": "DHUHR · ASR: “LATER”",
+   "t0": 7.95,
+   "t1": 41.95,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB",
+   "time": "4:39 PM",
+   "sub": "BAGS: IN THE CAR",
+   "t0": 52.39,
+   "t1": 66.9,
+   "box": true
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-15-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Jumu‘ah.”",
+  "2026.",
+  "there."
+ ],
+ "post": {
+  "caption": "50 Fridays this year. Allah called. You came 6. 🤍\n\nEvery Friday at 1 p.m., your calendar says “Lunch meeting.” Last New Year’s Eve, in the crowd, you whispered: “This year, every Jumu‘ah.” Today you found that video again. Two Fridays left in 2026.\n\n“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade.” (62:9)\n\nOpen your calendar now. Block Friday, 12:30. For Allah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #jumuah #friday #salah #newyear",
+  "youtube_title": "50 Fridays. Allah called. You came 6 🤍 #islam #jumuah #reminder"
+ },
+ "hook": {
+  "text": "50 Fridays this year. Allah called. You came 6.",
+  "gold": [
+   "50",
+   "6."
+  ],
+  "t0": 0.3,
+  "t1": 7.62
+ },
+ "verses": [
+  {
+   "text": "“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade.”",
+   "ref": "Surah Al-Jumu'ah — 62:9",
+   "t0": 50.43,
+   "t1": 69.12
+  }
+ ],
+ "end": {
+  "text": "50 Fridays. Will you answer the next one?",
+  "gold": "Open your calendar now. Block Friday, 12:30. For Allah.",
+  "t0": 82.58,
+  "goldT0": 84.18,
+  "t1": 92.58
+ },
+ "captions": [
+  [
+   7.72,
+   13.11,
+   "Every Friday, 1 p.m., your calendar says: “Lunch meeting.”"
+  ],
+  [
+   13.21,
+   20.28,
+   "Last New Year’s Eve. 11:59 p.m. The whole square, counting."
+  ],
+  [
+   20.38,
+   26.34,
+   "You filmed it. And you whispered: “This year, every Jumu‘ah.”"
+  ],
+  [
+   26.44,
+   29.71,
+   "Ten. Nine. Eight…"
+  ],
+  [
+   36.54,
+   39.06,
+   "The sky exploded."
+  ],
+  [
+   39.76,
+   45.75,
+   "Today you found that video again. Your own voice: “Every Jumu‘ah.”"
+  ],
+  [
+   45.85,
+   49.73,
+   "Two Fridays left in 2026."
+  ],
+  [
+   69.92,
+   75.32,
+   "Friday, 12:40. “Lunch meeting” — declined."
+  ],
+  [
+   75.42,
+   81.88,
+   "The imam says “Allahu akbar.” And this time, you’re there."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "newyear",
+   "dur": 50.13,
+   "opts": {
+    "year": 2026,
+    "midnight": 0.73
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 19.29
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 12.96,
+   "opts": {
+    "ruku": [
+     [
+      8.0,
+      12.9
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  }
+ ],
+ "hud": [
+  {
+   "label": "JUMU‘AH IN 2026",
+   "time": "6 / 50",
+   "sub": "FRIDAYS LEFT: 2",
+   "t0": 7.62,
+   "t1": 49.93,
+   "box": true
+  },
+  {
+   "label": "JUMU‘AH IN 2026",
+   "time": "7 / 51",
+   "sub": "FRIDAY 12:30 · BLOCKED",
+   "t0": 69.92,
+   "t1": 82.18,
+   "box": true
+  }
+ ]
+}

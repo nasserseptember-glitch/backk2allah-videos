@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-15-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "janaza.",
+  "me.",
+  "slowly."
+ ],
+ "post": {
+  "caption": "You texted him “next week.” He had 6 days left. 🤍\n\nHe was 31. Grey sky, a green cloth, rows of men in silence. His last message: “Coffee this week, akhi?” Your reply: “Next week, insha’Allah.” Allahu akbar — your hands rise with everyone’s. One day, they’ll rise for you.\n\n“Every soul will taste death.” (3:185)\n\nThat night, the adhan for Isha. No “next week” this time.\n\nIsha tonight. Pray it like it’s your last.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #janaza #death #tawba #isha",
+  "youtube_title": "You texted him “next week.” He had 6 days 🤍 #islam #reminder"
+ },
+ "hook": {
+  "text": "You texted him “next week.” He had 6 days left.",
+  "gold": [
+   "“next",
+   "week.”",
+   "6",
+   "days"
+  ],
+  "t0": 0.3,
+  "t1": 7.2
+ },
+ "verses": [
+  {
+   "text": "“Every soul will taste death.”",
+   "ref": "Surah Al-Imran — 3:185",
+   "t0": 41.78,
+   "t1": 51.33
+  }
+ ],
+ "end": {
+  "text": "He had 6 days. How many do you have?",
+  "gold": "Isha tonight. Pray it like it’s your last.",
+  "t0": 69.78,
+  "goldT0": 71.38,
+  "t1": 77.3
+ },
+ "captions": [
+  [
+   7.3,
+   13.8,
+   "He was 31. Today, you’re standing at his janaza."
+  ],
+  [
+   13.9,
+   20.71,
+   "Grey sky. A green cloth. Rows of men, in silence."
+  ],
+  [
+   20.81,
+   24.29,
+   "His last message: “Coffee this week, akhi?”"
+  ],
+  [
+   24.39,
+   30.52,
+   "Your reply: “Next week, insha’Allah.” Then nothing."
+  ],
+  [
+   30.62,
+   35.96,
+   "Allahu akbar. Your hands rise with everyone’s."
+  ],
+  [
+   36.06,
+   41.08,
+   "And you think: one day, they’ll raise their hands for me."
+  ],
+  [
+   52.13,
+   57.73,
+   "That night. The balcony. The city looks exactly the same."
+  ],
+  [
+   57.83,
+   61.11,
+   "From the minaret, the adhan for Isha."
+  ],
+  [
+   61.21,
+   69.08,
+   "No “next week” this time. You get up. Wudu. Isha, slowly."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "janaza",
+   "dur": 41.48,
+   "opts": {
+    "takbir": [
+     0.32,
+     0.53,
+     0.74,
+     0.94
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.15
+  },
+  {
+   "scene": "balcony",
+   "dur": 17.95,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.02
+  }
+ ],
+ "hud": [
+  {
+   "label": "LAST MESSAGE FROM HAMZA",
+   "time": "6 DAYS AGO",
+   "sub": "YOUR REPLY: “NEXT WEEK”",
+   "t0": 7.2,
+   "t1": 41.28,
+   "box": true
+  },
+  {
+   "label": "ISHA · TONIGHT",
+   "time": "NOW",
+   "sub": "NOT “NEXT WEEK”",
+   "t0": 52.13,
+   "t1": 69.38,
+   "box": true
+  }
+ ]
+}
