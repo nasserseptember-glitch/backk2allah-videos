@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-16-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Silence.",
+  "listened.",
+  "“SubhanAllah.”"
+ ],
+ "post": {
+  "caption": "7 hours with earbuds in. 0 minutes alone with Allah. 🤍\n\nA podcast on the metro. Music at work. A video at lunch. You never let it go quiet, because quiet feels lonely. Then, at the lake, the battery dies. Silence. Maybe you were never alone. Maybe you just never listened.\n\n“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].” (93:3)\n\nBefore Maghrib: earbuds out. Ten minutes. Just you and Him.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dhikr #subhanallah #silence #loneliness",
+  "youtube_title": "7 hours with earbuds in. 0 minutes alone with Allah 🤍 #islam #dhikr"
+ },
+ "hook": {
+  "text": "7 hours with earbuds in. 0 minutes alone with Allah.",
+  "gold": [
+   "7",
+   "hours",
+   "0",
+   "minutes"
+  ],
+  "t0": 0.3,
+  "t1": 6.24
+ },
+ "verses": [
+  {
+   "text": "“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].”",
+   "ref": "Surah Ad-Duha — 93:3",
+   "t0": 48.95,
+   "t1": 59.22
+  }
+ ],
+ "end": {
+  "text": "7 hours of noise. 10 minutes for Him?",
+  "gold": "Before Maghrib: earbuds out. Ten minutes. Just you and Him.",
+  "t0": 70.2,
+  "goldT0": 71.8,
+  "t1": 77.81
+ },
+ "captions": [
+  [
+   6.34,
+   15.06,
+   "7:05, the metro. A podcast. Then music. Then a video. Then another."
+  ],
+  [
+   15.16,
+   19.67,
+   "At work, one earbud in. At lunch, both."
+  ],
+  [
+   19.77,
+   23.68,
+   "You never let it go quiet. Quiet feels too lonely."
+  ],
+  [
+   24.08,
+   32.1,
+   "3:05 p.m. The lake. You came here to breathe. Battery: 3%."
+  ],
+  [
+   32.2,
+   35.71,
+   "Then the earbuds die. Silence."
+  ],
+  [
+   35.81,
+   43.41,
+   "Water. A bird. Your own heartbeat. And the thought you keep running from:"
+  ],
+  [
+   43.51,
+   48.35,
+   "Maybe you were never alone. Maybe you just never listened."
+  ],
+  [
+   59.82,
+   65.4,
+   "Asr. No earbuds. Just the imam’s voice, and yours: “SubhanAllah.”"
+  ],
+  [
+   65.5,
+   69.6,
+   "Ten minutes of nothing. The fullest part of your day."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "train",
+   "dur": 23.98,
+   "opts": {}
+  },
+  {
+   "scene": "pier",
+   "dur": 24.67,
+   "opts": {
+    "time": "dusk",
+    "rod": false,
+    "bite": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.87
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 10.38,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.21
+  }
+ ],
+ "hud": [
+  {
+   "label": "EARBUDS IN TODAY",
+   "time": "7H 02",
+   "sub": "ALONE WITH ALLAH: 0 MIN",
+   "box": true,
+   "t0": 6.24,
+   "t1": 48.45
+  },
+  {
+   "label": "WITHOUT EARBUDS",
+   "time": "10 MIN",
+   "sub": "ASR · SUBHANALLAH",
+   "box": true,
+   "t0": 59.72,
+   "t1": 69.7
+  }
+ ]
+}

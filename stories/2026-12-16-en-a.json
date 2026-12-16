@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-16-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“Again!",
+  "Again!”",
+  "Alhamdulillah."
+ ],
+ "post": {
+  "caption": "11 complaints before 10 a.m. Not one “Alhamdulillah.” 🤍\n\nThe slow checkout. The cold coffee. The late bus. The rain. Then your daughter on a wet swing, soaked to the knees, laughing: “Again! Again!” Same cold. Same rain. Only one of you was complaining.\n\n“Indeed, Allah is with the patient.” (2:153)\n\nBefore noon: count five blessings. Say them out loud.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #alhamdulillah #gratitude #sabr #patience",
+  "youtube_title": "11 complaints before 10 a.m. Not one Alhamdulillah 🤍 #islam #gratitude"
+ },
+ "hook": {
+  "text": "11 complaints before 10 a.m. Not one “Alhamdulillah.”",
+  "gold": [
+   "11",
+   "complaints",
+   "“Alhamdulillah.”"
+  ],
+  "t0": 0.3,
+  "t1": 7.23
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah is with the patient.”",
+   "ref": "Surah Al-Baqarah — 2:153",
+   "t0": 47.2,
+   "t1": 57.1
+  }
+ ],
+ "end": {
+  "text": "11 complaints. How many thanks?",
+  "gold": "Before noon: five blessings. Say them out loud.",
+  "t0": 78.43,
+  "goldT0": 80.03,
+  "t1": 86.28
+ },
+ "captions": [
+  [
+   7.33,
+   14.81,
+   "Saturday, 9:12. Checkout three. Of course, it’s the slow one."
+  ],
+  [
+   14.91,
+   21.37,
+   "The coffee was cold. The bus was late. The rain, again."
+  ],
+  [
+   21.77,
+   28.83,
+   "10:03. The park. Your daughter wants the swing. You want your bed."
+  ],
+  [
+   28.93,
+   34.59,
+   "She’s soaked to the knees. She laughs: “Again! Again!”"
+  ],
+  [
+   34.69,
+   41.23,
+   "One swing. Cold hands. “Best day ever,” she says."
+  ],
+  [
+   41.33,
+   46.6,
+   "Same cold. Same rain. Only one of you is complaining."
+  ],
+  [
+   57.7,
+   63.41,
+   "Dhuhr. Cold water on your wrists. You don’t mention the cold."
+  ],
+  [
+   63.51,
+   71.05,
+   "You count on your fingers: her laugh, your legs, your eyes, the rain."
+  ],
+  [
+   71.15,
+   77.83,
+   "Alhamdulillah. Five times. The day didn’t change. You did."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "checkout",
+   "dur": 21.67,
+   "opts": {}
+  },
+  {
+   "scene": "playground",
+   "dur": 25.23,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "courtyard",
+   "dur": 20.73,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.45
+  }
+ ],
+ "hud": [
+  {
+   "label": "COMPLAINTS TODAY",
+   "time": "11",
+   "sub": "ALHAMDULILLAH: 0",
+   "box": true,
+   "t0": 7.23,
+   "t1": 46.7
+  },
+  {
+   "label": "ALHAMDULILLAH",
+   "time": "5",
+   "sub": "COMPLAINTS SINCE DHUHR: 0",
+   "box": true,
+   "t0": 57.6,
+   "t1": 77.93
+  }
+ ]
+}

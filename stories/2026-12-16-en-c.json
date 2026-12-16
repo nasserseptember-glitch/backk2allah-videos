@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-16-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Four.",
+  "Astaghfirullah,"
+ ],
+ "post": {
+  "caption": "4 lies before Isha. The first: “Almost there.” 🤍\n\n“Almost there” — 25 minutes away. “Already sent it” — never opened. “Traffic.” “He revises every day.” Small lies. Everyone tells them. But your son was listening. He learned two lessons today. One of them from you.\n\n“Indeed, Allah loves those who are constantly repentant.” (2:222)\n\nTonight: one istighfar for each. Tomorrow: not one lie.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #honesty #tawba #istighfar #parenting",
+  "youtube_title": "4 small lies before Isha. Who counted them? 🤍 #islam #honesty"
+ },
+ "hook": {
+  "text": "4 lies before Isha. The first: “Almost there.”",
+  "gold": [
+   "4",
+   "lies",
+   "“Almost",
+   "there.”"
+  ],
+  "t0": 0.3,
+  "t1": 6.66
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah loves those who are constantly repentant.”",
+   "ref": "Surah Al-Baqarah — 2:222",
+   "t0": 45.4,
+   "t1": 56.35
+  }
+ ],
+ "end": {
+  "text": "4 small lies today. Who counted them?",
+  "gold": "Tonight: one istighfar for each. Tomorrow: not one lie.",
+  "t0": 74.47,
+  "goldT0": 76.07,
+  "t1": 83.23
+ },
+ "captions": [
+  [
+   6.76,
+   14.95,
+   "5:10 p.m. Rain. She calls. “Almost there!” You’re 25 minutes away."
+  ],
+  [
+   15.05,
+   19.58,
+   "Your boss calls. “Already sent it.” You haven’t even opened it."
+  ],
+  [
+   19.68,
+   24.81,
+   "Small lies. Everyone tells them. Nobody counts them."
+  ],
+  [
+   25.21,
+   30.79,
+   "Quran class, twenty minutes late. “Traffic,” you say. Three."
+  ],
+  [
+   30.89,
+   35.5,
+   "“Did he revise this week?” — “Every day.” Four."
+  ],
+  [
+   35.6,
+   40.19,
+   "Your son looks up at you. Then down at his mushaf."
+  ],
+  [
+   40.29,
+   44.8,
+   "He learned two lessons today. One of them from you."
+  ],
+  [
+   56.95,
+   62.16,
+   "Bedtime. You sit on his bed. “I didn’t tell the truth today.”"
+  ],
+  [
+   62.26,
+   68.18,
+   "“Four times. I’m sorry.” Astaghfirullah, under your breath."
+  ],
+  [
+   68.28,
+   73.87,
+   "He squeezes your hand. One truth weighs less than four lies."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "car_night",
+   "dur": 25.11,
+   "opts": {
+    "clock": "17:10"
+   }
+  },
+  {
+   "scene": "halaqa",
+   "dur": 19.99,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.55
+  },
+  {
+   "scene": "kids_room",
+   "dur": 17.52,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.36
+  }
+ ],
+ "hud": [
+  {
+   "label": "SMALL LIES TODAY",
+   "time": "4",
+   "sub": "FIRST: “ALMOST THERE”",
+   "box": true,
+   "t0": 6.66,
+   "t1": 44.9
+  },
+  {
+   "label": "ISTIGHFAR TONIGHT",
+   "time": "4",
+   "sub": "LIES SINCE ISHA: 0",
+   "box": true,
+   "t0": 56.85,
+   "t1": 73.97
+  }
+ ]
+}
