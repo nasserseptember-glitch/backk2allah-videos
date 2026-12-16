@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-16-a",
+ "captions": [
+  [
+   5.63,
+   8.76,
+   "Depuis vingt ans, à chaque prière."
+  ],
+  [
+   8.84,
+   13.59,
+   "Samedi, 10 h 40. Tu viens chercher Adam à la mosquée."
+  ],
+  [
+   13.67,
+   19.87,
+   "Devant toi, un moushaf ouvert. Ton doigt suit les lignes."
+  ],
+  [
+   19.95,
+   25.31,
+   "Adam récite Al-Mulk. Trente versets. Sans une faute."
+  ],
+  [
+   25.39,
+   32.59,
+   "Toi, Al-Fâtiha, Al-Ikhlâs, Al-Kawthar. Depuis tes 10 ans."
+  ],
+  [
+   32.67,
+   36.31,
+   "« Papa, toi, tu connais quelles sourates ? »"
+  ],
+  [
+   36.39,
+   40.16,
+   "Tu ne réponds pas. « Trop tard pour moi », tu penses."
+  ],
+  [
+   52.04,
+   57.62,
+   "Le soir, à la bibliothèque du quartier. Une lampe verte."
+  ],
+  [
+   57.7,
+   62.01,
+   "Adam pose son doigt sur le premier verset d’Al-Mulk."
+  ],
+  [
+   62.09,
+   68.24,
+   "Tu répètes. Tu te trompes. Il rit. Tu recommences."
+  ],
+  [
+   68.32,
+   74.31,
+   "Un verset. Puis deux. Ton fils est devenu ton maître."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "SOURATES PAR CŒUR",
+   "time": "3",
+   "sub": "TON FILS, 7 ANS : 12",
+   "t0": 0.2,
+   "t1": 40.29,
+   "box": true
+  },
+  {
+   "label": "SOURATE AL-MULK",
+   "time": "2 / 30",
+   "sub": "VERSETS APPRIS",
+   "t0": 51.89,
+   "t1": 74.54,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 40.79,
+   "t1": 51.29,
+   "text": "« À côté de la difficulté est, certes, une facilité. »",
+   "ref": "Sourate Ash-Sharh — 94:5-6"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "halaqa",
+   "opts": {},
+   "dur": 40.49
+  },
+  {
+   "scene": "black",
+   "dur": 11.3
+  },
+  {
+   "scene": "library",
+   "opts": {
+    "time": "evening",
+    "turn": false
+   },
+   "dur": 22.85
+  },
+  {
+   "scene": "black",
+   "dur": 8.76
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.55,
+  "text": "Ton fils : 12 sourates à 7 ans. Toi : les 3 mêmes.",
+  "gold": [
+   "12",
+   "3"
+  ]
+ },
+ "end": {
+  "text": "Toujours les trois mêmes ?",
+  "t0": 75.14,
+  "goldT0": 76.64,
+  "gold": "Ce soir, dix minutes. Un nouveau verset.",
+  "t1": 83.1
+ },
+ "goldWords": [
+  "Allah",
+  "Al-Mulk",
+  "verset",
+  "sourates",
+  "Lui"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "Ton fils : 12 sourates à 7 ans. Toi : les 3 mêmes. 📖\n\n« À côté de la difficulté est, certes, une facilité. » (94:5-6)\n\nIl n’est jamais trop tard pour apprendre un verset. Même si ton enfant doit te corriger. Ce soir, dix minutes. Un nouveau verset.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #quran #sourate #muslim #deen",
+  "youtube_title": "Ton fils connaît 12 sourates. Toi, les 3 mêmes ? #rappel #islam"
+ }
+}

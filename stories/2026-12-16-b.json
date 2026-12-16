@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-16-b",
+ "captions": [
+  [
+   5.46,
+   10.09,
+   "18 h 12. Le bus a quatorze minutes de retard."
+  ],
+  [
+   10.17,
+   14.82,
+   "La pluie coule dans ton col. Tu souffles. Douze."
+  ],
+  [
+   14.9,
+   21.71,
+   "Le chef. Le loyer. Les bouchons. Cette pluie."
+  ],
+  [
+   21.79,
+   25.15,
+   "À côté de toi, un vieil homme égrène son tasbih."
+  ],
+  [
+   25.23,
+   29.65,
+   "Il regarde la pluie et sourit. « Astaghfirullah. »"
+  ],
+  [
+   29.73,
+   33.95,
+   "« La pluie, c’est une miséricorde, mon fils. Demande pardon. »"
+  ],
+  [
+   34.03,
+   38.63,
+   "Le bus arrive. Tu montes. Ses mots restent."
+  ],
+  [
+   51.76,
+   56.9,
+   "Le lendemain. Les soldes. La foule. La queue."
+  ],
+  [
+   56.98,
+   59.58,
+   "Tu sens monter le « j’en ai marre »."
+  ],
+  [
+   59.66,
+   64.81,
+   "À la place : « Astaghfirullah. » Une fois. Puis dix."
+  ],
+  [
+   64.89,
+   71.54,
+   "Sur l’escalator, tu en es à cent. Et ton cœur respire."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "« J’EN AI MARRE »",
+   "time": "11",
+   "sub": "ASTAGHFIRULLAH : 0",
+   "t0": 0.2,
+   "t1": 38.76,
+   "box": true
+  },
+  {
+   "label": "ASTAGHFIRULLAH",
+   "time": "100",
+   "sub": "AUJOURD’HUI",
+   "t0": 51.61,
+   "t1": 71.77,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 39.26,
+   "t1": 51.01,
+   "text": "« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu'Il vous envoie du ciel des pluies abondantes. »",
+   "ref": "Sourate Nûh — 71:10-11"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "bus_stop",
+   "opts": {
+    "bus": 34.83
+   },
+   "dur": 38.96
+  },
+  {
+   "scene": "black",
+   "dur": 12.55
+  },
+  {
+   "scene": "mall",
+   "opts": {},
+   "dur": 20.36
+  },
+  {
+   "scene": "black",
+   "dur": 8.49
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.38,
+  "text": "11 fois « j’en ai marre » aujourd’hui. Et « Astaghfirullah » ?",
+  "gold": [
+   "marre",
+   "Astaghfirullah"
+  ]
+ },
+ "end": {
+  "text": "Tu râles. Ou tu demandes pardon ?",
+  "t0": 72.37,
+  "goldT0": 73.87,
+  "gold": "Ce soir, cent « Astaghfirullah ». Dix minutes.",
+  "t1": 80.06
+ },
+ "goldWords": [
+  "Allah",
+  "Astaghfirullah",
+  "pardon",
+  "miséricorde"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "11 fois « j’en ai marre » aujourd’hui. Et « Astaghfirullah » ? 🌧️\n\n« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu’Il vous envoie du ciel des pluies abondantes. » (71:10-11)\n\nLa prochaine fois que tu sens monter le « j’en ai marre », remplace-le. Ce soir, cent « Astaghfirullah ». Dix minutes.",
+  "hashtags": "#rappel #islam #rappelislamique #astaghfirullah #istighfar #dhikr #muslim #deen",
+  "youtube_title": "11 fois « j’en ai marre ». Et « Astaghfirullah » ? #rappel #islam"
+ }
+}

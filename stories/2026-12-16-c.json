@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-16-c",
+ "captions": [
+  [
+   6.18,
+   12.6,
+   "Niveau 47. « Encore une partie. » C’est la sixième."
+  ],
+  [
+   12.68,
+   16.17,
+   "La canette est vide. Tes yeux brûlent."
+  ],
+  [
+   16.25,
+   19.23,
+   "Dans le couloir, une lumière s’allume."
+  ],
+  [
+   19.31,
+   23.75,
+   "Ta mère. Elle déroule son tapis dans le noir."
+  ],
+  [
+   23.83,
+   27.65,
+   "Elle a 61 ans. Elle se lève pour Lui."
+  ],
+  [
+   27.73,
+   30.68,
+   "Toi, tu veilles pour un niveau."
+  ],
+  [
+   30.76,
+   34.32,
+   "Tu mets le jeu sur pause. Et tu écoutes."
+  ],
+  [
+   48.67,
+   53.79,
+   "La nuit suivante. Réveil à 6 h 20. Pas pour jouer."
+  ],
+  [
+   53.87,
+   59.67,
+   "Deux rakʿas avant Fajr. Les tiennes. Maladroites."
+  ],
+  [
+   59.75,
+   65.54,
+   "Puis le lac. La brume. Le soleil se lève."
+  ],
+  [
+   65.62,
+   69.39,
+   "Tu ne l’avais pas vu depuis des mois. Tu dormais."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "CETTE NUIT",
+   "time": "5 H DE JEU",
+   "sub": "POUR ALLAH : 0 MIN",
+   "t0": 0.2,
+   "t1": 34.45,
+   "box": true
+  },
+  {
+   "label": "AVANT FAJR",
+   "time": "2 RAKʿAS",
+   "sub": "POUR ALLAH",
+   "t0": 48.52,
+   "t1": 69.62,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 34.95,
+   "t1": 47.92,
+   "text": "« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. »",
+   "ref": "Sourate Adh-Dhâriyât — 51:17-18"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "gaming",
+   "opts": {
+    "clock": "03:12"
+   },
+   "dur": 34.65
+  },
+  {
+   "scene": "black",
+   "dur": 13.77
+  },
+  {
+   "scene": "pier",
+   "opts": {
+    "rod": false,
+    "bite": false
+   },
+   "dur": 21.3
+  },
+  {
+   "scene": "black",
+   "dur": 10.09
+  }
+ ],
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.1,
+  "text": "3 h 12. Debout pour un jeu. Jamais pour Lui.",
+  "gold": [
+   "jeu",
+   "Lui"
+  ]
+ },
+ "end": {
+  "text": "Debout à 3 h pour un jeu. Et pour Lui ?",
+  "t0": 70.22,
+  "goldT0": 71.72,
+  "gold": "Cette nuit, un réveil vingt minutes avant Fajr. Deux rakʿas.",
+  "t1": 79.51
+ },
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "Fajr",
+  "rakʿas",
+  "mère"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "post": {
+  "caption": "3 h 12. Debout pour un jeu. Jamais pour Lui. 🌙\n\n« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. » (51:17-18)\n\nTu sais déjà veiller. Donne un peu de ta nuit à Celui qui t’a créé. Cette nuit, un réveil vingt minutes avant Fajr. Deux rakʿas.",
+  "hashtags": "#rappel #islam #rappelislamique #tahajjud #fajr #qiyam #muslim #deen",
+  "youtube_title": "3 h 12, debout pour un jeu. Jamais pour Allah ? #rappel #islam"
+ }
+}
