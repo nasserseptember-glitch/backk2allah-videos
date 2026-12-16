@@ -5,130 +5,142 @@
  "capBox": true,
  "capBoxAlpha": 0.72,
  "goldWords": [
-  "“Again!",
-  "Again!”",
-  "Alhamdulillah."
+  "angry",
+  "mat.",
+  "sorry"
  ],
  "post": {
-  "caption": "11 complaints before 10 a.m. Not one “Alhamdulillah.” 🤍\n\nThe slow checkout. The cold coffee. The late bus. The rain. Then your daughter on a wet swing, soaked to the knees, laughing: “Again! Again!” Same cold. Same rain. Only one of you was complaining.\n\n“Indeed, Allah is with the patient.” (2:153)\n\nBefore noon: count five blessings. Say them out loud.",
-  "hashtags": "#islamicreminder #islam #muslim #quran #deen #alhamdulillah #gratitude #sabr #patience",
-  "youtube_title": "11 complaints before 10 a.m. Not one Alhamdulillah 🤍 #islam #gratitude"
+  "caption": "Fajr at 6:40. By 9 a.m., you’d shouted 3 times. 🤍\n\nTwo rak‘ahs, done before the kettle boiled. Then shoes, coats, spilled milk: “HURRY UP!” At the park she’s quiet on the swing, and whispers: “Are you still angry at me?” You prayed at dawn. But the prayer stayed on the mat.\n\n“Indeed, prayer prohibits immorality and wrongdoing.” (29:45)\n\nAt Dhuhr today: pray slowly. Then say sorry to someone.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #parenting #anger #khushu",
+  "youtube_title": "Fajr at 6:40. By 9 a.m., you’d shouted 3 times 🤍 #islam #salah"
  },
  "hook": {
-  "text": "11 complaints before 10 a.m. Not one “Alhamdulillah.”",
+  "text": "Fajr at 6:40. By 9 a.m., you’d shouted 3 times.",
   "gold": [
-   "11",
-   "complaints",
-   "“Alhamdulillah.”"
+   "Fajr",
+   "6:40.",
+   "shouted",
+   "3",
+   "times."
   ],
   "t0": 0.3,
-  "t1": 7.23
+  "t1": 6.69
  },
  "verses": [
   {
-   "text": "“Indeed, Allah is with the patient.”",
-   "ref": "Surah Al-Baqarah — 2:153",
-   "t0": 47.2,
-   "t1": 57.1
+   "text": "“Indeed, prayer prohibits immorality and wrongdoing.”",
+   "ref": "Surah Al-Ankabut — 29:45",
+   "t0": 43.76,
+   "t1": 54.12
   }
  ],
  "end": {
-  "text": "11 complaints. How many thanks?",
-  "gold": "Before noon: five blessings. Say them out loud.",
-  "t0": 78.43,
-  "goldT0": 80.03,
-  "t1": 86.28
+  "text": "Fajr at 6:40. Did it reach 9 a.m.?",
+  "gold": "At Dhuhr today: pray slowly. Then say sorry to someone.",
+  "t0": 71.95,
+  "goldT0": 73.55,
+  "t1": 80.96
  },
  "captions": [
   [
-   7.33,
-   14.81,
-   "Saturday, 9:12. Checkout three. Of course, it’s the slow one."
+   6.79,
+   13.83,
+   "6:40. Fajr, two rak‘ahs. Done before the kettle boils."
   ],
   [
-   14.91,
-   21.37,
-   "The coffee was cold. The bus was late. The rain, again."
+   13.93,
+   18.84,
+   "7:55. Shoes. Coats. “HURRY UP!” Number one."
   ],
   [
-   21.77,
-   28.83,
-   "10:03. The park. Your daughter wants the swing. You want your bed."
+   18.94,
+   23.75,
+   "Spilled milk. “I SAID HURRY!” Number two."
   ],
   [
-   28.93,
-   34.59,
-   "She’s soaked to the knees. She laughs: “Again! Again!”"
+   24.15,
+   30.62,
+   "9:30. The park. She’s quiet on the swing. Too quiet."
   ],
   [
-   34.69,
-   41.23,
-   "One swing. Cold hands. “Best day ever,” she says."
+   30.72,
+   34.89,
+   "In the car, you shouted again. Number three."
   ],
   [
-   41.33,
-   46.6,
-   "Same cold. Same rain. Only one of you is complaining."
+   34.99,
+   38.31,
+   "She whispers: “Are you still angry at me?”"
   ],
   [
-   57.7,
-   63.41,
-   "Dhuhr. Cold water on your wrists. You don’t mention the cold."
+   38.41,
+   43.16,
+   "You prayed at dawn. But the prayer stayed on the mat."
   ],
   [
-   63.51,
-   71.05,
-   "You count on your fingers: her laugh, your legs, your eyes, the rain."
+   54.72,
+   60.12,
+   "Dhuhr. This time, slowly. Every word, meant."
   ],
   [
-   71.15,
-   77.83,
-   "Alhamdulillah. Five times. The day didn’t change. You did."
+   60.22,
+   65.64,
+   "After salam, you kneel to her height: “I’m sorry I shouted.”"
+  ],
+  [
+   65.74,
+   71.35,
+   "She hugs you. This time, the prayer walked out the door with you."
   ]
  ],
  "segments": [
   {
-   "scene": "checkout",
-   "dur": 21.67,
-   "opts": {}
+   "scene": "kitchen",
+   "dur": 24.05,
+   "opts": {
+    "time": "dawn",
+    "mother": false
+   }
   },
   {
    "scene": "playground",
-   "dur": 25.23,
-   "opts": {}
+   "dur": 19.41,
+   "opts": {
+    "push": false
+   }
   },
   {
    "scene": "black",
-   "dur": 10.5
+   "dur": 10.96
   },
   {
    "scene": "courtyard",
-   "dur": 20.73,
+   "dur": 17.23,
    "opts": {
     "time": "day"
    }
   },
   {
    "scene": "black",
-   "dur": 8.45
+   "dur": 9.61
   }
  ],
  "hud": [
   {
-   "label": "COMPLAINTS TODAY",
-   "time": "11",
-   "sub": "ALHAMDULILLAH: 0",
+   "label": "SHOUTED TODAY",
+   "time": "3",
+   "sub": "FAJR: 2 MIN",
    "box": true,
-   "t0": 7.23,
-   "t1": 46.7
+   "t0": 6.69,
+   "t1": 43.26
   },
   {
-   "label": "ALHAMDULILLAH",
-   "time": "5",
-   "sub": "COMPLAINTS SINCE DHUHR: 0",
+   "label": "DHUHR",
+   "time": "12:41",
+   "sub": "SHOUTED SINCE: 0",
    "box": true,
-   "t0": 57.6,
-   "t1": 77.93
+   "t0": 54.62,
+   "t1": 71.45
   }
  ]
 }
