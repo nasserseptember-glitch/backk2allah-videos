@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-17-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 7.38,
+  "text": "186 € de soldes en 40 minutes. Et pour Allah : 0 € ?",
+  "gold": [
+   "186",
+   "Allah"
+  ]
+ },
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   7.46,
+   11.81,
+   "Trois sacs dans les mains. Rien dont tu avais besoin."
+  ],
+  [
+   11.89,
+   18.21,
+   "Samedi, 15 h 20. « BLACK SALE -70 % »."
+  ],
+  [
+   18.29,
+   23.62,
+   "Une veste. Puis des baskets. Puis une montre."
+  ],
+  [
+   23.7,
+   28.67,
+   "À la sortie, un stand : « Une couverture, 15 € »."
+  ],
+  [
+   28.75,
+   33.66,
+   "La photo d’un enfant dans la neige. Tu détournes les yeux."
+  ],
+  [
+   33.74,
+   38.75,
+   "Dans la voiture, le reçu : 186,40 €."
+  ],
+  [
+   38.83,
+   41.43,
+   "Le prix de douze couvertures."
+  ],
+  [
+   52.71,
+   59.03,
+   "Le soir, Isha. Près de la fontaine, la boîte « Hiver »."
+  ],
+  [
+   59.11,
+   64.78,
+   "Tu glisses 15 €. Une couverture. Personne ne voit."
+  ],
+  [
+   64.86,
+   70.12,
+   "La veste s’usera. Ces 15 €, Allah ne les oublie pas."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "SOLDES · 40 MIN",
+   "time": "186 €",
+   "sub": "POUR ALLAH : 0 €",
+   "box": true,
+   "t0": 0.2,
+   "t1": 41.56
+  },
+  {
+   "label": "SADAQA · CE SOIR",
+   "time": "15 €",
+   "sub": "UNE COUVERTURE",
+   "box": true,
+   "t0": 52.71,
+   "t1": 70.25
+  }
+ ],
+ "verses": [
+  {
+   "t0": 42.26,
+   "t1": 52.06,
+   "text": "« La vie présente n'est que jouissance trompeuse. »",
+   "ref": "Sourate Al-Hadîd — 57:20"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "mall",
+   "dur": 41.76
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "courtyard",
+   "dur": 17.89,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.36
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "couverture",
+  "sadaqa",
+  "Isha"
+ ],
+ "post": {
+  "caption": "186 € de soldes en 40 minutes. Et pour Allah : 0 € ? 🛍️\n\n« La vie présente n’est que jouissance trompeuse. » (57:20)\n\nLa veste s’usera. La sadaqa, Allah ne l’oublie pas. Ce soir, donne le prix d’un achat inutile.",
+  "hashtags": "#rappel #islam #rappelislamique #sadaqa #dunya #hiver #muslim #deen",
+  "youtube_title": "186 € de soldes. Et pour Allah : 0 € ? #rappel #islam"
+ },
+ "end": {
+  "text": "186 € pour toi. Et pour Lui ?",
+  "t0": 70.95,
+  "goldT0": 72.45,
+  "gold": "Ce soir, donne le prix d’un achat inutile.",
+  "t1": 78.21
+ }
+}

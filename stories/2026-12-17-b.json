@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-17-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.76,
+  "text": "7 ans sans prier. Ta fille de 5 ans récite Al-Fâtiha.",
+  "gold": [
+   "7",
+   "Al-Fâtiha"
+  ]
+ },
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   5.84,
+   8.44,
+   "Et toi, tu as oublié comment on commence."
+  ],
+  [
+   8.52,
+   12.69,
+   "Chaque soir, 21 h 10, tu passes devant la mosquée."
+  ],
+  [
+   12.77,
+   18.01,
+   "La porte éclairée. L’appel d’Isha. Tu presses le pas."
+  ],
+  [
+   18.09,
+   22.58,
+   "Pas par haine. Par honte. « C’est trop tard pour moi. »"
+  ],
+  [
+   23.06,
+   27.64,
+   "Samedi, 16 h. Tu pousses Inès sur la balançoire."
+  ],
+  [
+   27.72,
+   31.58,
+   "À chaque élan, elle chante : « Al-hamdou lillâhi… »"
+  ],
+  [
+   31.66,
+   34.96,
+   "« Papa, tu la connais, toi, la Fâtiha ? »"
+  ],
+  [
+   35.04,
+   39.29,
+   "Tu ouvres la bouche. Et les mots reviennent. Tous."
+  ],
+  [
+   50.57,
+   56.16,
+   "Dimanche, 6 h 52. L’eau froide sur tes mains."
+  ],
+  [
+   56.24,
+   59.76,
+   "Tu ne sais plus l’ordre. Tu cherches. Tu le fais."
+  ],
+  [
+   59.84,
+   64.9,
+   "Deux rakʿas. Ton front au sol. Après sept ans."
+  ],
+  [
+   64.98,
+   68.18,
+   "Il n’était pas trop tard. Il ne l’est jamais."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "DERNIÈRE PRIÈRE",
+   "time": "2019",
+   "sub": "IL Y A 7 ANS",
+   "box": true,
+   "t0": 0.2,
+   "t1": 39.42
+  },
+  {
+   "label": "PREMIÈRE PRIÈRE",
+   "time": "6:52",
+   "sub": "APRÈS 7 ANS",
+   "box": true,
+   "t0": 50.57,
+   "t1": 68.31
+  }
+ ],
+ "verses": [
+  {
+   "t0": 40.12,
+   "t1": 49.92,
+   "text": "« Allah aime ceux qui se repentent. »",
+   "ref": "Sourate Al-Baqara — 2:222"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "mosque_ext",
+   "dur": 22.91,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "playground",
+   "dur": 16.71
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "wudu",
+   "dur": 18.09,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.16
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Al-Fâtiha",
+  "Fâtiha",
+  "Isha",
+  "rakʿas"
+ ],
+ "post": {
+  "caption": "7 ans sans prier. Ta fille de 5 ans récite Al-Fâtiha. 🤲\n\n« Allah aime ceux qui se repentent. » (2:222)\n\nTu crois qu’il est trop tard ? Il ne l’est jamais. Ce soir, fais tes ablutions. Prie juste Isha.",
+  "hashtags": "#rappel #islam #rappelislamique #tawba #priere #salat #muslim #deen",
+  "youtube_title": "7 ans sans prier. Ta fille, elle, récite Al-Fâtiha. #rappel #islam"
+ },
+ "end": {
+  "text": "Tu crois encore qu’il est trop tard ?",
+  "t0": 69.01,
+  "goldT0": 70.51,
+  "gold": "Ce soir, fais tes ablutions. Prie juste Isha.",
+  "t1": 76.07
+ }
+}

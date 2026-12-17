@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-17-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.74,
+  "text": "4 appels de ta mère cette semaine. 0 rappel.",
+  "gold": [
+   "4",
+   "0"
+  ]
+ },
+ "hookBox": true,
+ "capBox": true,
+ "captions": [
+  [
+   4.82,
+   8.41,
+   "Et tu as répondu à 63 messages."
+  ],
+  [
+   8.49,
+   15.54,
+   "Ça a commencé il y a un an. 31 décembre, 23 h 59."
+  ],
+  [
+   15.62,
+   20.94,
+   "Tu filmes le compte à rebours. « Maman » s’affiche."
+  ],
+  [
+   21.02,
+   25.68,
+   "Ton doigt glisse : refuser. Tu la rappelleras demain."
+  ],
+  [
+   26.16,
+   32.11,
+   "Un an plus tard. Mardi, 18 h 40. Ton bureau."
+  ],
+  [
+   32.19,
+   36.84,
+   "Le téléphone vibre. « Maman ». Quatrième fois."
+  ],
+  [
+   36.92,
+   40.01,
+   "« Je te rappelle. » Tu ne rappelles pas."
+  ],
+  [
+   40.09,
+   45.66,
+   "À 23 h, un message vocal. Sa voix, fatiguée."
+  ],
+  [
+   45.74,
+   49.97,
+   "« Rien de grave. Je fais dua pour toi, chaque nuit. »"
+  ],
+  [
+   61.25,
+   66.39,
+   "Elle parle de toi à Allah. Chaque nuit, depuis toujours."
+  ],
+  [
+   66.47,
+   72.3,
+   "Mercredi, Maghrib. Ton balcon. Tu appelles."
+  ],
+  [
+   72.38,
+   77.99,
+   "Première sonnerie. « Allô, mon fils ? » Elle attendait."
+  ],
+  [
+   78.07,
+   83.82,
+   "Vingt minutes. Puis ta dua : « Ya Rabb, protège-la. »"
+  ]
+ ],
+ "hud": [
+  {
+   "label": "APPELS DE MAMAN · CETTE SEMAINE",
+   "time": "4",
+   "sub": "RAPPELÉE : 0",
+   "box": true,
+   "dy": 175,
+   "t0": 0.2,
+   "t1": 50.1
+  },
+  {
+   "label": "APPEL · MAMAN",
+   "time": "20:14",
+   "sub": "DUA POUR ELLE : 1",
+   "box": true,
+   "t0": 61.25,
+   "t1": 83.95
+  }
+ ],
+ "verses": [
+  {
+   "t0": 50.8,
+   "t1": 60.6,
+   "text": "« Invoquez-Moi, Je vous répondrai. »",
+   "ref": "Sourate Ghâfir — 40:60"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "newyear",
+   "dur": 26.01,
+   "opts": {
+    "year": 2026,
+    "midnight": 0.86
+   }
+  },
+  {
+   "scene": "office",
+   "dur": 24.29,
+   "opts": {
+    "screen": "mail"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "balcony",
+   "dur": 23.05
+  },
+  {
+   "scene": "black",
+   "dur": 8.26
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Maman",
+  "dua",
+  "Maghrib"
+ ],
+ "post": {
+  "caption": "4 appels de ta mère cette semaine. 0 rappel. 📞\n\n« Invoquez-Moi, Je vous répondrai. » (40:60)\n\nPendant que tu disais « je te rappelle », elle parlait de toi à Allah, chaque nuit. Appelle-la aujourd’hui. Puis une dua pour elle.",
+  "hashtags": "#rappel #islam #rappelislamique #parents #mere #dua #muslim #deen",
+  "youtube_title": "4 appels de ta mère. 0 rappel. #rappel #islam"
+ },
+ "end": {
+  "text": "Quand l’as-tu appelée, la dernière fois ?",
+  "t0": 84.65,
+  "goldT0": 86.15,
+  "gold": "Appelle-la aujourd’hui. Puis une dua pour elle.",
+  "t1": 91.81
+ }
+}
