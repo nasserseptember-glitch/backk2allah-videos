@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-17-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "later.”",
+  "Tonight.",
+  "“Next",
+  "year.”"
+ ],
+ "post": {
+  "caption": "14 days left in 2026. Your promise to Allah: “next year.” 🤍\n\nYou said it in 2024. And again in 2025. Then, in your grandfather’s attic, an old chest: his prayer mat worn thin at the knees, his tasbih, a photo of him at your age. On the back: “1979. The year I stopped saying later.” Forty years of Fajr began with one evening.\n\n“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.” (51:17-18)\n\nTonight, after Isha: two rak‘as. Don’t wait for January.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #newyear #tawbah #procrastination #qiyam",
+  "youtube_title": "14 days left in 2026. Still “next year” with Allah? 🤍 #islam #tawbah"
+ },
+ "hook": {
+  "text": "14 days left in 2026. Your promise to Allah: “next year.”",
+  "gold": [
+   "14",
+   "days",
+   "“next",
+   "year.”"
+  ],
+  "t0": 0.3,
+  "t1": 7.25
+ },
+ "verses": [
+  {
+   "text": "“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.”",
+   "ref": "Surah Adh-Dhariyat — 51:17-18",
+   "t0": 50.68,
+   "t1": 65.87
+  }
+ ],
+ "end": {
+  "text": "14 days left. Still “next year”?",
+  "gold": "Tonight, after Isha: two rak‘as. Don’t wait for January.",
+  "t0": 76.81,
+  "goldT0": 78.41,
+  "t1": 85.65
+ },
+ "captions": [
+  [
+   7.35,
+   12.56,
+   "You said it in 2024. You said it again in 2025."
+  ],
+  [
+   12.66,
+   18.6,
+   "6:10 p.m., your grandfather’s attic. One old chest."
+  ],
+  [
+   18.7,
+   23.8,
+   "His prayer mat, worn thin at the knees. His tasbih."
+  ],
+  [
+   23.9,
+   29.54,
+   "A photo. Him, at your age. On the back, in pen:"
+  ],
+  [
+   29.64,
+   35.38,
+   "“1979. The year I stopped saying later.”"
+  ],
+  [
+   35.48,
+   40.18,
+   "Forty years of Fajr began with one evening."
+  ],
+  [
+   40.68,
+   45.15,
+   "In 14 days, the crowd will count down from ten."
+  ],
+  [
+   45.25,
+   49.98,
+   "You’ll film the fireworks. And say it again: “Next year.”"
+  ],
+  [
+   66.47,
+   72.6,
+   "Not January. Tonight. Maghrib, his tasbih in your pocket."
+  ],
+  [
+   72.7,
+   76.11,
+   "One evening. That’s all it took him, too."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "attic",
+   "dur": 40.58,
+   "opts": {
+    "open": 0.3
+   }
+  },
+  {
+   "scene": "newyear",
+   "dur": 9.8,
+   "opts": {
+    "midnight": 0.55
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 15.99
+  },
+  {
+   "scene": "mosque_ext",
+   "dur": 10.14,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.54
+  }
+ ],
+ "hud": [
+  {
+   "label": "DAYS LEFT IN 2026",
+   "time": "14",
+   "sub": "“NEXT YEAR” × 3",
+   "box": true,
+   "t0": 7.35,
+   "t1": 40.28
+  },
+  {
+   "label": "DAYS LEFT IN 2026",
+   "time": "14",
+   "sub": "STARTED: TONIGHT",
+   "box": true,
+   "t0": 66.47,
+   "t1": 76.21
+  }
+ ]
+}

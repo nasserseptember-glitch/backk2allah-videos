@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-17-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "enough.",
+  "“-70%”"
+ ],
+ "post": {
+  "caption": "312 people watched your story. Only Allah saw your Fajr. 🤍\n\nSaturday at the mall, you filmed everything and checked your views 23 times. At the door, an old man slipped a note into the charity box. No phone. No one saw. His deed had one viewer, and somehow that was enough.\n\n“We are closer to him than [his] jugular vein.” (50:16)\n\nToday, before noon: one good deed. Tell no one.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #ikhlas #sincerity #sadaqah #secretdeeds",
+  "youtube_title": "312 views on your story. Only Allah saw your Fajr 🤍 #islam #ikhlas"
+ },
+ "hook": {
+  "text": "312 people watched your story. Only Allah saw your Fajr.",
+  "gold": [
+   "312",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 7.38
+ },
+ "verses": [
+  {
+   "text": "“We are closer to him than [his] jugular vein.”",
+   "ref": "Surah Qaf — 50:16",
+   "t0": 49.78,
+   "t1": 58.69
+  }
+ ],
+ "end": {
+  "text": "312 people saw your story. Who saw your Fajr?",
+  "gold": "Today, before noon: one good deed. Tell no one.",
+  "t0": 74.48,
+  "goldT0": 76.08,
+  "t1": 83.61
+ },
+ "captions": [
+  [
+   7.68,
+   12.16,
+   "Saturday, the mall. You film everything."
+  ],
+  [
+   12.26,
+   17.56,
+   "The escalator. The bags. The “-70%” sign."
+  ],
+  [
+   17.66,
+   24.55,
+   "Post. Refresh. 87 views. Refresh. 140."
+  ],
+  [
+   24.65,
+   28.26,
+   "By the exit, you’ve checked it 23 times."
+  ],
+  [
+   28.36,
+   32.6,
+   "At the door, an old man stops at the charity box."
+  ],
+  [
+   32.7,
+   38.23,
+   "He folds a note. Slips it in. No phone. No one sees."
+  ],
+  [
+   38.33,
+   43.39,
+   "He just leaves. And you look at your 312 views."
+  ],
+  [
+   43.49,
+   49.08,
+   "His deed had one viewer. Somehow, that was enough."
+  ],
+  [
+   59.29,
+   64.67,
+   "Sunday, after Fajr. The first light on the prayer mat."
+  ],
+  [
+   64.77,
+   69.2,
+   "You send €10 to the food bank. No screenshot."
+  ],
+  [
+   69.3,
+   73.78,
+   "No one will ever know. Allah already does."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 7.58
+  },
+  {
+   "scene": "mall",
+   "dur": 41.9,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.71
+  },
+  {
+   "scene": "bed_morning",
+   "dur": 14.99,
+   "opts": {
+    "wake": false,
+    "clock": "07:10",
+    "sub": "Sunday"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.83
+  }
+ ],
+ "hud": [
+  {
+   "label": "STORY VIEWS",
+   "time": "312",
+   "sub": "CHECKED 23 TIMES",
+   "box": true,
+   "t0": 7.68,
+   "t1": 49.18
+  },
+  {
+   "label": "NO SCREENSHOT",
+   "time": "€10",
+   "sub": "SEEN BY: ALLAH ALONE",
+   "box": true,
+   "t0": 59.29,
+   "t1": 73.88
+  }
+ ]
+}

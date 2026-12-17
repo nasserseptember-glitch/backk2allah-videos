@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-17-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“Salam,",
+  "akhi!”",
+  "“Astaghfirullah.”",
+  "him."
+ ],
+ "post": {
+  "caption": "45 minutes on his sins. Not one “astaghfirullah” for yours. 🤍\n\nThe playground, 4:10 p.m. On the bench, a name comes up: his divorce, his debts, his car. You laugh. You add a detail. Then a voice behind you: “Salam, akhi!” He hugs you and asks about your mother. And your words are still warm in your mouth.\n\n“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.” (71:10-11)\n\nBefore Maghrib: say “astaghfirullah” 100 times. Then text him.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #backbiting #gheebah #astaghfirullah #brotherhood",
+  "youtube_title": "45 minutes on his sins. Not one astaghfirullah for yours 🤍 #islam #gheebah"
+ },
+ "hook": {
+  "text": "45 minutes on his sins. Not one “astaghfirullah” for yours.",
+  "gold": [
+   "45",
+   "minutes",
+   "“astaghfirullah”"
+  ],
+  "t0": 0.3,
+  "t1": 5.96
+ },
+ "verses": [
+  {
+   "text": "“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.”",
+   "ref": "Surah Nuh — 71:10-11",
+   "t0": 36.05,
+   "t1": 51.21
+  }
+ ],
+ "end": {
+  "text": "45 minutes on his sins. And yours?",
+  "gold": "Before Maghrib: say “astaghfirullah” 100 times. Then text him.",
+  "t0": 67.93,
+  "goldT0": 69.53,
+  "t1": 76.34
+ },
+ "captions": [
+  [
+   6.06,
+   10.65,
+   "4:10 p.m., the playground. The kids on the swings."
+  ],
+  [
+   10.75,
+   15.24,
+   "On the bench, two other dads. Then a name: Karim."
+  ],
+  [
+   15.34,
+   19.9,
+   "His divorce. His debts. The car he can’t afford."
+  ],
+  [
+   20.0,
+   24.18,
+   "You laugh. You add one detail. Then another."
+  ],
+  [
+   24.28,
+   27.62,
+   "Then a voice behind you: “Salam, akhi!”"
+  ],
+  [
+   27.72,
+   32.65,
+   "Karim. Smiling. He hugs you. He asks about your mother."
+  ],
+  [
+   32.75,
+   35.35,
+   "And your words are still warm in your mouth."
+  ],
+  [
+   51.81,
+   56.81,
+   "Maghrib. Forehead on the ground: “Astaghfirullah.”"
+  ],
+  [
+   57.31,
+   61.91,
+   "Then a text: “Karim, tea tomorrow? My treat.”"
+  ],
+  [
+   62.01,
+   67.23,
+   "The café. You listen for an hour. Not about him. With him."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "playground",
+   "dur": 35.75,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 15.96
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 5.5,
+   "opts": {
+    "povBow": true,
+    "ruku": [
+     [
+      1.0,
+      4.6
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "cafe",
+   "dur": 10.42,
+   "opts": {
+    "friends": 1,
+    "time": "dusk"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.11
+  }
+ ],
+ "hud": [
+  {
+   "label": "TALKING ABOUT KARIM",
+   "time": "45 MIN",
+   "sub": "ASTAGHFIRULLAH: 0",
+   "box": true,
+   "t0": 6.06,
+   "t1": 35.45
+  },
+  {
+   "label": "ASTAGHFIRULLAH",
+   "time": "100×",
+   "sub": "TEA WITH KARIM: TOMORROW",
+   "box": true,
+   "t0": 51.81,
+   "t1": 67.33
+  }
+ ]
+}
