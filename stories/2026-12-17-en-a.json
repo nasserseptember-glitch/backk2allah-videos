@@ -6,12 +6,11 @@
  "capBoxAlpha": 0.72,
  "goldWords": [
   "Allah",
-  "enough.",
-  "“-70%”"
+  "enough."
  ],
  "post": {
-  "caption": "312 people watched your story. Only Allah saw your Fajr. 🤍\n\nSaturday at the mall, you filmed everything and checked your views 23 times. At the door, an old man slipped a note into the charity box. No phone. No one saw. His deed had one viewer, and somehow that was enough.\n\n“We are closer to him than [his] jugular vein.” (50:16)\n\nToday, before noon: one good deed. Tell no one.",
-  "hashtags": "#islamicreminder #islam #muslim #quran #deen #ikhlas #sincerity #sadaqah #secretdeeds",
+  "caption": "312 people watched your story. Only Allah saw your Fajr. 🤍\n\n8:41 at the lake, you filmed the sunrise and checked your views 23 times. At the end of the pier, an old man lifted his hands in a long, quiet du‘a. No phone. No one saw. His deed had one viewer, and somehow that was enough.\n\n“We are closer to him than [his] jugular vein.” (50:16)\n\nToday, before noon: one good deed. Tell no one.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #ikhlas #sincerity #dua #secretdeeds",
   "youtube_title": "312 views on your story. Only Allah saw your Fajr 🤍 #islam #ikhlas"
  },
  "hook": {
@@ -27,71 +26,71 @@
   {
    "text": "“We are closer to him than [his] jugular vein.”",
    "ref": "Surah Qaf — 50:16",
-   "t0": 49.78,
-   "t1": 58.69
+   "t0": 51.17,
+   "t1": 60.08
   }
  ],
  "end": {
   "text": "312 people saw your story. Who saw your Fajr?",
   "gold": "Today, before noon: one good deed. Tell no one.",
-  "t0": 74.48,
-  "goldT0": 76.08,
-  "t1": 83.61
+  "t0": 75.04,
+  "goldT0": 76.64,
+  "t1": 84.17
  },
  "captions": [
   [
    7.68,
-   12.16,
-   "Saturday, the mall. You film everything."
+   13.48,
+   "8:41, the lake. You film the sunrise for your story."
   ],
   [
-   12.26,
-   17.56,
-   "The escalator. The bags. The “-70%” sign."
+   13.58,
+   19.18,
+   "The mist. The light on the water. The perfect shot."
   ],
   [
-   17.66,
-   24.55,
+   19.28,
+   26.17,
    "Post. Refresh. 87 views. Refresh. 140."
   ],
   [
-   24.65,
-   28.26,
-   "By the exit, you’ve checked it 23 times."
+   26.27,
+   30.2,
+   "By nine, you’ve checked it 23 times."
   ],
   [
-   28.36,
-   32.6,
-   "At the door, an old man stops at the charity box."
+   30.3,
+   34.36,
+   "At the end of the pier, an old man lifts his hands."
   ],
   [
-   32.7,
-   38.23,
-   "He folds a note. Slips it in. No phone. No one sees."
+   34.46,
+   39.62,
+   "A long, quiet du‘a. No phone. No one sees."
   ],
   [
-   38.33,
-   43.39,
+   39.72,
+   44.78,
    "He just leaves. And you look at your 312 views."
   ],
   [
-   43.49,
-   49.08,
+   44.88,
+   50.47,
    "His deed had one viewer. Somehow, that was enough."
   ],
   [
-   59.29,
-   64.67,
+   60.68,
+   66.06,
    "Sunday, after Fajr. The first light on the prayer mat."
   ],
   [
-   64.77,
-   69.2,
-   "You send €10 to the food bank. No screenshot."
+   66.16,
+   69.76,
+   "You make du‘a for your mother. No screenshot."
   ],
   [
-   69.3,
-   73.78,
+   69.86,
+   74.34,
    "No one will ever know. Allah already does."
   ]
  ],
@@ -101,9 +100,12 @@
    "dur": 7.58
   },
   {
-   "scene": "mall",
-   "dur": 41.9,
-   "opts": {}
+   "scene": "pier",
+   "dur": 43.29,
+   "opts": {
+    "rod": false,
+    "bite": false
+   }
   },
   {
    "scene": "black",
@@ -111,7 +113,7 @@
   },
   {
    "scene": "bed_morning",
-   "dur": 14.99,
+   "dur": 14.16,
    "opts": {
     "wake": false,
     "clock": "07:10",
@@ -130,15 +132,15 @@
    "sub": "CHECKED 23 TIMES",
    "box": true,
    "t0": 7.68,
-   "t1": 49.18
+   "t1": 50.57
   },
   {
    "label": "NO SCREENSHOT",
-   "time": "€10",
+   "time": "1 DU‘A",
    "sub": "SEEN BY: ALLAH ALONE",
    "box": true,
-   "t0": 59.29,
-   "t1": 73.88
+   "t0": 60.68,
+   "t1": 74.44
   }
  ]
 }
