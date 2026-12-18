@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-18-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“Alhamdulillah.”",
+  "yours.",
+  "season."
+ ],
+ "post": {
+  "caption": "You compared your life 63 times today. Allah wrote yours. 🤍\n\nSaturday, 10:40, the mall. On the escalator you scroll: a ring, a new house. Every post, the same thought: “Why not me?” Then your phone dies, and behind you your mother asks you to carry her bag. Your life isn’t late. It’s yours.\n\n“Indeed, Allah is with the patient.” (2:153)\n\nBefore noon: name 3 blessings out loud. Then say “Alhamdulillah.”",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #gratitude #alhamdulillah #sabr #comparison",
+  "youtube_title": "You compared your life 63 times today. Allah wrote yours 🤍 #islam #sabr"
+ },
+ "hook": {
+  "text": "You compared your life 63 times today. Allah wrote yours.",
+  "gold": [
+   "63",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 7.62
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah is with the patient.”",
+   "ref": "Surah Al-Baqarah — 2:153",
+   "t0": 40.45,
+   "t1": 50.49
+  }
+ ],
+ "end": {
+  "text": "63 lives compared. And yours?",
+  "gold": "Before noon: name 3 blessings out loud. Then say “Alhamdulillah.”",
+  "t0": 67.97,
+  "goldT0": 69.57,
+  "t1": 78.83
+ },
+ "captions": [
+  [
+   7.72,
+   13.99,
+   "Saturday, 10:40. The mall. Your 4th wedding gift this year."
+  ],
+  [
+   14.09,
+   19.18,
+   "On the escalator, you scroll. A ring. A new house."
+  ],
+  [
+   19.28,
+   23.42,
+   "Every post, the same thought: “Why not me?”"
+  ],
+  [
+   23.52,
+   28.96,
+   "Then your phone dies. Black screen. Your own face in it."
+  ],
+  [
+   29.06,
+   34.24,
+   "Behind you, your mother: “Son, help me with this bag.”"
+  ],
+  [
+   34.34,
+   39.85,
+   "Her hand on your arm. Your life isn’t late. It’s yours."
+  ],
+  [
+   51.19,
+   56.26,
+   "Sunday morning. Her garden. You plant what she hands you."
+  ],
+  [
+   56.36,
+   61.88,
+   "It won’t bloom today. It has its own season. So do you."
+  ],
+  [
+   61.98,
+   67.47,
+   "You mute 3 accounts. And you say it out loud: “Alhamdulillah.”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "mall",
+   "dur": 40.15,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 10.64
+  },
+  {
+   "scene": "garden",
+   "dur": 16.98,
+   "opts": {
+    "plant": 0.25
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.36
+  }
+ ],
+ "hud": [
+  {
+   "label": "LIVES COMPARED TODAY",
+   "time": "63",
+   "sub": "ALHAMDULILLAH: 0",
+   "box": true,
+   "t0": 7.72,
+   "t1": 40.05
+  },
+  {
+   "label": "BLESSINGS COUNTED",
+   "time": "3",
+   "sub": "ACCOUNTS MUTED: 3",
+   "box": true,
+   "t0": 51.19,
+   "t1": 67.67
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-18-en-b",
+  "lang": "en",
+  "hookBox": true,
+  "capBox": true,
+  "capBoxAlpha": 0.72,
+  "goldWords": [
+    "“Akhi,",
+    "I’m",
+    "sorry.”",
+    "“Me",
+    "too."
+  ],
+  "post": {
+    "caption": "731 days without a word to your brother. Allah counted each. 🤍\n\n5:20 p.m., the bus is late. Youssef’s last message: “Do what you want.” Two years ago. Over a flat, over money, over pride. In the park, two little brothers fight over a ball. Ten seconds later they share it, laughing. They forgot. You kept score.\n\n“So whoever does an atom’s weight of good will see it.” (99:7)\n\nBefore Maghrib today: text your brother. Three words are enough.",
+    "hashtags": "#islamicreminder #islam #muslim #quran #deen #family #brotherhood #forgiveness #silaturrahim",
+    "youtube_title": "731 days without a word to your brother. Allah counted each 🤍 #islam #family"
+  },
+  "hook": {
+    "text": "731 days without a word to your brother. Allah counted each.",
+    "gold": [
+      "731",
+      "brother.",
+      "Allah"
+    ],
+    "t0": 0.3,
+    "t1": 6.85
+  },
+  "verses": [
+    {
+      "text": "“So whoever does an atom's weight of good will see it.”",
+      "ref": "Surah Az-Zalzalah — 99:7",
+      "t0": 40.87,
+      "t1": 50.25
+    }
+  ],
+  "end": {
+    "text": "731 days of silence. Will you make it 732?",
+    "gold": "Before Maghrib today: text your brother. Three words are enough.",
+    "t0": 65.65,
+    "goldT0": 67.25,
+    "t1": 73.91
+  },
+  "captions": [
+    [
+      6.95,
+      12.39,
+      "5:20 p.m. The bus is late. You scroll your contacts."
+    ],
+    [
+      12.49,
+      18.13,
+      "Youssef. Last message, two years ago: “Do what you want.”"
+    ],
+    [
+      18.23,
+      22.3,
+      "Over a flat. Over money. Over your pride."
+    ],
+    [
+      22.7,
+      26.25,
+      "The bus doesn’t come. You walk home through the park."
+    ],
+    [
+      26.35,
+      31.46,
+      "Two little brothers fight over a ball. Tears. Shouting."
+    ],
+    [
+      31.56,
+      35.32,
+      "Ten seconds later, they share it. Laughing."
+    ],
+    [
+      35.42,
+      40.27,
+      "They forgot. You kept score for 731 days."
+    ],
+    [
+      50.95,
+      56.34,
+      "By the river, you open his name. You type. You delete."
+    ],
+    [
+      56.44,
+      60.21,
+      "Then three words: “Akhi, I’m sorry.”"
+    ],
+    [
+      60.31,
+      65.15,
+      "Two minutes. Then: “Me too. Coffee tomorrow?”"
+    ]
+  ],
+  "segments": [
+    {
+      "scene": "bus_stop",
+      "dur": 22.6,
+      "opts": {
+        "rain": false,
+        "phone": true
+      }
+    },
+    {
+      "scene": "playground",
+      "dur": 17.97,
+      "opts": {
+        "time": "dusk",
+        "push": false
+      }
+    },
+    {
+      "scene": "black",
+      "dur": 9.98
+    },
+    {
+      "scene": "river",
+      "dur": 14.9,
+      "opts": {
+        "time": "day",
+        "walk": false
+      }
+    },
+    {
+      "scene": "black",
+      "dur": 8.76
+    }
+  ],
+  "hud": [
+    {
+      "label": "DAYS WITHOUT YOUSSEF",
+      "time": "731",
+      "sub": "MESSAGES SENT: 0",
+      "box": true,
+      "t0": 6.95,
+      "t1": 40.47
+    },
+    {
+      "label": "DAYS WITHOUT YOUSSEF",
+      "time": "0",
+      "sub": "COFFEE: TOMORROW",
+      "box": true,
+      "t0": 50.95,
+      "t1": 65.35
+    }
+  ]
+}

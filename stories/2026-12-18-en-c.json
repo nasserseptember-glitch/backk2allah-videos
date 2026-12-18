@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-18-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "pockets.",
+  "did.",
+  "Isha."
+ ],
+ "post": {
+  "caption": "43 boxes in his flat. He went to Allah with none. 🤍\n\nSunday, 4 p.m., Uncle Rachid’s flat. His watches, his suits, the TV he paid off for 3 years. You tape box 43. Yesterday: four takbirs, two hundred men, not a sound. He left in white cloth. It has no pockets. Everything he owned stayed. Except what he did.\n\n“And what is the worldly life except the enjoyment of delusion.” (57:20)\n\nTonight, before you sleep: one good deed no box can hold.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #akhira #dunya #death #sadaqah",
+  "youtube_title": "43 boxes in his flat. He went to Allah with none 🤍 #islam #akhira"
+ },
+ "hook": {
+  "text": "43 boxes in his flat. He went to Allah with none.",
+  "gold": [
+   "43",
+   "Allah",
+   "none."
+  ],
+  "t0": 0.3,
+  "t1": 6.4
+ },
+ "verses": [
+  {
+   "text": "“And what is the worldly life except the enjoyment of delusion.”",
+   "ref": "Surah Al-Hadid — 57:20",
+   "t0": 43.01,
+   "t1": 54.2
+  }
+ ],
+ "end": {
+  "text": "43 boxes stay behind. What goes with you?",
+  "gold": "Tonight, before you sleep: one good deed no box can hold.",
+  "t0": 73.82,
+  "goldT0": 75.42,
+  "t1": 83.86
+ },
+ "captions": [
+  [
+   6.5,
+   13.35,
+   "Sunday, 4 p.m. Uncle Rachid’s flat. Bare walls."
+  ],
+  [
+   13.45,
+   19.19,
+   "His watches. His suits. The TV he paid off for 3 years."
+  ],
+  [
+   19.29,
+   24.79,
+   "You tape box 43. The empty flat echoes."
+  ],
+  [
+   25.19,
+   31.71,
+   "Yesterday: four takbirs. Two hundred men. Not a sound."
+  ],
+  [
+   31.81,
+   36.56,
+   "He left in white cloth. It has no pockets."
+  ],
+  [
+   36.66,
+   42.41,
+   "Everything he owned stayed here. Except what he did."
+  ],
+  [
+   54.9,
+   61.8,
+   "6:15 p.m. Snow. Footprints already lead to the mosque."
+  ],
+  [
+   61.9,
+   67.46,
+   "Someone went before you. One day, you’ll go before someone."
+  ],
+  [
+   67.56,
+   73.32,
+   "The €20 for takeaway? Into the mosque box. Then Isha."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "moving",
+   "dur": 25.09,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "janaza",
+   "dur": 17.62,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 11.79
+  },
+  {
+   "scene": "snow_street",
+   "dur": 19.12,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 10.54
+  }
+ ],
+ "hud": [
+  {
+   "label": "BOXES PACKED",
+   "time": "43",
+   "sub": "TAKEN WITH HIM: 0",
+   "box": true,
+   "t0": 6.5,
+   "t1": 42.61
+  },
+  {
+   "label": "PACKED FOR THE AKHIRA",
+   "time": "1",
+   "sub": "SADAQA · ISHA",
+   "box": true,
+   "t0": 54.9,
+   "t1": 73.52
+  }
+ ]
+}
