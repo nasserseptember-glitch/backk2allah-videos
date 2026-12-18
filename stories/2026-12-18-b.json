@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-18-b",
+ "captions": [
+  [
+   5.63,
+   9.81,
+   "Pause de nuit, 3 h 40. L’usine ne dort jamais."
+  ],
+  [
+   9.89,
+   14.89,
+   "Bilal, le nouveau. Trop lent. Trop calme."
+  ],
+  [
+   14.97,
+   18.51,
+   "Tu imites sa démarche. Les gars rient."
+  ],
+  [
+   18.59,
+   24.97,
+   "Une blague. Puis une autre. Puis vingt-cinq minutes."
+  ],
+  [
+   25.05,
+   27.66,
+   "Tu vas chercher un carton derrière les palettes."
+  ],
+  [
+   27.74,
+   32.47,
+   "Et tu le vois. Front au sol, sur un carton déplié."
+  ],
+  [
+   32.55,
+   35.75,
+   "Il prie. Pendant que vous riez de lui."
+  ],
+  [
+   47.83,
+   53.77,
+   "6 h 10. Fin du service. La neige tombe."
+  ],
+  [
+   53.85,
+   58.44,
+   "Des traces de pas vers la mosquée. Celles de Bilal."
+  ],
+  [
+   58.52,
+   62.14,
+   "Tu marches dedans. Tu le rattrapes."
+  ],
+  [
+   62.22,
+   66.7,
+   "Tu lui dis pardon. Il sourit. Il te garde une place."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "PAUSE · À RIRE DE BILAL",
+   "time": "25 MIN",
+   "sub": "POUR ALLAH : 0 MIN",
+   "t0": 0.2,
+   "t1": 35.73
+  },
+  {
+   "label": "FAJR · AVEC BILAL",
+   "time": "06:52",
+   "sub": "1 PARDON DEMANDÉ",
+   "t0": 47.83,
+   "t1": 66.68
+  }
+ ],
+ "verses": [
+  {
+   "t0": 37.03,
+   "t1": 46.83,
+   "text": "« Ne désespérez pas de la miséricorde d'Allah. »",
+   "ref": "Sourate Az-Zumar — 39:53"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "factory",
+   "dur": 35.93,
+   "opts": {
+    "clock": "03:40"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.5
+  },
+  {
+   "scene": "snow_street",
+   "dur": 19.45
+  },
+  {
+   "scene": "black",
+   "dur": 10.04
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Bilal",
+  "pardon",
+  "prie",
+  "mosquée"
+ ],
+ "hookBox": false,
+ "capBox": true,
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.55,
+  "text": "25 minutes à rire de Bilal. Lui, il priait.",
+  "gold": [
+   "25",
+   "minutes",
+   "priait"
+  ]
+ },
+ "end": {
+  "text": "25 minutes pour rire de lui. Et pour Allah ?",
+  "t0": 67.48,
+  "goldT0": 69.08,
+  "gold": "Ce soir, demande pardon. À Allah, puis à lui.",
+  "t1": 76.62
+ },
+ "post": {
+  "caption": "25 minutes à rire de Bilal. Lui, il priait. 🤲\n\n« Ne désespérez pas de la miséricorde d’Allah. » (39:53)\n\nLa moquerie blesse, mais la porte du pardon reste ouverte. Ce soir, demande pardon : à Allah, puis à lui.",
+  "hashtags": "#rappel #islam #rappelislamique #pardon #tawba #fraternite #muslim #deen",
+  "youtube_title": "25 minutes à rire de lui. Lui, il priait. #rappel #islam"
+ }
+}

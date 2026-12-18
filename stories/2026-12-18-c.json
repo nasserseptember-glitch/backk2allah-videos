@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-18-c",
+ "captions": [
+  [
+   6.91,
+   12.59,
+   "3 h 30. Debout du premier coup. Sans râler."
+  ],
+  [
+   12.67,
+   18.73,
+   "Porte B12. Café brûlant. Carte d’embarquement en main."
+  ],
+  [
+   18.81,
+   21.8,
+   "Tu as vérifié l’heure du vol dix fois."
+  ],
+  [
+   21.88,
+   26.35,
+   "Près de la vitre, un vieil homme déplie sa veste."
+  ],
+  [
+   26.43,
+   32.09,
+   "Il prie Fajr. Calme. Comme s’il avait tout son temps."
+  ],
+  [
+   32.17,
+   35.88,
+   "Toi, tu ne sais même pas à quelle heure est Fajr."
+  ],
+  [
+   35.96,
+   41.09,
+   "Pour un avion, tu te lèves. Et pour Celui qui t’a créé ?"
+  ],
+  [
+   53.17,
+   56.45,
+   "Le lendemain. Une seule alarme."
+  ],
+  [
+   56.53,
+   62.66,
+   "Wudu à l’eau froide. Deux rak’as, dans le silence."
+  ],
+  [
+   62.74,
+   65.78,
+   "Puis tu sors voir le jour se lever."
+  ],
+  [
+   65.86,
+   70.94,
+   "Aucun avion à prendre. Juste Lui. Et ce calme."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "ALARMES · VOL B12",
+   "time": "6",
+   "sub": "ALARMES · FAJR : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 41.07
+  },
+  {
+   "label": "ALARME · FAJR",
+   "time": "06:50",
+   "sub": "1 SUR 1",
+   "box": true,
+   "t0": 53.17,
+   "t1": 70.92
+  }
+ ],
+ "verses": [
+  {
+   "t0": 42.37,
+   "t1": 52.17,
+   "text": "« Souvenez-vous de Moi, Je vous récompenserai. »",
+   "ref": "Sourate Al-Baqara — 2:152"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "airport",
+   "dur": 41.27,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.5
+  },
+  {
+   "scene": "pier",
+   "dur": 18.35,
+   "opts": {
+    "rod": false,
+    "bite": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.21
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Fajr",
+  "Lui",
+  "Celui",
+  "alarme"
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.83,
+  "text": "6 alarmes pour ton vol de 6 h 40. 0 pour Fajr.",
+  "gold": [
+   "6",
+   "alarmes",
+   "Fajr"
+  ]
+ },
+ "end": {
+  "text": "6 alarmes pour un avion. Et une pour Lui ?",
+  "t0": 71.72,
+  "goldT0": 73.32,
+  "gold": "Ce soir, mets une alarme pour Fajr.",
+  "t1": 78.03
+ },
+ "post": {
+  "caption": "6 alarmes pour ton vol de 6 h 40. 0 pour Fajr. ✈️\n\n« Souvenez-vous de Moi, Je vous récompenserai. » (2:152)\n\nTu sais te lever quand ça compte. Fajr compte. Ce soir, mets une alarme pour Fajr.",
+  "hashtags": "#rappel #islam #rappelislamique #fajr #priere #salat #muslim #deen",
+  "youtube_title": "6 alarmes pour un avion. 0 pour Fajr. #rappel #islam"
+ }
+}

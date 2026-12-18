@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-18-a",
+ "captions": [
+  [
+   7.4,
+   11.58,
+   "Ton pouce, lui, ne se fatigue jamais."
+  ],
+  [
+   11.66,
+   17.71,
+   "Métro de 7 h 12. Une vidéo. Puis une autre."
+  ],
+  [
+   17.79,
+   21.76,
+   "Puis cent. Jusqu’au terminus."
+  ],
+  [
+   22.24,
+   27.46,
+   "23 h 40. Tu cherches ton chargeur sur l’étagère."
+  ],
+  [
+   27.54,
+   29.95,
+   "Ta main touche autre chose."
+  ],
+  [
+   30.03,
+   33.97,
+   "Ton Coran. De la poussière sur la tranche."
+  ],
+  [
+   34.05,
+   39.16,
+   "Première page : ton prénom. L’écriture de ta mère."
+  ],
+  [
+   39.24,
+   43.7,
+   "Tu l’ouvres. Le marque-page est toujours à Al-Baqara."
+  ],
+  [
+   56.09,
+   60.82,
+   "Lundi, après Maghrib. Le cercle de la mosquée."
+  ],
+  [
+   60.9,
+   65.64,
+   "Un enfant t’aide à trouver la ligne. Tu souris."
+  ],
+  [
+   65.72,
+   71.96,
+   "Ton doigt avance. Lentement. De droite à gauche."
+  ],
+  [
+   72.04,
+   78.16,
+   "Une seule page. Et pour la première fois, ton cœur se pose."
+  ]
+ ],
+ "hud": [
+  {
+   "label": "DÉFILÉ CE MOIS-CI",
+   "time": "14 KM",
+   "sub": "CORAN : 0 PAGE",
+   "t0": 0.2,
+   "t1": 21.74
+  },
+  {
+   "label": "CORAN · CETTE SEMAINE",
+   "time": "1 PAGE",
+   "sub": "PUIS UNE AUTRE",
+   "t0": 56.09,
+   "t1": 78.14
+  }
+ ],
+ "verses": [
+  {
+   "t0": 44.98,
+   "t1": 55.09,
+   "text": "« N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? »",
+   "ref": "Sourate Ar-Raʿd — 13:28"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "train",
+   "dur": 21.94
+  },
+  {
+   "scene": "study",
+   "dur": 21.94,
+   "opts": {
+    "reach": 0.173
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.81
+  },
+  {
+   "scene": "halaqa",
+   "dur": 22.65,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.51
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Coran",
+  "page",
+  "cœur",
+  "Lui"
+ ],
+ "hookBox": false,
+ "capBox": false,
+ "hook": {
+  "t0": 0.3,
+  "t1": 7.32,
+  "text": "14 km de fil d’actu ce mois-ci. 0 page de Coran.",
+  "gold": [
+   "14",
+   "km",
+   "Coran"
+  ]
+ },
+ "end": {
+  "text": "14 km pour ton pouce. Et pour ton cœur ?",
+  "t0": 78.94,
+  "goldT0": 80.54,
+  "gold": "Ouvre-le ce soir. Une page, avant de dormir.",
+  "t1": 86.55
+ },
+ "post": {
+  "caption": "14 km de fil d’actu ce mois-ci. 0 page de Coran. 📖\n\n« N’est-ce point par l’évocation d’Allah que se tranquillisent les cœurs ? » (13:28)\n\nTon Coran t’attend sur l’étagère. Ouvre-le ce soir : une page, avant de dormir.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #quran #ecran #muslim #deen",
+  "youtube_title": "14 km de scroll. 0 page de Coran. #rappel #islam"
+ }
+}
