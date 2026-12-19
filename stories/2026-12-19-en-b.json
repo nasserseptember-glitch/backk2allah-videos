@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-19-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“Wake",
+  "Fajr,",
+  "reached."
+ ],
+ "post": {
+  "caption": "5 hours on one game. 4 minutes for Allah: skipped. 🤍\n\n3:12 a.m., level 47. “One more match.” On the way to get water, you see your little brother asleep. On his pillow, a note: “Wake me up for Fajr, like you used to.”\n\n“Establish prayer for My remembrance.” (20:14)\n\nTonight: controller off at Isha. Fajr alarm on.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #fajr #gaming #salah #brothers",
+  "youtube_title": "5 hours on one game. 4 minutes for Allah: skipped 🤍 #islam #fajr"
+ },
+ "hook": {
+  "text": "5 hours on one game. 4 minutes for Allah: skipped.",
+  "gold": [
+   "5 hours",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 5.41
+ },
+ "verses": [
+  {
+   "text": "“Establish prayer for My remembrance.”",
+   "ref": "Surah Ta-Ha — 20:14",
+   "t0": 34.01,
+   "t1": 44.01
+  }
+ ],
+ "end": {
+  "text": "5 hours for a game. And for Allah?",
+  "gold": "Tonight: controller off at Isha. Fajr alarm on.",
+  "t0": 60.99,
+  "goldT0": 62.59,
+  "t1": 71.76
+ },
+ "captions": [
+  [
+   5.51,
+   11.16,
+   "3:12 a.m. Level 47. Your eyes burn."
+  ],
+  [
+   11.26,
+   14.64,
+   "“One more match.” You said that at midnight."
+  ],
+  [
+   14.74,
+   19.0,
+   "Fajr comes in 3 hours. You know you’ll miss it again."
+  ],
+  [
+   19.1,
+   23.09,
+   "You get up for water. Your little brother’s door is open."
+  ],
+  [
+   23.19,
+   27.43,
+   "He’s asleep. Stars on the ceiling. You fix his blanket."
+  ],
+  [
+   27.53,
+   30.67,
+   "On his pillow, a note in his handwriting:"
+  ],
+  [
+   30.77,
+   33.41,
+   "“Wake me up for Fajr, like you used to.”"
+  ],
+  [
+   44.71,
+   50.04,
+   "6:41. You knock on his door. He jumps up, smiling."
+  ],
+  [
+   50.14,
+   55.2,
+   "After Fajr, the lake. Two rods. The sun comes up."
+  ],
+  [
+   55.3,
+   60.49,
+   "The float dips. He shouts. Best level you ever reached."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gaming",
+   "dur": 19.05,
+   "opts": {
+    "clock": "03:12"
+   }
+  },
+  {
+   "scene": "kids_room",
+   "dur": 14.66,
+   "opts": {
+    "tuck": 0.337
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.6
+  },
+  {
+   "scene": "pier",
+   "dur": 16.48,
+   "opts": {
+    "bite": 0.691
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.27
+  }
+ ],
+ "hud": [
+  {
+   "label": "PLAYTIME TONIGHT",
+   "time": "5:12",
+   "sub": "FAJR THIS WEEK: 0",
+   "box": true,
+   "t0": 5.51,
+   "t1": 33.61
+  },
+  {
+   "label": "FAJR PRAYED",
+   "time": "1",
+   "sub": "WITH YOUR BROTHER",
+   "box": true,
+   "t0": 44.71,
+   "t1": 60.49
+  }
+ ]
+}

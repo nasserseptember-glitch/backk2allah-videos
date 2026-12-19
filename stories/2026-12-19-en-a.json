@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-19-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "written.”",
+  "quiet."
+ ],
+ "post": {
+  "caption": "47 minutes of waiting. 0 pages of Quran in 3 months. 🤍\n\nMonday, 8:50, the clinic. Ticket A052, the board on A047. You scroll for 47 minutes and your heart won’t slow down. Next to you, an old man reads a small Quran, calm. When your number flashes, he smiles: “Whatever it is, son, it’s already written.”\n\n“Unquestionably, by the remembrance of Allah hearts are assured.” (13:28)\n\nBefore Dhuhr today: one page. Just one.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #anxiety #dhikr #readquran #tawakkul",
+  "youtube_title": "47 minutes of waiting. 0 pages of Quran in 3 months 🤍 #islam #quran"
+ },
+ "hook": {
+  "text": "47 minutes of waiting. 0 pages of Quran in 3 months.",
+  "gold": [
+   "47",
+   "Quran"
+  ],
+  "t0": 0.3,
+  "t1": 6.8
+ },
+ "verses": [
+  {
+   "text": "“Unquestionably, by the remembrance of Allah hearts are assured.”",
+   "ref": "Surah Ar-Ra'd — 13:28",
+   "t0": 48.4,
+   "t1": 58.4
+  }
+ ],
+ "end": {
+  "text": "47 minutes of waiting. And for Allah?",
+  "gold": "Before Dhuhr today: one page. Just one.",
+  "t0": 76.76,
+  "goldT0": 78.36,
+  "t1": 87.3
+ },
+ "captions": [
+  [
+   6.9,
+   13.66,
+   "Monday, 8:50. The clinic. Ticket A052 in your hand."
+  ],
+  [
+   13.76,
+   18.82,
+   "The board says A047. You open your phone."
+  ],
+  [
+   18.92,
+   25.44,
+   "Scroll. Refresh. Scroll. Your heart won’t slow down."
+  ],
+  [
+   25.54,
+   30.97,
+   "Next to you, an old man. A small Quran on his knee."
+  ],
+  [
+   31.07,
+   36.76,
+   "His lips move. His hands are calm. Yours are shaking."
+  ],
+  [
+   36.86,
+   44.08,
+   "The board flashes: A052. He looks up and smiles."
+  ],
+  [
+   44.18,
+   47.8,
+   "“Whatever it is, son, it’s already written.”"
+  ],
+  [
+   59.1,
+   63.98,
+   "That evening. The masjid. A circle on a red carpet."
+  ],
+  [
+   64.08,
+   70.02,
+   "Your finger finds the line. Slowly. Right to left."
+  ],
+  [
+   70.12,
+   76.26,
+   "First page in 3 months. Your heart, finally, is quiet."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "waiting_room",
+   "dur": 48.1,
+   "opts": {
+    "ticket": "A052",
+    "now": "A047",
+    "call": 0.773
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.6
+  },
+  {
+   "scene": "halaqa",
+   "dur": 17.86,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.04
+  }
+ ],
+ "hud": [
+  {
+   "label": "MINUTES WAITING",
+   "time": "47",
+   "sub": "QURAN PAGES, 3 MONTHS: 0",
+   "box": true,
+   "t0": 6.9,
+   "t1": 48.0
+  },
+  {
+   "label": "PAGES READ TODAY",
+   "time": "1",
+   "sub": "DAY 1",
+   "box": true,
+   "t0": 59.1,
+   "t1": 76.26
+  }
+ ]
+}

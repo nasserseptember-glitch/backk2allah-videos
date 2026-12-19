@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-19-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "sujood.",
+  "waited."
+ ],
+ "post": {
+  "caption": "3,287 days without one sujood. Allah never closed the door. 🤍\n\n5:50 p.m., the end of the shift. 9 years in the same hall, 9 years since your last prayer. Every evening you walk past the masjid thinking: “It’s too late for me.” Tonight the gate is open, and a man at the fountain makes room for you.\n\n“Do not despair of the mercy of Allah.” (39:53)\n\nIsha tonight. Walk in. Just once.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tawbah #salah #comeback #mercy",
+  "youtube_title": "3,287 days without one sujood. Allah never closed the door 🤍 #islam #tawbah"
+ },
+ "hook": {
+  "text": "3,287 days without one sujood. Allah never closed the door.",
+  "gold": [
+   "3,287",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 8.36
+ },
+ "verses": [
+  {
+   "text": "“Do not despair of the mercy of Allah.”",
+   "ref": "Surah Az-Zumar — 39:53",
+   "t0": 46.08,
+   "t1": 56.08
+  }
+ ],
+ "end": {
+  "text": "3,287 days away. And tonight?",
+  "gold": "Isha tonight. Walk in. Just once.",
+  "t0": 75.99,
+  "goldT0": 77.59,
+  "t1": 86.19
+ },
+ "captions": [
+  [
+   8.46,
+   14.6,
+   "5:50 p.m. Last box of the shift. Your back aches."
+  ],
+  [
+   14.7,
+   20.4,
+   "9 years in this hall. 9 years since your last prayer."
+  ],
+  [
+   20.5,
+   25.66,
+   "Every evening, the same road home. Past the masjid."
+  ],
+  [
+   25.76,
+   30.08,
+   "Every evening, the same thought: “It’s too late for me.”"
+  ],
+  [
+   30.18,
+   35.5,
+   "Tonight the gate is open. Light spills on the tiles."
+  ],
+  [
+   35.6,
+   40.92,
+   "A man at the fountain is washing his arms. He sees you."
+  ],
+  [
+   41.02,
+   45.48,
+   "He makes room at the tap. Says nothing. Just waits."
+  ],
+  [
+   56.78,
+   62.9,
+   "Isha. The last row. Your body remembers before you do."
+  ],
+  [
+   63.0,
+   69.35,
+   "Your forehead on the carpet. 9 years. One sujood."
+  ],
+  [
+   69.45,
+   75.49,
+   "Nobody asks where you were. Allah already knew. He waited."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "factory",
+   "dur": 30.13,
+   "opts": {
+    "clock": "17:50"
+   }
+  },
+  {
+   "scene": "courtyard",
+   "dur": 15.65,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.6
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 19.41,
+   "opts": {
+    "night": true,
+    "povBow": true,
+    "ruku": [
+     [
+      6.32,
+      13.27
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.7
+  }
+ ],
+ "hud": [
+  {
+   "label": "DAYS WITHOUT SALAH",
+   "time": "3,287",
+   "sub": "MASJID: 300 M AWAY",
+   "box": true,
+   "t0": 8.46,
+   "t1": 45.68
+  },
+  {
+   "label": "DAYS BACK",
+   "time": "1",
+   "sub": "SUJOOD: 1",
+   "box": true,
+   "t0": 56.78,
+   "t1": 75.49
+  }
+ ]
+}
