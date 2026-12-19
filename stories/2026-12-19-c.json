@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-19-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.94,
+  "text": "1 400 vues sur ta story. 0 bonne action en secret.",
+  "gold": [
+   "1 400",
+   "secret."
+  ]
+ },
+ "end": {
+  "text": "1 400 vues. Et Celui qui voit tout ?",
+  "t0": 83.87,
+  "goldT0": 85.57,
+  "gold": "Ce soir, fais un bien. Ne le dis à personne.",
+  "t1": 92.02
+ },
+ "captions": [
+  [
+   7.02,
+   10.54,
+   "Ton téléphone compte chaque regard."
+  ],
+  [
+   10.62,
+   16.59,
+   "23 h 59. La place est pleine. Tu filmes."
+  ],
+  [
+   16.67,
+   23.59,
+   "Dix. Neuf. Huit. Tout le monde compte."
+  ],
+  [
+   23.67,
+   28.66,
+   "Minuit. Le ciel explose. Tu postes."
+  ],
+  [
+   28.74,
+   34.42,
+   "Trois cents vues. Huit cents. Mille quatre cents."
+  ],
+  [
+   35.35,
+   40.41,
+   "0 h 40. L’abribus. Il pleut."
+  ],
+  [
+   40.49,
+   44.1,
+   "Une vieille dame dort sur le banc, trempée."
+  ],
+  [
+   44.18,
+   48.36,
+   "Un homme pose son manteau sur elle. Sans un mot."
+  ],
+  [
+   48.44,
+   54.28,
+   "Pas de téléphone. Pas de photo. Il s’en va."
+  ],
+  [
+   54.36,
+   57.7,
+   "Personne ne l’a vu. Sauf Allah."
+  ],
+  [
+   68.2,
+   73.65,
+   "1 h 30. Sur le toit. Ta story disparaîtra demain."
+  ],
+  [
+   73.73,
+   78.93,
+   "Tu lèves les mains. Une dua pour lui. Personne n’entend."
+  ],
+  [
+   79.01,
+   82.84,
+   "Personne. Sauf Celui qui est tout près."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 58.93,
+   "t1": 67.0,
+   "text": "« Nous sommes plus près de lui que sa veine jugulaire. »",
+   "ref": "Sourate Qâf — 50:16"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "newyear",
+   "dur": 34.85,
+   "opts": {
+    "midnight": 0.682
+   }
+  },
+  {
+   "scene": "bus_stop",
+   "dur": 23.28,
+   "opts": {
+    "phone": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.57
+  },
+  {
+   "scene": "rooftop",
+   "dur": 15.57,
+   "opts": {
+    "phone": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.15
+  }
+ ],
+ "hud": [
+  {
+   "label": "VUES · TA STORY",
+   "time": "1 400",
+   "sub": "EN SECRET : 0",
+   "dy": 175,
+   "t0": 0.2,
+   "t1": 34.65
+  },
+  {
+   "label": "EN SECRET · CETTE NUIT",
+   "time": "1",
+   "sub": "VU PAR : ALLAH SEUL",
+   "t0": 68.1,
+   "t1": 83.07
+  }
+ ],
+ "goldWords": [
+  "Allah.",
+  "Allah",
+  "secret",
+  "dua",
+  "Celui"
+ ],
+ "hookBox": false,
+ "capBox": false,
+ "post": {
+  "caption": "1 400 vues sur ta story. 0 bonne action en secret. 🌙\n\n« Nous sommes plus près de lui que sa veine jugulaire. » (50:16)\n\nLes vues disparaissent en 24 h. Ce qui est fait pour Allah reste. Ce soir, fais un bien… et ne le dis à personne.",
+  "hashtags": "#rappel #islam #rappelislamique #ikhlas #sincerite #sadaqa #muslim #deen",
+  "youtube_title": "1 400 vues sur ta story. 0 bonne action en secret. #rappel #islam"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-19-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.75,
+  "text": "7 cris sur ton fils aujourd’hui. Il a 5 ans.",
+  "gold": [
+   "7",
+   "cris",
+   "5",
+   "ans."
+  ]
+ },
+ "end": {
+  "text": "7 cris pour un enfant de 5 ans. Et ta patience ?",
+  "t0": 77.27,
+  "goldT0": 78.97,
+  "gold": "Ce soir, baisse la voix. Lis-lui une histoire.",
+  "t1": 84.82
+ },
+ "captions": [
+  [
+   5.83,
+   8.58,
+   "Ton patron, lui, n’en a eu aucun."
+  ],
+  [
+   8.66,
+   14.81,
+   "17 h 40. Le parc. Ton téléphone vibre encore."
+  ],
+  [
+   14.89,
+   18.13,
+   "« Plus haut, papa ! » Tu pousses sans regarder."
+  ],
+  [
+   18.21,
+   23.98,
+   "Un mail. Puis un autre. Puis sa voix, encore."
+  ],
+  [
+   24.06,
+   26.77,
+   "« ON RENTRE. MAINTENANT. » Le septième."
+  ],
+  [
+   26.85,
+   31.35,
+   "Les autres parents lèvent les yeux. Lui baisse les siens."
+  ],
+  [
+   32.28,
+   37.31,
+   "21 h 10. Il dort. Les joues encore mouillées."
+  ],
+  [
+   37.39,
+   40.63,
+   "Sur son oreiller, un dessin pour toi."
+  ],
+  [
+   40.71,
+   46.78,
+   "Toi, en grand. La bouche ouverte. En rouge."
+  ],
+  [
+   46.86,
+   49.16,
+   "Il dessine ce qu’il voit."
+  ],
+  [
+   49.24,
+   53.66,
+   "Tu remontes sa couverture. « Pardon, mon fils. »"
+  ],
+  [
+   63.5,
+   67.52,
+   "Le lendemain, vous marchez. Le téléphone reste dans la poche."
+  ],
+  [
+   67.6,
+   72.6,
+   "La colère monte ? Tu respires. « A‘ûdhu billah. »"
+  ],
+  [
+   72.68,
+   76.24,
+   "Il te prend la main : « T’es gentil aujourd’hui, papa. »"
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 54.89,
+   "t1": 62.3,
+   "text": "« Allah est avec ceux qui sont endurants. »",
+   "ref": "Sourate Al-Baqara — 2:153"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "playground",
+   "dur": 31.78
+  },
+  {
+   "scene": "kids_room",
+   "dur": 22.31,
+   "opts": {
+    "tuck": 0.792
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.91
+  },
+  {
+   "scene": "park",
+   "dur": 13.67,
+   "opts": {
+    "time": "golden"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.55
+  }
+ ],
+ "hud": [
+  {
+   "label": "CRIS SUR ADAM · AUJOURD’HUI",
+   "time": "7",
+   "sub": "SUR TON PATRON : 0",
+   "t0": 0.2,
+   "t1": 31.58
+  },
+  {
+   "label": "CRIS SUR ADAM · AUJOURD’HUI",
+   "time": "0",
+   "sub": "PATIENCE : POUR ALLAH",
+   "t0": 63.4,
+   "t1": 76.47
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "patience",
+  "Pardon,",
+  "billah.",
+  "papa."
+ ],
+ "hookBox": false,
+ "capBox": true,
+ "post": {
+  "caption": "7 cris sur ton fils aujourd’hui. Il a 5 ans. 💛\n\n« Allah est avec ceux qui sont endurants. » (2:153)\n\nTon patron a eu ta patience toute la journée. Ton enfant la mérite aussi. Ce soir, baisse la voix et lis-lui une histoire.",
+  "hashtags": "#rappel #islam #rappelislamique #parents #patience #education #muslim #deen",
+  "youtube_title": "7 cris sur ton fils aujourd’hui. Il a 5 ans. #rappel #islam"
+ }
+}

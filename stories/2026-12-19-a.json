@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-19-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 7.12,
+  "text": "9 vendredis sans Jumu’a. Pour 9 réunions.",
+  "gold": [
+   "9",
+   "Jumu’a."
+  ]
+ },
+ "end": {
+  "text": "9 vendredis pour tes clients. Et le prochain ?",
+  "t0": 86.11,
+  "goldT0": 87.81,
+  "gold": "Vendredi, 12 h 40 : bloque-le pour Allah.",
+  "t1": 94.24
+ },
+ "captions": [
+  [
+   7.2,
+   10.47,
+   "Ton agenda, lui, n’a rien oublié."
+  ],
+  [
+   10.55,
+   16.33,
+   "Vendredi, 13 h 05. Le client attend sur Teams."
+  ],
+  [
+   16.41,
+   20.3,
+   "L’appel à la prière vibre. Tu le coupes."
+  ],
+  [
+   20.38,
+   25.89,
+   "Une réunion. Puis une autre. Puis neuf."
+  ],
+  [
+   26.82,
+   30.6,
+   "Le dixième vendredi, la réunion est annulée."
+  ],
+  [
+   30.68,
+   35.31,
+   "Tu arrives en retard. L’imam annonce une janaza."
+  ],
+  [
+   35.39,
+   39.45,
+   "Un homme de ton âge. Tu ne le connaissais pas."
+  ],
+  [
+   39.53,
+   44.06,
+   "Quatre takbirs. Tes mains se lèvent avec les autres."
+  ],
+  [
+   44.14,
+   47.87,
+   "Lui aussi avait une réunion vendredi prochain."
+  ],
+  [
+   65.58,
+   71.25,
+   "Vendredi suivant, 12 h 40. Tu fermes l’ordinateur."
+  ],
+  [
+   71.33,
+   76.2,
+   "Dans l’agenda : « Jumu’a. Ne pas déplacer. »"
+  ],
+  [
+   76.28,
+   79.56,
+   "Le client a attendu une heure."
+  ],
+  [
+   79.64,
+   85.08,
+   "Allah, Lui, t’a attendu neuf semaines."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 49.1,
+   "t1": 64.38,
+   "text": "« Ô vous qui avez cru ! Quand on appelle à la Salât du jour du Vendredi, accourez à l'invocation d'Allah et laissez tout négoce. »",
+   "ref": "Sourate Al-Jumuʿa — 62:9"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "office",
+   "dur": 26.32,
+   "opts": {
+    "screen": "mail"
+   }
+  },
+  {
+   "scene": "janaza",
+   "dur": 21.98,
+   "opts": {
+    "takbir": [
+     0.619,
+     0.692,
+     0.765,
+     0.838
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 16.78
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 20.43,
+   "opts": {
+    "rows": 4
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.13
+  }
+ ],
+ "hud": [
+  {
+   "label": "VENDREDIS SANS JUMU’A",
+   "time": "9",
+   "sub": "RÉUNIONS TEAMS : 9",
+   "t0": 0.2,
+   "t1": 26.12
+  },
+  {
+   "label": "JUMU’A · CE VENDREDI",
+   "time": "12:40",
+   "sub": "AGENDA : BLOQUÉ",
+   "t0": 65.48,
+   "t1": 85.31
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Jumu’a",
+  "janaza",
+  "Lui",
+  "takbirs"
+ ],
+ "hookBox": false,
+ "capBox": true,
+ "post": {
+  "caption": "9 vendredis sans Jumu’a. Pour 9 réunions. 🕌\n\n« Ô vous qui avez cru ! Quand on appelle à la Salât du jour du Vendredi, accourez à l’invocation d’Allah et laissez tout négoce. » (62:9)\n\nLe client peut attendre une heure. Vendredi, 12 h 40 : ferme l’ordinateur et bloque ce moment pour Allah.",
+  "hashtags": "#rappel #islam #rappelislamique #jumua #vendredi #salat #muslim #deen",
+  "youtube_title": "9 vendredis sans Jumu’a. Pour 9 réunions. #rappel #islam"
+ }
+}
