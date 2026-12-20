@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-20-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "father.",
+  "du‘a",
+  "listening.”",
+  "him."
+ ],
+ "post": {
+  "caption": "23 days since you called Dad. He taught you Al-Fatiha. 🤍\n\nThe back row of your son’s Quran class. The kids read Al-Fatiha, word by word. And you remember a big hand, a kitchen table, your father waiting for every word.\n\n“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.” (2:186)\n\nBefore Maghrib: call your father. Then make du‘a for him.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #parents #father #dua #alfatiha",
+  "youtube_title": "23 days since you called Dad. He taught you Al-Fatiha 🤍 #islam #parents"
+ },
+ "hook": {
+  "text": "23 days since you called Dad. He taught you Al-Fatiha.",
+  "gold": [
+   "23",
+   "Al-Fatiha."
+  ],
+  "t0": 0.3,
+  "t1": 5.53
+ },
+ "verses": [
+  {
+   "text": "“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.”",
+   "ref": "Surah Al-Baqarah — 2:186",
+   "t0": 36.1,
+   "t1": 48.66
+  }
+ ],
+ "end": {
+  "text": "23 days. When did you last pray for him?",
+  "gold": "Before Maghrib: call your father. Then make du‘a for him.",
+  "t0": 67.92,
+  "goldT0": 69.52,
+  "t1": 76.59
+ },
+ "captions": [
+  [
+   5.63,
+   9.3,
+   "Sunday. The back row of your son’s Quran class."
+  ],
+  [
+   9.4,
+   13.77,
+   "The kids read Al-Fatiha. Slowly. Word by word."
+  ],
+  [
+   13.87,
+   17.42,
+   "The teacher guides a little finger along the line."
+  ],
+  [
+   17.52,
+   23.7,
+   "And you remember. A big hand. A kitchen table. Your father."
+  ],
+  [
+   23.8,
+   27.93,
+   "“Al-hamdu… lillah.” He waited for every word."
+  ],
+  [
+   28.03,
+   32.41,
+   "Your phone: last call to Dad, 23 days ago."
+  ],
+  [
+   32.51,
+   35.4,
+   "And not one du‘a for him. Not once."
+  ],
+  [
+   49.46,
+   55.09,
+   "Maghrib. The balcony. You call. He picks up on the first ring."
+  ],
+  [
+   55.19,
+   57.75,
+   "“Dad… can you listen to my Fatiha?”"
+  ],
+  [
+   57.85,
+   63.19,
+   "Silence. Then his voice breaks: “Go on. I’m listening.”"
+  ],
+  [
+   63.29,
+   67.42,
+   "After the call, you raise your hands. For him."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "halaqa",
+   "dur": 35.7
+  },
+  {
+   "scene": "black",
+   "dur": 13.46
+  },
+  {
+   "scene": "balcony",
+   "dur": 18.76
+  },
+  {
+   "scene": "black",
+   "dur": 8.97
+  }
+ ],
+ "hud": [
+  {
+   "label": "LAST CALL TO DAD",
+   "time": "23 DAYS",
+   "sub": "DU‘A FOR HIM: 0",
+   "box": true,
+   "t0": 5.63,
+   "t1": 35.5
+  },
+  {
+   "label": "CALLING DAD",
+   "time": "0:01",
+   "sub": "DU‘A FOR HIM: 1",
+   "box": true,
+   "t0": 49.46,
+   "t1": 67.62
+  }
+ ]
+}

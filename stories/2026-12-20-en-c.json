@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-20-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "name.”",
+  "name.",
+  "neighbour.”"
+ ],
+ "post": {
+  "caption": "8 years next door. You learned his name at his janaza. 🤍\n\nSame lift, same floor, a nod and nothing more. Then a note on the lift door: “Janaza after Asr.” Brother Yusuf, 71. He prayed for the whole building. For your family too. Every Fajr. By name.\n\n“Every soul will taste death.” (3:185)\n\nTonight, after Isha: knock next door. Bring something sweet.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #neighbours #janaza #death #kindness",
+  "youtube_title": "8 years next door. You learned his name at his janaza 🤍 #islam #reminder"
+ },
+ "hook": {
+  "text": "8 years next door. You learned his name at his janaza.",
+  "gold": [
+   "8",
+   "janaza."
+  ],
+  "t0": 0.3,
+  "t1": 5.85
+ },
+ "verses": [
+  {
+   "text": "“Every soul will taste death.”",
+   "ref": "Surah Al-Imran — 3:185",
+   "t0": 41.68,
+   "t1": 50.23
+  }
+ ],
+ "end": {
+  "text": "8 years. How many neighbours are still waiting?",
+  "gold": "Tonight, after Isha: knock next door. Bring something sweet.",
+  "t0": 66.79,
+  "goldT0": 68.39,
+  "t1": 76.08
+ },
+ "captions": [
+  [
+   5.95,
+   12.12,
+   "8 years. Same lift. Same floor. A nod, nothing more."
+  ],
+  [
+   12.22,
+   16.67,
+   "He always held the door. You never asked his name."
+  ],
+  [
+   16.77,
+   21.85,
+   "Today, a note on the lift door: “Janaza after Asr.”"
+  ],
+  [
+   21.95,
+   27.18,
+   "Flat 14B. Brother Yusuf. 71 years old."
+  ],
+  [
+   27.28,
+   31.95,
+   "The courtyard is full. You didn’t know he had so many."
+  ],
+  [
+   32.05,
+   36.63,
+   "A man beside you whispers: “He prayed for this whole building.”"
+  ],
+  [
+   36.73,
+   40.98,
+   "“For your family too. Every Fajr. By name.”"
+  ],
+  [
+   51.03,
+   56.79,
+   "That night, your kitchen. Dates on a plate. Hot tea."
+  ],
+  [
+   56.89,
+   61.43,
+   "Flat 14C. The old lady you never greeted either."
+  ],
+  [
+   61.53,
+   66.29,
+   "You knock. She opens. “Assalamu alaykum. I’m your neighbour.”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "elevator",
+   "dur": 21.8,
+   "opts": {
+    "floors": [
+     2,
+     14
+    ],
+    "time": "night"
+   }
+  },
+  {
+   "scene": "janaza",
+   "dur": 19.48,
+   "opts": {
+    "time": "dusk"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.45
+  },
+  {
+   "scene": "kitchen",
+   "dur": 16.06,
+   "opts": {
+    "time": "night",
+    "mother": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.59
+  }
+ ],
+ "hud": [
+  {
+   "label": "NEIGHBOUR SINCE 2018",
+   "time": "8 YRS",
+   "sub": "HIS NAME: ?",
+   "box": true,
+   "t0": 5.95,
+   "t1": 21.85
+  },
+  {
+   "label": "FLAT 14C",
+   "time": "19:42",
+   "sub": "FIRST SALAM",
+   "box": true,
+   "t0": 51.03,
+   "t1": 66.49
+  }
+ ]
+}

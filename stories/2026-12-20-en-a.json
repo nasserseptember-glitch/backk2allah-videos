@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-20-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“Sorry,",
+  "cash.”",
+  "him.",
+  "best"
+ ],
+ "post": {
+  "caption": "€312 on yourself. Not one euro for Allah. 🤍\n\nSaturday at the mall: six bags, a jacket, shoes, “why not.” At the exit, an old man asks for one euro for bread. “Sorry, no cash.” Later, the receipt: €312.\n\n“And whoever relies upon Allah - then He is sufficient for him.” (65:3)\n\nBefore Dhuhr today: give €5. In secret, for Allah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #sadaqa #charity #tawakkul #dunya",
+  "youtube_title": "€312 on yourself. Not one euro for Allah 🤍 #islam #sadaqa"
+ },
+ "hook": {
+  "text": "€312 on yourself. Not one euro for Allah.",
+  "gold": [
+   "€312",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 6.26
+ },
+ "verses": [
+  {
+   "text": "“And whoever relies upon Allah - then He is sufficient for him.”",
+   "ref": "Surah At-Talaq — 65:3",
+   "t0": 39.43,
+   "t1": 49.96
+  }
+ ],
+ "end": {
+  "text": "€312 for you. And for Allah?",
+  "gold": "Before Dhuhr today: give €5. In secret, for Allah.",
+  "t0": 69.23,
+  "goldT0": 70.83,
+  "t1": 79.0
+ },
+ "captions": [
+  [
+   6.51,
+   13.01,
+   "Saturday, 4 p.m. Up the escalator. Six bags in your hands."
+  ],
+  [
+   13.11,
+   17.7,
+   "A jacket. Then shoes. Then “why not.”"
+  ],
+  [
+   17.8,
+   22.36,
+   "At the exit, an old man. “One euro, for bread?”"
+  ],
+  [
+   22.46,
+   25.85,
+   "“Sorry, no cash.” You walk right past him."
+  ],
+  [
+   25.95,
+   32.2,
+   "Later, the receipt slips out of a bag. €312."
+  ],
+  [
+   32.3,
+   35.27,
+   "You can’t stop seeing his empty hands."
+  ],
+  [
+   35.37,
+   38.73,
+   "You told yourself: “I can’t afford to give.”"
+  ],
+  [
+   50.76,
+   54.94,
+   "Sunday, 8 a.m. The bakery by the mall."
+  ],
+  [
+   55.04,
+   59.33,
+   "Two loaves. One for you. One for him."
+  ],
+  [
+   59.43,
+   63.91,
+   "He’s at the same door. This time, you stop."
+  ],
+  [
+   64.01,
+   68.73,
+   "€1.80. The best thing you bought all weekend."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 6.36
+  },
+  {
+   "scene": "mall",
+   "dur": 32.67
+  },
+  {
+   "scene": "black",
+   "dur": 11.43
+  },
+  {
+   "scene": "bakery",
+   "dur": 18.77,
+   "opts": {
+    "time": "day",
+    "knead": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.07
+  }
+ ],
+ "hud": [
+  {
+   "label": "SPENT THIS SATURDAY",
+   "time": "€312",
+   "sub": "SADAQA: €0",
+   "box": true,
+   "t0": 6.51,
+   "t1": 38.83
+  },
+  {
+   "label": "SADAQA",
+   "time": "€1.80",
+   "sub": "THE FIRST OF MANY",
+   "box": true,
+   "t0": 50.76,
+   "t1": 68.93
+  }
+ ]
+}
