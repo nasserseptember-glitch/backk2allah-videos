@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-20-c",
+ "captions": [
+  [
+   5.71,
+   8.72,
+   "Tu la connais par cœur depuis tes 7 ans."
+  ],
+  [
+   8.8,
+   15.51,
+   "13 h 20. Le lavabo du bureau. Un wudu en 40 secondes."
+  ],
+  [
+   15.59,
+   20.65,
+   "Dhuhr en 3 minutes. La tête déjà à la réunion."
+  ],
+  [
+   20.73,
+   23.7,
+   "Les mots sortent tout seuls. Comme une chanson."
+  ],
+  [
+   24.38,
+   28.44,
+   "18 h 30. Tu viens chercher ton fils à la halaqa."
+  ],
+  [
+   28.52,
+   34.28,
+   "Le maître lit Al-Fâtiha. Puis : « Ça veut dire quoi ? »"
+  ],
+  [
+   34.36,
+   37.85,
+   "Ton fils lève la main. Il sait."
+  ],
+  [
+   37.93,
+   43.29,
+   "Toi, tu la récites depuis 25 ans. Sans jamais l’écouter."
+  ],
+  [
+   54.77,
+   58.46,
+   "ʿIshâ. Cette fois, tu ne cours pas."
+  ],
+  [
+   58.54,
+   63.04,
+   "Ton fils t’a expliqué un verset. Tu y penses en le disant."
+  ],
+  [
+   63.12,
+   67.93,
+   "Une seule phrase comprise. Et la prière change de goût."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 44.12,
+   "t1": 54.02,
+   "text": "« Accomplis la Salât pour te souvenir de Moi. »",
+   "ref": "Sourate Tâ-Hâ — 20:14"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "wudu",
+   "dur": 24.03,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "halaqa",
+   "dur": 19.59,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 13.85,
+   "opts": {
+    "night": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.8
+  }
+ ],
+ "hud": [
+  {
+   "label": "FÂTIHA · AUJOURD’HUI",
+   "time": "17",
+   "sub": "MOTS COMPRIS : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 43.42
+  },
+  {
+   "label": "VERSET COMPRIS",
+   "time": "1",
+   "sub": "AL-FÂTIHA · LENTEMENT",
+   "box": true,
+   "t0": 54.62,
+   "t1": 68.06
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.63,
+  "text": "17 fois par jour, Al-Fâtiha. Tu sais ce qu’elle dit ?",
+  "gold": [
+   "17",
+   "fois",
+   "Al-Fâtiha."
+  ]
+ },
+ "end": {
+  "text": "17 fois par jour. Combien avec ton cœur ?",
+  "t0": 68.76,
+  "goldT0": 70.36,
+  "gold": "Apprends le sens d’un verset. Ce soir, avant ʿIshâ.",
+  "t1": 76.66
+ },
+ "goldWords": [
+  "Al-Fâtiha.",
+  "Al-Fâtiha",
+  "sait.",
+  "verset.",
+  "prière",
+  "cœur"
+ ],
+ "post": {
+  "caption": "17 fois par jour, Al-Fâtiha. Tu sais ce qu’elle dit ? 💛\n\n« Accomplis la Salât pour te souvenir de Moi. » (20:14)\n\nUne seule phrase comprise, et la prière change de goût. Ce soir, avant ʿIshâ, apprends le sens d’un verset.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #alfatiha #coran #muslim #deen",
+  "youtube_title": "17 fois par jour, Al-Fâtiha. Tu sais ce qu’elle dit ? #rappel #islam"
+ }
+}

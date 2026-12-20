@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-20-a",
+ "captions": [
+  [
+   4.69,
+   7.29,
+   "Ta boîte mail tient les comptes."
+  ],
+  [
+   7.37,
+   14.34,
+   "17 h 40. 31e étage. Ton 47e entretien."
+  ],
+  [
+   14.42,
+   17.56,
+   "Tu appuies sur « 0 ». La cabine descend."
+  ],
+  [
+   17.64,
+   20.85,
+   "Ton téléphone vibre avant le rez-de-chaussée."
+  ],
+  [
+   20.93,
+   23.79,
+   "« Malheureusement… » Le 47e."
+  ],
+  [
+   24.47,
+   31.24,
+   "Le centre commercial. Tout le monde achète. Toi, tu comptes tes refus."
+  ],
+  [
+   31.32,
+   33.95,
+   "Tu as réécrit ton CV 12 fois."
+  ],
+  [
+   34.03,
+   37.3,
+   "Tu as appelé tout le monde. Sauf Lui."
+  ],
+  [
+   37.38,
+   40.43,
+   "Un message vocal. Ta mère."
+  ],
+  [
+   40.51,
+   43.65,
+   "« J’ai prié pour toi cette nuit, mon fils. »"
+  ],
+  [
+   43.73,
+   48.52,
+   "Elle a frappé à Sa porte. Toi, jamais."
+  ],
+  [
+   60.0,
+   65.1,
+   "21 h 05. La cour de la mosquée. L’eau est froide."
+  ],
+  [
+   65.18,
+   68.6,
+   "Deux rakʿas. Ton front sur le sol."
+  ],
+  [
+   68.68,
+   72.43,
+   "Pour la première fois, tu Lui parles de ce travail."
+  ],
+  [
+   72.51,
+   77.2,
+   "Demain, le 48e mail. Mais d’abord, Lui."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 49.35,
+   "t1": 59.25,
+   "text": "« Ne vous laissez pas abattre, ne vous affligez pas. »",
+   "ref": "Sourate Âl ʿImrân — 3:139"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "elevator",
+   "dur": 24.12,
+   "opts": {
+    "down": true,
+    "floors": [
+     3,
+     31
+    ]
+   }
+  },
+  {
+   "scene": "mall",
+   "dur": 24.73,
+   "opts": {
+    "bags": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "courtyard",
+   "dur": 17.88,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.59
+  }
+ ],
+ "hud": [
+  {
+   "label": "CANDIDATURES ENVOYÉES",
+   "time": "47",
+   "sub": "DUAS POUR CE TRAVAIL : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 48.65
+  },
+  {
+   "label": "DUA POUR CE TRAVAIL",
+   "time": "1",
+   "sub": "CE SOIR · APRÈS ʿISHÂ",
+   "box": true,
+   "t0": 59.85,
+   "t1": 77.33
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.61,
+  "text": "47 candidatures envoyées. 0 dua.",
+  "gold": [
+   "47",
+   "0",
+   "dua."
+  ]
+ },
+ "end": {
+  "text": "47 portes frappées. Et la Sienne ?",
+  "t0": 78.03,
+  "goldT0": 79.63,
+  "gold": "Ce soir, deux rakʿas. Puis demande-Lui.",
+  "t1": 85.72
+ },
+ "goldWords": [
+  "Lui.",
+  "Lui",
+  "Sa",
+  "mère.",
+  "prié",
+  "rakʿas.",
+  "Allah"
+ ],
+ "post": {
+  "caption": "47 candidatures envoyées. 0 dua. 💛\n\n« Ne vous laissez pas abattre, ne vous affligez pas. » (3:139)\n\nTu as frappé à toutes les portes. Sauf à la Sienne. Ce soir, deux rakʿas, puis demande-Lui ce travail.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #travail #tawakkul #muslim #deen",
+  "youtube_title": "47 candidatures envoyées. 0 dua. #rappel #islam"
+ }
+}

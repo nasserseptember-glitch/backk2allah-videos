@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-20-b",
+ "captions": [
+  [
+   4.58,
+   8.94,
+   "Le lac de ton grand-père. Sa canne dans tes mains."
+  ],
+  [
+   9.02,
+   12.09,
+   "6 h 50. Le premier matin sans lui."
+  ],
+  [
+   12.17,
+   15.6,
+   "Chaque été, il disait : « La Mecque, l’année prochaine. »"
+  ],
+  [
+   15.68,
+   20.34,
+   "Et chaque été, il restait. Pour toi. Pour la maison."
+  ],
+  [
+   21.02,
+   26.06,
+   "Son grenier. Une malle. Son tapis de prière plié."
+  ],
+  [
+   26.14,
+   31.07,
+   "Dessous, une enveloppe. Son écriture : « Hajj »."
+  ],
+  [
+   31.15,
+   36.12,
+   "2 300 euros. Et une date : 2011."
+  ],
+  [
+   36.2,
+   39.81,
+   "Il avait l’argent. Il attendait le bon moment."
+  ],
+  [
+   39.89,
+   42.49,
+   "Toi aussi, tu dis « plus tard »."
+  ],
+  [
+   53.97,
+   59.3,
+   "22 h. La cuisine de ta mère. Tu poses l’enveloppe."
+  ],
+  [
+   59.38,
+   63.17,
+   "Elle reconnaît l’écriture. Elle pleure."
+  ],
+  [
+   63.25,
+   68.7,
+   "Tu en prends une autre. Tu écris : « Hajj — Maman et moi »."
+  ],
+  [
+   68.78,
+   74.04,
+   "Dedans, 50 euros. Le premier pas. Pas « plus tard »."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 43.32,
+   "t1": 53.22,
+   "text": "« Toute âme goûtera la mort. »",
+   "ref": "Sourate Âl ʿImrân — 3:185"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "pier",
+   "dur": 20.67,
+   "opts": {
+    "bite": false
+   }
+  },
+  {
+   "scene": "attic",
+   "dur": 22.15,
+   "opts": {
+    "open": 0.12
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "kitchen",
+   "dur": 20.75,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.48
+  }
+ ],
+ "hud": [
+  {
+   "label": "« L’ANNÉE PROCHAINE »",
+   "time": "15 ANS",
+   "sub": "HAJJ : JAMAIS PARTI",
+   "box": true,
+   "t0": 0.2,
+   "t1": 42.62
+  },
+  {
+   "label": "ENVELOPPE HAJJ",
+   "time": "50 €",
+   "sub": "COMMENCÉE CE SOIR",
+   "box": true,
+   "t0": 53.82,
+   "t1": 74.17
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.5,
+  "text": "15 ans de « l’année prochaine ». Il n’est jamais parti.",
+  "gold": [
+   "15",
+   "ans",
+   "jamais"
+  ]
+ },
+ "end": {
+  "text": "Et ton « l’année prochaine » à toi, c’est quand ?",
+  "t0": 74.87,
+  "goldT0": 76.47,
+  "gold": "Fais ton intention. Mets un premier billet de côté. Ce soir.",
+  "t1": 83.45
+ },
+ "goldWords": [
+  "Hajj",
+  "Hajj ».",
+  "Mecque,",
+  "Maman",
+  "intention.",
+  "pas."
+ ],
+ "post": {
+  "caption": "15 ans de « l’année prochaine ». Il n’est jamais parti. 💛\n\n« Toute âme goûtera la mort. » (3:185)\n\nLe Hajj n’attend pas le moment parfait. Fais ton intention ce soir et mets un premier billet de côté.",
+  "hashtags": "#rappel #islam #rappelislamique #hajj #lamecque #grandpere #muslim #deen",
+  "youtube_title": "15 ans de « l’année prochaine ». Il n’est jamais parti. #rappel #islam"
+ }
+}
