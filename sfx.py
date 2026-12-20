@@ -526,6 +526,64 @@ for sg in S['segments']:
         if o.get('hands', True):
             for kk in range(int(d // 4.5) + 1):
                 m = int(SR * 0.15); put(lp(rng.normal(0, 1, m), 800) * env(m, 0.002, 0.04) * 0.05, a + kk * 4.5 + 0.2 * 4.5)
+    elif sc == 'plane_cabin':  # steady jet roar, air vent hiss, occasional seatbelt chime
+        out[:] += ((lp(BROWN, 250) * 0.06 + bp(PINK, 300, 1200) * 0.012 + hp(PINK, 5000) * 0.004) * w)[:, None]
+        for kk in range(int(d // 14) + 1):
+            for c, f in enumerate([880.0, 698.5]):
+                put(verb(bell(f, 0.9), 0.4) * 0.035, a + 3 + kk * 14 + c * 0.45)
+        if o.get('shade', 0.15) is not False:
+            m = int(SR * 0.5); put(bp(rng.normal(0, 1, m), 600, 3000) * env(m, 0.05, 0.2) * 0.03, a + o.get('shade', 0.15) * d)
+    elif sc == 'car_wash':  # muffled spray jets, brush thumps, motor hum, drips
+        k = np.clip((T - a) / d, 0, 1)
+        spray = np.clip((k - 0.12) / 0.08, 0, 1) * np.clip((0.42 - k) / 0.08, 0, 1) + np.clip((k - 0.62) / 0.08, 0, 1) * np.clip((0.9 - k) / 0.06, 0, 1)
+        brush = np.clip((k - 0.36) / 0.1, 0, 1) * np.clip((0.8 - k) / 0.1, 0, 1)
+        out[:] += ((lp(BROWN, 120) * 0.03 + np.sin(2 * np.pi * 50 * T) * 0.006 + bp(PINK, 800, 6000) * 0.06 * spray
+                    + lp(BROWN, 300) * 0.08 * brush * (0.6 + 0.4 * np.sin(2 * np.pi * 1.9 * T) ** 2)) * w)[:, None]
+        for kk in range(int(d * 3)):
+            m = int(SR * 0.04); put(bp(rng.normal(0, 1, m), 1500, 5000) * env(m, 0.001, 0.015) * 0.012, a + rng.random() * d, pan=rng.uniform(-0.6, 0.6))
+    elif sc == 'atm':  # night street hum, passing cars, keypad beeps, bill counter whirr
+        out[:] += ((lp(BROWN, 200) * 0.03 + bp(PINK, 200, 1500) * 0.008) * w)[:, None]
+        for kk in range(int(d // 5) + 1):
+            m = int(SR * 3); put(lp(rng.normal(0, 1, m), 700) * np.sin(np.pi * np.arange(m) / m) ** 2 * 0.05, a + kk * 5 + rng.random(), pan=rng.uniform(-0.8, 0.8))
+        tk = a + 0.4 * d
+        for c in range(6):
+            n2 = int(SR * 0.1); put(np.sin(2 * np.pi * 1400 * np.arange(n2) / SR) * env(n2, 0.002, 0.04) * 0.03, a + 0.6 + c * 0.45)
+        m = int(SR * 1.2); put(bp(rng.normal(0, 1, m), 500, 3000) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 18 * np.arange(m) / SR))) * env(m, 0.05, 0.2) * 0.04, tk)
+    elif sc == 'maternity':  # ventilation hum, quiet room, soft newborn coos, faint monitor beep
+        out[:] += ((lp(BROWN, 180) * 0.02 + np.sin(2 * np.pi * 60 * T) * 0.003) * w)[:, None]
+        for kk in range(int(d // 3) + 1):
+            m = int(SR * 0.5); u = np.arange(m) / SR; f0 = rng.uniform(380, 520)
+            put(verb(np.sin(2 * np.pi * (f0 + 40 * np.sin(2 * np.pi * 6 * u)) * u) * np.sin(np.pi * u / u[-1]) ** 2, 0.4) * 0.006, a + rng.random() * d, pan=rng.uniform(-0.6, 0.6))
+        for kk in range(int(d // 2.5) + 1):
+            n2 = int(SR * 0.08); put(np.sin(2 * np.pi * 1000 * np.arange(n2) / SR) * env(n2, 0.002, 0.03) * 0.008, a + 1 + kk * 2.5, pan=0.6)
+    elif sc == 'iftar':  # street murmur, clinks, hush before Maghrib, cannon boom at the adhan, swallows
+        ad = a + (1.0 if o.get('time') == 'night' else o.get('adhan', 0.5)) * d
+        hush = 1 - 0.6 * np.clip((T - (ad - 3)) / 2.5, 0, 1) * np.clip((ad + 1.5 - T) / 0.5, 0, 1)
+        out[:] += ((bp(PINK, 250, 2500) * 0.03 * hush + lp(BROWN, 150) * 0.015) * w)[:, None]
+        for kk in range(int(d * 1.5)):
+            tt = a + rng.random() * d; m = int(SR * 0.2); u = np.arange(m) / SR
+            put(np.sin(2 * np.pi * rng.uniform(2500, 4200) * u) * np.exp(-u * 30) * 0.012, tt, pan=rng.uniform(-0.8, 0.8))
+        if o.get('time') != 'night':
+            put(boom(3.0, 50, 0.35), ad)
+    elif sc == 'stairwell':  # reverberant footsteps on stone, timer switch clicks, muffled TV behind a door
+        out[:] += ((lp(BROWN, 150) * 0.015 + bp(PINK, 300, 900) * 0.004) * w)[:, None]
+        if o.get('climb', True) is not False:
+            tt = a + 0.3
+            while tt < a + 0.82 * d:
+                m = int(SR * 0.12); put(verb(lp(rng.normal(0, 1, m), 1500) * env(m, 0.002, 0.03) * 0.08, 0.6), tt, pan=rng.uniform(-0.2, 0.2)); tt += 0.57
+        lt = o.get('light', 0.6)
+        if lt is not False and o.get('time') != 'day':
+            for tc in (a + lt * d, a + lt * d + 1.4):
+                m = int(SR * 0.03); put(verb(hp(rng.normal(0, 1, m), 2000) * env(m, 0.001, 0.006) * 0.08, 0.4), tc)
+    elif sc == 'village':  # mountain wind, goat bells and bleats, crickets at dusk/night, a far dog
+        out[:] += ((lp(PINK, 400) * 0.03 * (0.6 + 0.4 * np.sin(T * 0.3) ** 2)) * w)[:, None]
+        if o.get('time') != 'day':
+            out[:] += ((bp(rng.normal(0, 1, N), 4200, 4800) * 0.006 * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 7 * T)))) * w)[:, None]
+        for kk in range(int(d * 0.8)):
+            put(verb(bell(rng.choice([1320.0, 1480.0, 1760.0]), 0.4), 0.3) * 0.02, a + rng.random() * d, pan=rng.uniform(0.2, 0.9))
+        for kk in range(int(d // 6) + 1):
+            m = int(SR * 0.6); u = np.arange(m) / SR
+            put(verb(np.sin(2 * np.pi * (420 + 60 * np.sin(2 * np.pi * 9 * u)) * u) * np.sin(np.pi * u / u[-1]) * 0.012, 0.5), a + 2 + kk * 6 + rng.random(), pan=0.6)
     elif sc == 'black':
         out[:] += (lp(BROWN, 120) * 0.04 * win(a, b, 1.0, 1.0))[:, None]
     a = b

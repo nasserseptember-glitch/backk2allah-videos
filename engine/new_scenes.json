@@ -1,14 +1,14 @@
 {
- "week": "2026-12-14",
- "file": "engine/scenes9.js",
+ "week": "2026-12-21",
+ "file": "engine/scenes10.js",
  "scenes": [
-  "newyear",
-  "mall",
-  "playground",
-  "pier",
-  "halaqa",
-  "janaza",
-  "factory"
+  "plane_cabin",
+  "car_wash",
+  "atm",
+  "maternity",
+  "iftar",
+  "stairwell",
+  "village"
  ],
  "history": [
   {
@@ -90,6 +90,19 @@
     "waterfall",
     "harbor",
     "wedding"
+   ]
+  },
+  {
+   "week": "2026-12-14",
+   "file": "engine/scenes9.js",
+   "scenes": [
+    "newyear",
+    "mall",
+    "playground",
+    "pier",
+    "halaqa",
+    "janaza",
+    "factory"
    ]
   }
  ]
