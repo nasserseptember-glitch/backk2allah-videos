@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-21-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.1,
+  "text": "Il a 1 jour. Toi, 11 000. Qu’en as-tu fait ?",
+  "gold": [
+   "1",
+   "11 000.",
+   "fait"
+  ]
+ },
+ "end": {
+  "text": "11 000 jours. Et celui-ci, il sera pour qui ?",
+  "t0": 57.45,
+  "goldT0": 59.24,
+  "gold": "Ce soir, deux rakʿa avant de dormir. Ton jour 11 001.",
+  "t1": 66.08
+ },
+ "captions": [
+  [
+   6.2,
+   11.27,
+   "2 h 14. Maternité, troisième étage."
+  ],
+  [
+   11.35,
+   16.76,
+   "Derrière la vitre, ton neveu Yanis. 3,2 kilos."
+  ],
+  [
+   16.84,
+   20.99,
+   "Ses mains sont vides. Son livre est blanc."
+  ],
+  [
+   21.07,
+   24.62,
+   "Toi, tu as eu 11 000 jours."
+  ],
+  [
+   24.7,
+   28.96,
+   "Ta main se pose sur la vitre. Tu fais le compte."
+  ],
+  [
+   29.04,
+   31.84,
+   "Combien de ces jours pour Allah ?"
+  ],
+  [
+   43.82,
+   49.3,
+   "3 h. Ton immeuble. Les escaliers, à pied."
+  ],
+  [
+   49.38,
+   53.4,
+   "La lumière s’éteint. Tu appuies. Elle revient."
+  ],
+  [
+   53.48,
+   56.57,
+   "Ton livre aussi peut encore se rallumer."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 32.82,
+   "t1": 42.82,
+   "text": "« Quiconque fait un bien fût-ce du poids d’un atome, le verra. »",
+   "ref": "Sourate Az-Zalzala — 99:7"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "maternity",
+   "dur": 32.32,
+   "opts": {
+    "time": "night",
+    "hand": 0.76,
+    "clock": "02:14"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "stairwell",
+   "dur": 13.72,
+   "opts": {
+    "light": 0.42
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.53
+  }
+ ],
+ "hud": [
+  {
+   "label": "JOURS DE VIE · YANIS",
+   "time": "1",
+   "sub": "TOI : 11 000",
+   "box": true,
+   "t0": 0.2,
+   "t1": 31.92
+  },
+  {
+   "label": "JOUR 11 001",
+   "time": "03:04",
+   "sub": "PAGE NOUVELLE",
+   "box": true,
+   "t0": 43.62,
+   "t1": 56.84
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Allah ?",
+  "rallumer.",
+  "blanc."
+ ],
+ "post": {
+  "caption": "Il a 1 jour. Toi, 11 000. Qu’en as-tu fait ? 💛\n\n« Quiconque fait un bien fût-ce du poids d’un atome, le verra. » (99:7)\n\nTon livre n’est pas fermé. Ce soir, deux rakʿa avant de dormir : ton jour 11 001 commence pour Lui.",
+  "hashtags": "#rappel #islam #rappelislamique #tawba #bonnesactions #vie #muslim #deen",
+  "youtube_title": "Il a 1 jour. Toi, 11 000. Qu’en as-tu fait ? #rappel #islam"
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-21-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.94,
+  "text": "4 lavages ce mois-ci. 0 Asr à l’heure.",
+  "gold": [
+   "4",
+   "0",
+   "Asr"
+  ]
+ },
+ "end": {
+  "text": "Ta voiture brille. Et ton cœur ?",
+  "t0": 63.76,
+  "goldT0": 65.56,
+  "gold": "Ta prochaine prière : à l’heure. Aujourd’hui.",
+  "t1": 71.62
+ },
+ "captions": [
+  [
+   6.04,
+   12.47,
+   "Samedi, 14 h 10. Station de lavage, piste 2."
+  ],
+  [
+   12.55,
+   15.7,
+   "14 € pour que ta voiture brille."
+  ],
+  [
+   15.78,
+   20.67,
+   "Au rétro, le chapelet de ta mère. Immobile."
+  ],
+  [
+   20.75,
+   25.26,
+   "Les rouleaux tournent. La mousse couvre tout."
+  ],
+  [
+   25.34,
+   31.02,
+   "Dans le noir, ton téléphone vibre : « Asr · 14 h 22 »."
+  ],
+  [
+   31.1,
+   35.82,
+   "Ta voiture sera propre dans deux minutes. Et toi ?"
+  ],
+  [
+   48.19,
+   52.58,
+   "14 h 25. Tu te gares devant la mosquée."
+  ],
+  [
+   52.66,
+   58.03,
+   "L’eau froide sur tes mains. Sur ton visage."
+  ],
+  [
+   58.11,
+   62.88,
+   "Quatre rakʿa. Le seul lavage qui touche le cœur."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 36.8,
+   "t1": 47.19,
+   "text": "« La Salât préserve de la turpitude et du blâmable. »",
+   "ref": "Sourate Al-ʿAnkabût — 29:45"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "car_wash",
+   "dur": 36.3,
+   "opts": {
+    "led": "blue"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.39
+  },
+  {
+   "scene": "wudu",
+   "dur": 15.67,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.76
+  }
+ ],
+ "hud": [
+  {
+   "label": "LAVAGES CE MOIS-CI",
+   "time": "4",
+   "sub": "ASR À L’HEURE : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 35.9
+  },
+  {
+   "label": "ASR · AUJOURD’HUI",
+   "time": "14:25",
+   "sub": "À L’HEURE",
+   "box": true,
+   "t0": 47.99,
+   "t1": 63.16
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Asr",
+  "Asr ·",
+  "rakʿa.",
+  "cœur.",
+  "mosquée."
+ ],
+ "post": {
+  "caption": "4 lavages ce mois-ci. 0 Asr à l’heure. 💛\n\n« La Salât préserve de la turpitude et du blâmable. » (29:45)\n\nTa voiture passe au lavage chaque semaine. Ton cœur, lui, attend la prière. Ta prochaine prière : à l’heure, aujourd’hui.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #priere #asr #muslim #deen",
+  "youtube_title": "4 lavages ce mois-ci. 0 Asr à l’heure. #rappel #islam"
+ }
+}

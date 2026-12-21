@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-21-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.77,
+  "text": "4 h 12 de vol. 3 films. 0 dua.",
+  "gold": [
+   "4",
+   "h",
+   "12",
+   "0",
+   "dua."
+  ]
+ },
+ "end": {
+  "text": "Tu attends la turbulence pour Lui parler ?",
+  "t0": 67.77,
+  "goldT0": 69.57,
+  "gold": "Ce soir, deux minutes de dua. Juste toi et Lui.",
+  "t1": 76.8
+ },
+ "captions": [
+  [
+   5.87,
+   12.19,
+   "6 h 05. Siège 23A. Le volet du hublot remonte."
+  ],
+  [
+   12.27,
+   18.02,
+   "Des nuages à perte de vue. Ton voisin dort."
+  ],
+  [
+   18.1,
+   24.87,
+   "Tout est vérifié : passeport, valise, 23 kilos."
+  ],
+  [
+   24.95,
+   30.39,
+   "Puis l’avion chute. Une fois. Deux fois."
+  ],
+  [
+   30.47,
+   33.85,
+   "Une vieille dame murmure : « Ya Allah »."
+  ],
+  [
+   33.93,
+   38.5,
+   "Toi, tu cherches tes mots. Ils ne viennent pas."
+  ],
+  [
+   52.22,
+   56.93,
+   "18 h. Le village de ton grand-père."
+  ],
+  [
+   57.01,
+   62.09,
+   "Les cheminées fument. Le minaret s’allume."
+  ],
+  [
+   62.17,
+   66.89,
+   "Sur le chemin, tu Lui parles. Sans turbulence."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 39.48,
+   "t1": 51.22,
+   "text": "« Je suis tout proche : Je réponds à l’appel de celui qui Me prie quand il Me prie. »",
+   "ref": "Sourate Al-Baqara — 2:186"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "plane_cabin",
+   "dur": 38.98,
+   "opts": {
+    "time": "dawn",
+    "shade": 0.12
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 12.74
+  },
+  {
+   "scene": "village",
+   "dur": 15.64,
+   "opts": {
+    "time": "dusk"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.93
+  }
+ ],
+ "hud": [
+  {
+   "label": "TEMPS DE VOL",
+   "time": "4:12",
+   "sub": "DUA : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 38.58
+  },
+  {
+   "label": "DUA · CE SOIR",
+   "time": "2 MIN",
+   "sub": "SANS TURBULENCE",
+   "box": true,
+   "t0": 52.02,
+   "t1": 67.17
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Allah ».",
+  "Lui",
+  "dua."
+ ],
+ "post": {
+  "caption": "4 h 12 de vol. 3 films. 0 dua. 💛\n\n« Je suis tout proche : Je réponds à l’appel de celui qui Me prie quand il Me prie. » (2:186)\n\nPas besoin de turbulence pour Lui parler. Ce soir, deux minutes de dua. Juste toi et Lui.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #voyage #allah #muslim #deen",
+  "youtube_title": "4 h 12 de vol. 3 films. 0 dua. #rappel #islam"
+ }
+}
