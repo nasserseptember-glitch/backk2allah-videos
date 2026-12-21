@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-21-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "“He’s",
+  "calling",
+  "us.”",
+  "akbar."
+ ],
+ "post": {
+  "caption": "You muted the adhan 11 times this month. 🕌\n\n5:47 p.m., 40 unread emails. The adhan buzzes, you swipe it away. And you remember Grandpa’s village: the minaret lights up, everyone stops. “He’s calling us.”\n\n“So remember Me; I will remember you.” (2:152)\n\nTonight at Isha: unmute the adhan. When it calls, stand up.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #adhan #salah #prayer #remembrance",
+  "youtube_title": "You muted the adhan 11 times this month 🕌 #islam #salah"
+ },
+ "hook": {
+  "text": "You muted the adhan 11 times this month.",
+  "gold": [
+   "11",
+   "adhan"
+  ],
+  "t0": 0.3,
+  "t1": 4.44
+ },
+ "verses": [
+  {
+   "text": "“So remember Me; I will remember you.”",
+   "ref": "Surah Al-Baqarah — 2:152",
+   "t0": 38.18,
+   "t1": 48.86
+  }
+ ],
+ "end": {
+  "text": "11 times He called. How many times did you answer?",
+  "gold": "Tonight at Isha: unmute the adhan. When it calls, stand up.",
+  "t0": 66.91,
+  "goldT0": 68.51,
+  "t1": 77.64
+ },
+ "captions": [
+  [
+   4.54,
+   10.77,
+   "5:47 p.m. Your desk. 40 unread emails."
+  ],
+  [
+   10.87,
+   15.37,
+   "Your phone buzzes. The adhan. Maghrib."
+  ],
+  [
+   15.47,
+   17.97,
+   "You swipe it away. Again."
+  ],
+  [
+   18.07,
+   22.95,
+   "And suddenly you’re nine. Grandpa’s village."
+  ],
+  [
+   23.05,
+   28.38,
+   "The minaret lights up. The whole village stops."
+  ],
+  [
+   28.48,
+   33.23,
+   "Grandpa puts down the reins. “He’s calling us.”"
+  ],
+  [
+   33.33,
+   37.28,
+   "Twenty years later, you mute the same call."
+  ],
+  [
+   50.06,
+   56.49,
+   "Isha. The adhan sounds. This time, you don’t swipe."
+  ],
+  [
+   56.59,
+   61.86,
+   "You leave the emails. You walk in. You stand in the row."
+  ],
+  [
+   61.96,
+   66.11,
+   "Allahu akbar. Just like Grandpa taught you."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "office",
+   "dur": 18.02,
+   "opts": {
+    "screen": "mail"
+   }
+  },
+  {
+   "scene": "village",
+   "dur": 19.66,
+   "opts": {
+    "time": "dusk"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.78
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 17.15,
+   "opts": {
+    "night": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.43
+  }
+ ],
+ "hud": [
+  {
+   "label": "ADHAN MUTED",
+   "time": "11×",
+   "sub": "THIS MONTH",
+   "box": true,
+   "t0": 4.54,
+   "t1": 37.48
+  },
+  {
+   "label": "ADHAN MUTED",
+   "time": "0×",
+   "sub": "TONIGHT",
+   "box": true,
+   "t0": 50.06,
+   "t1": 66.41
+  }
+ ]
+}

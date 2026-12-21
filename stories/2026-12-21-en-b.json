@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-21-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "wudu.",
+  "“Forgive",
+  "me.”",
+  "seat."
+ ],
+ "post": {
+  "caption": "Fajr at 35,000 feet. You kept the shade down. ✈️\n\nGate B12, 5:10 a.m. Fajr is at 6:52. “I’ll pray when we land.” A film, then another. You lift the shade: the sun is already up.\n\n“Allah does not charge a soul except [with that within] its capacity.” (2:286)\n\nNo mat, no space? Pray in your seat. Today at Maghrib: wherever you are, pray it on time.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #fajr #travel #muslimtraveler",
+  "youtube_title": "Fajr at 35,000 feet. You kept the shade down ✈️ #islam #salah"
+ },
+ "hook": {
+  "text": "Fajr at 35,000 feet. You kept the shade down.",
+  "gold": [
+   "35,000",
+   "Fajr"
+  ],
+  "t0": 0.3,
+  "t1": 5.3
+ },
+ "verses": [
+  {
+   "text": "“Allah does not charge a soul except [with that within] its capacity.”",
+   "ref": "Surah Al-Baqarah — 2:286",
+   "t0": 31.41,
+   "t1": 42.84
+  }
+ ],
+ "end": {
+  "text": "35,000 feet. Did your prayer stay on the ground?",
+  "gold": "Today at Maghrib: wherever you are, pray it on time.",
+  "t0": 58.31,
+  "goldT0": 59.91,
+  "t1": 66.64
+ },
+ "captions": [
+  [
+   5.4,
+   11.0,
+   "Gate B12. 5:10 a.m. Boarding at 6:40."
+  ],
+  [
+   11.1,
+   14.59,
+   "Fajr is at 6:52. You check twice."
+  ],
+  [
+   14.69,
+   17.34,
+   "“I’ll pray when we land,” you tell yourself."
+  ],
+  [
+   17.44,
+   22.49,
+   "Seat 23A. A film. Then another."
+  ],
+  [
+   22.59,
+   26.39,
+   "You lift the shade. The sun is already up."
+  ],
+  [
+   26.48,
+   30.52,
+   "Fajr came and went, somewhere above the clouds."
+  ],
+  [
+   44.04,
+   48.01,
+   "You land. The first sink you find: wudu."
+  ],
+  [
+   48.11,
+   52.66,
+   "You pray Fajr late. Forehead down. “Forgive me.”"
+  ],
+  [
+   52.76,
+   57.51,
+   "Next flight, you’ll pray in your seat. He only asks what you can."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "airport",
+   "dur": 17.39,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "plane_cabin",
+   "dur": 13.52,
+   "opts": {
+    "time": "dawn",
+    "shade": 0.4
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 12.52
+  },
+  {
+   "scene": "wudu",
+   "dur": 14.57,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.03
+  }
+ ],
+ "hud": [
+  {
+   "label": "ALTITUDE",
+   "time": "35,000 FT",
+   "sub": "FAJR PRAYED: 0",
+   "box": true,
+   "t0": 5.4,
+   "t1": 30.71
+  },
+  {
+   "label": "NEXT FLIGHT",
+   "time": "SEAT 23A",
+   "sub": "FAJR: IN YOUR SEAT",
+   "box": true,
+   "t0": 44.04,
+   "t1": 57.81
+  }
+ ]
+}
