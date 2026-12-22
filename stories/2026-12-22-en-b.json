@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-22-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "gift.",
+  "ease",
+  "“Alhamdulillah.”"
+ ],
+ "post": {
+  "caption": "You came with nothing. Today you complained 9 times. 👶\n\n3:40 p.m., the maternity ward. Your sister’s son, two hours old, 3.1 kilos. His tiny hand opens, and there’s nothing in it. You came like that too. Everything since was a gift.\n\n“For indeed, with hardship [will be] ease.” (94:5)\n\nBefore Maghrib: one “Alhamdulillah” for each complaint.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #gratitude #alhamdulillah #shukr #blessings",
+  "youtube_title": "You came with nothing. You complained 9 times today 👶 #islam #alhamdulillah"
+ },
+ "hook": {
+  "text": "You came with nothing. Today you complained 9 times.",
+  "gold": [
+   "nothing.",
+   "9"
+  ],
+  "t0": 0.3,
+  "t1": 6.12
+ },
+ "verses": [
+  {
+   "text": "“For indeed, with hardship [will be] ease.”",
+   "ref": "Surah Ash-Sharh — 94:5",
+   "t0": 32.51,
+   "t1": 42.41
+  }
+ ],
+ "end": {
+  "text": "You came with nothing. How many “Alhamdulillah” today?",
+  "gold": "Before Maghrib: one “Alhamdulillah” for each complaint.",
+  "t0": 61.26,
+  "goldT0": 62.86,
+  "t1": 69.33
+ },
+ "captions": [
+  [
+   6.22,
+   12.64,
+   "Traffic. Cold coffee. The boss. The Wi‑Fi. Nine."
+  ],
+  [
+   12.74,
+   17.41,
+   "3:40 p.m. The maternity ward. Your sister’s son."
+  ],
+  [
+   17.51,
+   23.2,
+   "3.1 kilos. A little card: “Yusuf.” Two hours old."
+  ],
+  [
+   23.3,
+   27.05,
+   "His tiny hand opens. There’s nothing in it."
+  ],
+  [
+   27.15,
+   31.91,
+   "You came like that too. Everything since was a gift."
+  ],
+  [
+   43.21,
+   47.22,
+   "Outside, the sun is low. You walk slowly."
+  ],
+  [
+   47.32,
+   52.1,
+   "The traffic brought you here. The coffee was warm once."
+  ],
+  [
+   52.2,
+   56.33,
+   "Next to each hardship, an ease you never counted."
+  ],
+  [
+   56.43,
+   60.86,
+   "Nine complaints today. Nine times: “Alhamdulillah.”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "maternity",
+   "dur": 32.21,
+   "opts": {
+    "hand": 0.6,
+    "nurse": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "park",
+   "dur": 18.55,
+   "opts": {
+    "time": "golden",
+    "walk": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.37
+  }
+ ],
+ "hud": [
+  {
+   "label": "COMPLAINTS TODAY",
+   "time": "9",
+   "sub": "ALHAMDULILLAH: 0",
+   "box": true,
+   "t0": 6.22,
+   "t1": 32.01
+  },
+  {
+   "label": "ALHAMDULILLAH TODAY",
+   "time": "9",
+   "sub": "ONE FOR EACH",
+   "box": true,
+   "t0": 43.21,
+   "t1": 60.96
+  }
+ ]
+}

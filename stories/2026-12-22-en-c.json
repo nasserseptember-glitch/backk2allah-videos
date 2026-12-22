@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-22-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Him.",
+  "Him",
+  "first.",
+  "mattered"
+ ],
+ "post": {
+  "caption": "You asked your phone 31 questions today. Allah: none. 🤲\n\n7:40 p.m., fifth floor, battery at 2%. Tomorrow is the interview. Then the stairwell light clicks off. No screen, no one to ask. Only Him.\n\n“Call upon Me; I will respond to you.” (40:60)\n\nTonight, before Isha: raise your hands. Ask Him one thing.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #tawakkul #prayer #allahhearsyou",
+  "youtube_title": "31 questions to your phone. 0 to Allah 🤲 #islam #dua"
+ },
+ "hook": {
+  "text": "You asked your phone 31 questions today. Allah: none.",
+  "gold": [
+   "31",
+   "none."
+  ],
+  "t0": 0.3,
+  "t1": 7.31
+ },
+ "verses": [
+  {
+   "text": "“Call upon Me; I will respond to you.”",
+   "ref": "Surah Ghafir — 40:60",
+   "t0": 35.24,
+   "t1": 45.14
+  }
+ ],
+ "end": {
+  "text": "31 questions to your phone. And to Allah?",
+  "gold": "Tonight, before Isha: raise your hands. Ask Him one thing.",
+  "t0": 66.25,
+  "goldT0": 67.85,
+  "t1": 75.36
+ },
+ "captions": [
+  [
+   7.41,
+   13.31,
+   "Weather. Traffic. “Shawarma near me.” Thirty-one."
+  ],
+  [
+   13.41,
+   20.75,
+   "7:40 p.m. Your building. Fifth floor. Battery: 2%."
+  ],
+  [
+   20.85,
+   24.95,
+   "Tomorrow, the interview. Your stomach is tight."
+  ],
+  [
+   25.05,
+   29.34,
+   "Then the light clicks off. Total dark."
+  ],
+  [
+   29.44,
+   34.64,
+   "No screen. No one to ask. Only Him."
+  ],
+  [
+   45.94,
+   50.57,
+   "You keep climbing. The roof. The cold air."
+  ],
+  [
+   50.67,
+   54.85,
+   "Hands up. You tell Him about tomorrow."
+  ],
+  [
+   54.95,
+   60.63,
+   "No search bar. No waiting. He was listening first."
+  ],
+  [
+   60.73,
+   65.85,
+   "Thirty-one questions today. This one mattered most."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "stairwell",
+   "dur": 34.94,
+   "opts": {
+    "light": 0.714
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "rooftop",
+   "dur": 20.82,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.41
+  }
+ ],
+ "hud": [
+  {
+   "label": "QUESTIONS TO YOUR PHONE",
+   "time": "31",
+   "sub": "DU‘A TO ALLAH: 0",
+   "box": true,
+   "t0": 7.41,
+   "t1": 34.74
+  },
+  {
+   "label": "DU‘A TONIGHT",
+   "time": "1",
+   "sub": "HE HEARD IT",
+   "box": true,
+   "t0": 45.94,
+   "t1": 65.95
+  }
+ ]
+}

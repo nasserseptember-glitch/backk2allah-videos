@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-22-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Him.",
+  "forgiving.",
+  "“Astaghfirullah.”"
+ ],
+ "post": {
+  "caption": "4 car washes this month. 0 for your heart. 🫧\n\nSaturday, 9:12. Foam covers the windshield, the tasbih on the mirror swings, and you remember the same sin from last night. Nobody washed that.\n\n“Indeed, Allah loves those who are constantly repentant.” (2:222)\n\nToday, before Dhuhr: name one sin. Ask Him to wash it away.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tawba #istighfar #repentance #astaghfirullah",
+  "youtube_title": "4 car washes this month. 0 for your heart 🫧 #islam #tawba"
+ },
+ "hook": {
+  "text": "4 car washes this month. 0 for your heart.",
+  "gold": [
+   "4",
+   "0",
+   "heart."
+  ],
+  "t0": 0.3,
+  "t1": 5.55
+ },
+ "verses": [
+  {
+   "text": "“Indeed, Allah loves those who are constantly repentant.”",
+   "ref": "Surah Al-Baqarah — 2:222",
+   "t0": 34.71,
+   "t1": 45.22
+  }
+ ],
+ "end": {
+  "text": "4 washes for the car. And one for your heart?",
+  "gold": "Today, before Dhuhr: name one sin. Ask Him to wash it away.",
+  "t0": 66.81,
+  "goldT0": 68.41,
+  "t1": 76.82
+ },
+ "captions": [
+  [
+   5.65,
+   12.15,
+   "Saturday, 9:12. The car goes in. Foam on the glass."
+  ],
+  [
+   12.25,
+   16.86,
+   "Brushes. Water. You don’t even think about it."
+  ],
+  [
+   16.96,
+   23.8,
+   "Then foam covers everything. The tasbih on the mirror swings."
+  ],
+  [
+   23.9,
+   29.66,
+   "The same sin. Again, last night. Nobody washed that."
+  ],
+  [
+   29.76,
+   34.11,
+   "The car comes out clean. Every single time."
+  ],
+  [
+   46.02,
+   52.18,
+   "An hour later. A fountain in the courtyard. Cold water."
+  ],
+  [
+   52.28,
+   54.84,
+   "You took the tasbih from the mirror."
+  ],
+  [
+   54.94,
+   61.39,
+   "“Astaghfirullah.” Once. Then again. Then a hundred times."
+  ],
+  [
+   61.49,
+   66.41,
+   "He never tires of forgiving. Don’t tire of asking."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "car_wash",
+   "dur": 34.41,
+   "opts": {
+    "led": "blue"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.11
+  },
+  {
+   "scene": "courtyard",
+   "dur": 21.3,
+   "opts": {
+    "time": "dawn",
+    "walk": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.31
+  }
+ ],
+ "hud": [
+  {
+   "label": "CAR WASHES THIS MONTH",
+   "time": "4",
+   "sub": "ISTIGHFAR: 0",
+   "box": true,
+   "t0": 5.65,
+   "t1": 34.21
+  },
+  {
+   "label": "ISTIGHFAR TODAY",
+   "time": "100",
+   "sub": "HEART: WASHING",
+   "box": true,
+   "t0": 46.02,
+   "t1": 66.51
+  }
+ ]
+}
