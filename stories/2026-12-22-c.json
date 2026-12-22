@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-22-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.87,
+  "text": "14 marches jusqu’à sa porte. 2 ans sans les monter.",
+  "gold": [
+   "14",
+   "2 ans"
+  ]
+ },
+ "end": {
+  "text": "14 marches. Combien de temps encore ?",
+  "t0": 62.48,
+  "goldT0": 64.28,
+  "gold": "Ce soir, frappe chez un voisin seul. Dix minutes.",
+  "t1": 70.3
+ },
+ "captions": [
+  [
+   5.95,
+   9.48,
+   "19 h 20. Tu rentres avec tes courses."
+  ],
+  [
+   9.56,
+   16.05,
+   "Troisième étage. Porte 12. Madame Fatma, 79 ans."
+  ],
+  [
+   16.13,
+   20.93,
+   "Veuve depuis deux hivers. Ses enfants vivent loin."
+  ],
+  [
+   21.01,
+   25.92,
+   "Devant sa porte, les mêmes chaussures depuis des semaines."
+  ],
+  [
+   26.0,
+   28.33,
+   "La lumière de l’escalier s’éteint."
+  ],
+  [
+   28.41,
+   33.96,
+   "Dans le noir, à travers la porte : « Ya Rabb… je n’ai personne. »"
+  ],
+  [
+   46.26,
+   49.8,
+   "Tu as frappé. Elle a mis du temps à ouvrir."
+  ],
+  [
+   49.88,
+   53.95,
+   "Sur son balcon, elle te sert un thé trop sucré."
+  ],
+  [
+   54.03,
+   58.43,
+   "Elle dit : « J’avais demandé à Allah que quelqu’un vienne. »"
+  ],
+  [
+   58.51,
+   61.68,
+   "Ce soir, ce quelqu’un, c’était toi."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 34.86,
+   "t1": 45.26,
+   "text": "« Invoquez-Moi, Je vous répondrai. »",
+   "ref": "Sourate Ghâfir — 40:60"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "stairwell",
+   "dur": 34.36,
+   "opts": {
+    "light": 0.79
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "balcony",
+   "dur": 16.32,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.72
+  }
+ ],
+ "hud": [
+  {
+   "label": "VISITES CHEZ MADAME FATMA",
+   "time": "0",
+   "sub": "EN 2 ANS",
+   "box": true,
+   "t0": 0.2,
+   "t1": 33.96
+  },
+  {
+   "label": "VISITES CHEZ MADAME FATMA",
+   "time": "1",
+   "sub": "CE SOIR",
+   "box": true,
+   "t0": 46.26,
+   "t1": 61.98
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "noir,",
+  "personne.",
+  "Allah",
+  "toi.",
+  "frappé."
+ ],
+ "post": {
+  "caption": "14 marches jusqu’à sa porte. 2 ans sans les monter. 🤍\n\n« Invoquez-Moi, Je vous répondrai. » (40:60)\n\nParfois, la réponse à la dua de quelqu’un, c’est toi. Ce soir, frappe chez un voisin seul. Dix minutes.",
+  "hashtags": "#rappel #islam #rappelislamique #voisins #dua #famille #muslim #deen",
+  "youtube_title": "14 marches jusqu’à sa porte. 2 ans sans les monter. #rappel #islam"
+ }
+}

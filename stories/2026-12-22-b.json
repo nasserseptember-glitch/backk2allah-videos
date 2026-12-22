@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-22-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.82,
+  "text": "Depuis l’Aïd : 0 jour de jeûne. Ramadan : dans 48 jours.",
+  "gold": [
+   "0",
+   "48",
+   "Ramadan"
+  ]
+ },
+ "end": {
+  "text": "48 jours. Ton cœur sera prêt ?",
+  "t0": 63.04,
+  "goldT0": 64.84,
+  "gold": "Jeûne ce jeudi. Un seul jour.",
+  "t1": 68.46
+ },
+ "captions": [
+  [
+   6.9,
+   11.31,
+   "Ton corps a oublié la faim. Ton cœur aussi."
+  ],
+  [
+   11.39,
+   16.56,
+   "Ramadan dernier. 18 h 47, la rue de la mosquée."
+  ],
+  [
+   16.64,
+   20.9,
+   "Une table de cent mètres. Des inconnus côte à côte."
+  ],
+  [
+   20.98,
+   24.58,
+   "Tout le monde attend. Une datte devant chacun."
+  ],
+  [
+   24.66,
+   27.98,
+   "L’adhan. Cent mains en même temps."
+  ],
+  [
+   28.06,
+   32.13,
+   "Ce soir-là, tu as promis : « Cette fois, je continue. »"
+  ],
+  [
+   32.21,
+   34.88,
+   "Puis l’Aïd. Puis plus rien."
+  ],
+  [
+   47.18,
+   52.48,
+   "Jeudi, 6 h 15. La cuisine dort encore."
+  ],
+  [
+   52.56,
+   56.85,
+   "Trois dattes. Un verre d’eau. Une intention."
+  ],
+  [
+   56.93,
+   62.24,
+   "Un seul jour. Pour que Ramadan ne te trouve pas endormi."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 35.78,
+   "t1": 46.18,
+   "text": "« Allah n'impose à aucune âme une charge supérieure à sa capacité. »",
+   "ref": "Sourate Al-Baqara — 2:286"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 6.86
+  },
+  {
+   "scene": "iftar",
+   "dur": 28.42,
+   "opts": {
+    "adhan": 0.62
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "kitchen",
+   "dur": 15.96,
+   "opts": {
+    "time": "dawn",
+    "mother": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 6.32
+  }
+ ],
+ "hud": [
+  {
+   "label": "JOURS JEÛNÉS DEPUIS L’AÏD",
+   "time": "0",
+   "sub": "RAMADAN · J-48",
+   "box": true,
+   "t0": 0.2,
+   "t1": 34.88
+  },
+  {
+   "label": "JEÛNE VOLONTAIRE",
+   "time": "1",
+   "sub": "JEUDI",
+   "box": true,
+   "t0": 47.18,
+   "t1": 62.54
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Ramadan",
+  "l’adhan.",
+  "promis",
+  "jour.",
+  "intention."
+ ],
+ "post": {
+  "caption": "Depuis l’Aïd : 0 jour de jeûne. Ramadan : dans 48 jours (inshaAllah). 🌙\n\n« Allah n'impose à aucune âme une charge supérieure à sa capacité. » (2:286)\n\nNe laisse pas Ramadan te trouver endormi. Jeûne ce jeudi. Un seul jour.",
+  "hashtags": "#rappel #islam #rappelislamique #ramadan #jeune #sawm #muslim #deen",
+  "youtube_title": "0 jour de jeûne depuis l’Aïd. Ramadan dans 48 jours. #rappel #islam"
+ }
+}

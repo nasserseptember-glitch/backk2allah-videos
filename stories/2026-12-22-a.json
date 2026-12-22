@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-22-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.69,
+  "text": "200 € en 30 secondes. Et tu as peur de manquer ?",
+  "gold": [
+   "200",
+   "€",
+   "30",
+   "manquer"
+  ]
+ },
+ "end": {
+  "text": "200 € dans ta main. Et tu avais peur ?",
+  "t0": 67.54,
+  "goldT0": 69.34,
+  "gold": "Ce soir, avant de dormir : 33 « Alhamdulillah ».",
+  "t1": 74.97
+ },
+ "captions": [
+  [
+   5.77,
+   12.01,
+   "Mardi, 21 h 40. Le distributeur de la rue Haute."
+  ],
+  [
+   12.09,
+   14.4,
+   "Tu tapes ton code en soufflant."
+  ],
+  [
+   14.48,
+   19.29,
+   "« Le loyer, l’assurance… ça ne suffira jamais. »"
+  ],
+  [
+   19.37,
+   23.19,
+   "Dix billets de vingt. Tu ne comptes même pas."
+  ],
+  [
+   23.27,
+   30.14,
+   "À côté, un homme sur un carton. Un gobelet. Quelques pièces."
+  ],
+  [
+   30.22,
+   33.04,
+   "Une femme lui donne 50 centimes."
+  ],
+  [
+   33.12,
+   39.09,
+   "Il lève les yeux : « Alhamdulillah. Allah me suffit. »"
+  ],
+  [
+   51.39,
+   55.93,
+   "Ton billet dans son gobelet. Son sourire derrière toi."
+  ],
+  [
+   56.01,
+   59.87,
+   "Sous la neige, tu marches vers Isha."
+  ],
+  [
+   59.95,
+   63.51,
+   "À chaque pas : « Alhamdulillah. »"
+  ],
+  [
+   63.59,
+   66.74,
+   "Tu n’as jamais manqué. Pas une seule nuit."
+  ]
+ ],
+ "verses": [
+  {
+   "t0": 39.99,
+   "t1": 50.39,
+   "text": "« Et quiconque place sa confiance en Allah, Il lui suffit. »",
+   "ref": "Sourate At-Talâq — 65:3"
+  }
+ ],
+ "segments": [
+  {
+   "scene": "atm",
+   "dur": 39.49,
+   "opts": {
+    "amount": "200 €",
+    "look": 0.58
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "snow_street",
+   "dur": 16.25,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.33
+  }
+ ],
+ "hud": [
+  {
+   "label": "INQUIÉTUDES AUJOURD’HUI",
+   "time": "14",
+   "sub": "ALHAMDULILLAH : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 39.09
+  },
+  {
+   "label": "ALHAMDULILLAH · CE SOIR",
+   "time": "33",
+   "sub": "SUR LE CHEMIN D’ISHA",
+   "box": true,
+   "t0": 51.39,
+   "t1": 67.04
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Alhamdulillah.",
+  "Allah",
+  "suffit.",
+  "Isha.",
+  "« Alhamdulillah. »"
+ ],
+ "post": {
+  "caption": "200 € en 30 secondes. Et tu as peur de manquer ? 💛\n\n« Et quiconque place sa confiance en Allah, Il lui suffit. » (65:3)\n\nTu as toujours eu de quoi manger ce soir. Ce soir, avant de dormir : 33 « Alhamdulillah ».",
+  "hashtags": "#rappel #islam #rappelislamique #tawakkul #alhamdulillah #rizq #muslim #deen",
+  "youtube_title": "200 € en 30 secondes. Et tu as peur de manquer ? #rappel #islam"
+ }
+}
