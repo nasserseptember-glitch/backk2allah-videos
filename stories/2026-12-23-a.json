@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-23-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 6.71,
+  "text": "Ton grand-père a 83 ans. Tu l’as vu 3 fois en 6 ans.",
+  "gold": [
+   "83",
+   "3 fois",
+   "6 ans."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 37.67,
+   "t1": 47.57,
+   "text": "« La vie présente n'est que jouissance trompeuse. »",
+   "ref": "Sourate Al-Hadîd — 57:20"
+  }
+ ],
+ "end": {
+  "text": "83 ans. Combien de visites encore ?",
+  "t0": 68.84,
+  "goldT0": 70.64,
+  "gold": "Appelle tes grands-parents aujourd’hui, avant Asr.",
+  "t1": 75.7
+ },
+ "captions": [
+  [
+   6.79,
+   13.05,
+   "Samedi, 17 h 50. Le chemin de pierre du village."
+  ],
+  [
+   13.13,
+   16.98,
+   "Tu as pris la route d’un coup. Sans prévenir."
+  ],
+  [
+   17.06,
+   23.63,
+   "« Le travail, les enfants… l’an prochain. » Six fois."
+  ],
+  [
+   23.71,
+   28.22,
+   "Le minaret s’allume. C’est l’heure de Maghrib."
+  ],
+  [
+   28.3,
+   33.41,
+   "Un voisin te reconnaît : « Il dit ton nom à chaque prière. »"
+  ],
+  [
+   33.49,
+   36.67,
+   "Chaque prière. Pendant six ans."
+  ],
+  [
+   49.07,
+   54.57,
+   "Le lendemain matin, il bêche déjà. Ses mains tremblent un peu."
+  ],
+  [
+   54.65,
+   59.28,
+   "Tu t’agenouilles. Vous plantez ensemble."
+  ],
+  [
+   59.36,
+   63.59,
+   "Il sourit : « Je savais qu’Allah te ramènerait. »"
+  ],
+  [
+   63.67,
+   67.84,
+   "Il ne t’a rien reproché. Il t’a attendu."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "village",
+   "dur": 37.17,
+   "opts": {
+    "time": "dusk"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "garden",
+   "dur": 19.77,
+   "opts": {
+    "plant": 0.35
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.76
+  }
+ ],
+ "hud": [
+  {
+   "label": "VISITES CHEZ GRAND-PÈRE · 6 ANS",
+   "time": "3",
+   "sub": "SES DUAS POUR TOI : CHAQUE PRIÈRE",
+   "box": true,
+   "t0": 0.2,
+   "t1": 36.77
+  },
+  {
+   "label": "AU JARDIN AVEC LUI",
+   "time": "4",
+   "sub": "VISITES · INCHALLAH PAS LA DERNIÈRE",
+   "box": true,
+   "t0": 49.07,
+   "t1": 67.94
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Maghrib.",
+  "prière.",
+  "Allah",
+  "attendu.",
+  "ensemble."
+ ],
+ "post": {
+  "caption": "Ton grand-père a 83 ans. Tu l’as vu 3 fois en 6 ans. 🤍\n\n« La vie présente n'est que jouissance trompeuse. » (57:20)\n\nIl dit ton nom à chaque prière. Appelle tes grands-parents aujourd’hui, avant Asr.",
+  "hashtags": "#rappel #islam #rappelislamique #famille #silaturrahim #grandsparents #muslim #deen",
+  "youtube_title": "Ton grand-père a 83 ans. Tu l’as vu 3 fois en 6 ans. #rappel #islam"
+ }
+}

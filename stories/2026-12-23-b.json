@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-23-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.66,
+  "text": "Ton fils a 40 minutes. Tu ne connais pas l’adhan.",
+  "gold": [
+   "40",
+   "minutes.",
+   "l’adhan."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 39.0,
+   "t1": 48.9,
+   "text": "« Ton Seigneur ne t'a ni abandonné, ni détesté. »",
+   "ref": "Sourate Ad-Duhâ — 93:3"
+  }
+ ],
+ "end": {
+  "text": "40 minutes de vie. Et toi, tu connais les mots ?",
+  "t0": 68.76,
+  "goldT0": 70.56,
+  "gold": "Apprends l’adhan : une phrase par jour, dès ce soir.",
+  "t1": 76.52
+ },
+ "captions": [
+  [
+   4.74,
+   10.64,
+   "Hôpital, 3 h 20. L’ascenseur monte à la maternité."
+  ],
+  [
+   11.14,
+   16.97,
+   "Troisième berceau. Un bracelet : « Ilyes ». Ton fils."
+  ],
+  [
+   17.05,
+   20.35,
+   "L’infirmière sourit : « Vous lui faites l’adhan ? »"
+  ],
+  [
+   20.43,
+   23.39,
+   "« Allahu akbar… » Puis plus rien."
+  ],
+  [
+   23.47,
+   27.86,
+   "Le reste s’est effacé. Depuis le collège."
+  ],
+  [
+   27.94,
+   34.03,
+   "À côté, un père murmure l’adhan à sa fille. Sans hésiter."
+  ],
+  [
+   34.11,
+   38.0,
+   "Tu as oublié Ses mots. Et Il t’a donné un fils."
+  ],
+  [
+   50.4,
+   54.86,
+   "Fajr, 7 h 02. La cour de la mosquée."
+  ],
+  [
+   54.94,
+   60.21,
+   "Le muezzin appelle. Tu répètes chaque phrase, tout bas."
+  ],
+  [
+   60.29,
+   63.52,
+   "Le soir, tu te penches vers Ilyes."
+  ],
+  [
+   63.6,
+   67.76,
+   "Ta voix tremble. Mais tu vas jusqu’au bout."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "elevator",
+   "dur": 11.14,
+   "opts": {
+    "time": "night",
+    "floors": [
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "scene": "maternity",
+   "dur": 27.36,
+   "opts": {
+    "time": "night",
+    "hand": 0.8,
+    "clock": "03:24",
+    "nurse": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "courtyard",
+   "dur": 18.36,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.66
+  }
+ ],
+ "hud": [
+  {
+   "label": "ADHAN · PHRASES CONNUES",
+   "time": "1 / 15",
+   "sub": "ILYES : 40 MIN",
+   "box": true,
+   "t0": 0.2,
+   "t1": 38.1
+  },
+  {
+   "label": "ADHAN · PHRASES CONNUES",
+   "time": "15 / 15",
+   "sub": "À L’OREILLE D’ILYES",
+   "box": true,
+   "t0": 50.4,
+   "t1": 67.86
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "fils.",
+  "Fajr,",
+  "bout.",
+  "Ses"
+ ],
+ "post": {
+  "caption": "Ton fils a 40 minutes. Tu ne connais pas l’adhan. 🤍\n\n« Ton Seigneur ne t'a ni abandonné, ni détesté. » (93:3)\n\nIl n’est jamais trop tard pour réapprendre. Apprends l’adhan : une phrase par jour, dès ce soir.",
+  "hashtags": "#rappel #islam #rappelislamique #adhan #papa #paternite #muslim #deen",
+  "youtube_title": "Ton fils a 40 minutes. Tu ne connais pas l’adhan. #rappel #islam"
+ }
+}
