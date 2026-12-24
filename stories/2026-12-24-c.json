@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-24-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.5,
+  "text": "Résolution 2026 : apprendre Al-Mulk. Versets appris : 0.",
+  "gold": [
+   "2026",
+   "Al-Mulk.",
+   "0."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 33.49,
+   "t1": 41.99,
+   "text": "« À côté de la difficulté est, certes, une facilité. »",
+   "ref": "Sourate Ash-Sharh — 94:5-6"
+  }
+ ],
+ "end": {
+  "text": "7 jours avant 2027. Et Al-Mulk ?",
+  "t0": 60.13,
+  "goldT0": 61.93,
+  "gold": "Un verset par jour. Le premier, ce soir après Isha.",
+  "t1": 67.33
+ },
+ "captions": [
+  [
+   5.58,
+   9.6,
+   "Porte B12, 6 h 05. Tu rentres pour les vacances."
+  ],
+  [
+   9.68,
+   13.47,
+   "Dans ton téléphone, une note du 1er janvier."
+  ],
+  [
+   13.55,
+   17.34,
+   "« Apprendre Al-Mulk. » Trente versets. Zéro."
+  ],
+  [
+   17.82,
+   21.37,
+   "Le hublot s’ouvre sur une mer de nuages."
+  ],
+  [
+   21.45,
+   24.71,
+   "Sur l’écran : temps restant 4 h 12."
+  ],
+  [
+   24.79,
+   28.58,
+   "358 jours sont passés. Plus vite que ce vol."
+  ],
+  [
+   28.66,
+   32.51,
+   "Tu t’étais dit : « C’est trop dur pour moi. »"
+  ],
+  [
+   43.09,
+   47.49,
+   "Samedi, au fond de la halaqa. Les enfants te regardent."
+  ],
+  [
+   47.57,
+   51.83,
+   "Ton doigt suit la première ligne, lettre par lettre."
+  ],
+  [
+   51.91,
+   55.7,
+   "Un verset. Puis deux. Ta voix tremble moins."
+  ],
+  [
+   55.78,
+   59.45,
+   "Il reste sept jours. Assez pour commencer."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "airport",
+   "dur": 17.82,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "plane_cabin",
+   "dur": 15.17,
+   "opts": {
+    "time": "dawn",
+    "shade": 0.05
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "halaqa",
+   "dur": 17.14,
+   "opts": {
+    "time": "evening"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "hud": [
+  {
+   "label": "RÉSOLUTION 2026 · AL-MULK",
+   "time": "0 / 30",
+   "sub": "JOURS RESTANTS : 7",
+   "box": true,
+   "t0": 0.2,
+   "t1": 32.59
+  },
+  {
+   "label": "AL-MULK · VERSETS APPRIS",
+   "time": "2 / 30",
+   "sub": "JOURS RESTANTS : 7",
+   "box": true,
+   "t0": 43.09,
+   "t1": 59.53
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Al-Mulk.",
+  "Al-Mulk",
+  "facilité.",
+  "commencer.",
+  "verset."
+ ],
+ "post": {
+  "caption": "Résolution 2026 : apprendre Al-Mulk. Versets appris : 0. 📖\n\n« À côté de la difficulté est, certes, une facilité. » (94:5-6)\n\nIl reste 7 jours. Assez pour commencer : un verset par jour, le premier ce soir après Isha.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #almulk #resolution2027 #muslim #deen",
+  "youtube_title": "Résolution 2026 : apprendre Al-Mulk. Versets appris : 0. #rappel #islam"
+ }
+}

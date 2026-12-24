@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-24-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.5,
+  "text": "5 nuits jusqu’à 3 h cette semaine. Pour Allah : 0 minute.",
+  "gold": [
+   "5",
+   "nuits",
+   "0",
+   "minute."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 34.76,
+   "t1": 44.4,
+   "text": "« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. »",
+   "ref": "Sourate Adh-Dhâriyât — 51:17-18"
+  }
+ ],
+ "end": {
+  "text": "5 nuits pour le monde. Et une pour Lui ?",
+  "t0": 60.81,
+  "goldT0": 62.61,
+  "gold": "Cette nuit, lève-toi dix minutes avant Fajr. Pour Lui.",
+  "t1": 68.19
+ },
+ "captions": [
+  [
+   5.58,
+   9.84,
+   "Mercredi, 1 h 40. Le thé est froid depuis longtemps."
+  ],
+  [
+   9.92,
+   13.94,
+   "On parle de foot. Puis des autres. Puis de rien."
+  ],
+  [
+   14.02,
+   17.22,
+   "« Encore un dernier. » Trois fois."
+  ],
+  [
+   17.7,
+   21.25,
+   "2 h 50. Tu montes l’escalier sans bruit."
+  ],
+  [
+   21.33,
+   24.82,
+   "La minuterie s’éteint. Le noir complet."
+  ],
+  [
+   24.9,
+   29.3,
+   "Derrière la porte du voisin, une voix douce. Il récite."
+  ],
+  [
+   29.38,
+   33.78,
+   "Le vieux Ahmed, 78 ans. Debout pour Allah, à l’heure où tu rentres."
+  ],
+  [
+   45.5,
+   48.82,
+   "La nuit suivante, tu rentres à 23 h."
+  ],
+  [
+   48.9,
+   52.69,
+   "Réveil à 5 h 10. L’eau froide sur le visage."
+  ],
+  [
+   52.77,
+   56.56,
+   "Deux rak’as avant Fajr. Personne ne te voit."
+  ],
+  [
+   56.64,
+   60.13,
+   "Juste toi. Et Celui qui ne dort jamais."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "cafe",
+   "dur": 17.7,
+   "opts": {
+    "friends": 3
+   }
+  },
+  {
+   "scene": "stairwell",
+   "dur": 16.56,
+   "opts": {
+    "light": 0.45
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.94
+  },
+  {
+   "scene": "wudu",
+   "dur": 15.41,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.18
+  }
+ ],
+ "hud": [
+  {
+   "label": "NUITS JUSQU'À 3 H · CETTE SEMAINE",
+   "time": "5",
+   "sub": "POUR ALLAH : 0 MIN",
+   "box": true,
+   "t0": 0.2,
+   "t1": 33.86
+  },
+  {
+   "label": "AVANT FAJR · CETTE NUIT",
+   "time": "10 MIN",
+   "sub": "2 RAK'AS",
+   "box": true,
+   "t0": 45.5,
+   "t1": 60.21
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah,",
+  "Allah",
+  "Fajr.",
+  "récite.",
+  "Lui",
+  "jamais."
+ ],
+ "post": {
+  "caption": "5 nuits jusqu’à 3 h cette semaine. Pour Allah : 0 minute. 🌙\n\n« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. » (51:17-18)\n\nCette nuit, lève-toi dix minutes avant Fajr. Deux rak’as. Juste toi et Lui.",
+  "hashtags": "#rappel #islam #rappelislamique #tahajjud #fajr #qiyam #muslim #deen",
+  "youtube_title": "5 nuits jusqu’à 3 h. Pour Allah : 0 minute. #rappel #islam"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-24-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.77,
+  "text": "52 minutes d’attente aujourd’hui. 0 dhikr.",
+  "gold": [
+   "52",
+   "minutes",
+   "0",
+   "dhikr."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 34.08,
+   "t1": 42.58,
+   "text": "« N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? »",
+   "ref": "Sourate Ar-Raʿd — 13:28"
+  }
+ ],
+ "end": {
+  "text": "52 minutes d’attente. Et pour Allah ?",
+  "t0": 60.28,
+  "goldT0": 62.08,
+  "gold": "Ta prochaine attente : 33 Subhân Allah. Dès aujourd’hui.",
+  "t1": 67.68
+ },
+ "captions": [
+  [
+   4.85,
+   9.25,
+   "11 h 20. Le tunnel de lavage. Quatre minutes sans bouger."
+  ],
+  [
+   9.33,
+   12.65,
+   "Ton pouce cherche déjà le téléphone."
+  ],
+  [
+   12.73,
+   16.81,
+   "La file à la poste. Le feu rouge. Le micro-ondes."
+  ],
+  [
+   16.89,
+   20.38,
+   "52 minutes à attendre. Rien pour Allah."
+  ],
+  [
+   20.46,
+   24.66,
+   "La mousse recouvre le pare-brise. Plus rien dehors."
+  ],
+  [
+   24.74,
+   29.06,
+   "Seul le tasbih de ton père se balance au rétroviseur."
+  ],
+  [
+   29.14,
+   33.1,
+   "Tu le prends. Subhân Allah. Une fois. Puis dix."
+  ],
+  [
+   43.68,
+   47.88,
+   "Le soir, chez le coiffeur. Trois clients avant toi."
+  ],
+  [
+   47.96,
+   51.1,
+   "Le téléphone reste dans ta poche."
+  ],
+  [
+   51.18,
+   55.44,
+   "Trente-trois. Puis trente-trois. Puis trente-quatre."
+  ],
+  [
+   55.52,
+   59.6,
+   "Pour la première fois, l’attente ne t’a pas vidé."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "car_wash",
+   "dur": 33.58,
+   "opts": {
+    "led": "blue"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "barbershop",
+   "dur": 16.7,
+   "opts": {
+    "time": "evening",
+    "hold": "tasbih"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "TEMPS D'ATTENTE AUJOURD'HUI",
+   "time": "52 MIN",
+   "sub": "DHIKR : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 33.18
+  },
+  {
+   "label": "DHIKR · EN ATTENDANT",
+   "time": "100",
+   "sub": "TÉLÉPHONE : DANS LA POCHE",
+   "box": true,
+   "t0": 43.68,
+   "t1": 59.68
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah.",
+  "Allah",
+  "tasbih",
+  "Subhân",
+  "cœurs",
+  "poche."
+ ],
+ "post": {
+  "caption": "52 minutes d’attente aujourd’hui. 0 dhikr. 🤍\n\n« N’est-ce point par l’évocation d’Allah que se tranquillisent les cœurs ? » (13:28)\n\nLe tunnel de lavage, la file, le feu rouge… Ta prochaine attente : 33 Subhân Allah. Dès aujourd’hui.",
+  "hashtags": "#rappel #islam #rappelislamique #dhikr #tasbih #muslim #deen #coran",
+  "youtube_title": "52 minutes d’attente aujourd’hui. 0 dhikr. #rappel #islam"
+ }
+}
