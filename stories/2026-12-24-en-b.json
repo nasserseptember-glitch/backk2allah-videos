@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-24-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "brother.”",
+  "Isha.",
+  "whole",
+  "time."
+ ],
+ "post": {
+  "caption": "0 messages tonight. Allah never left you on “seen.” 🤍\n\n11:10 p.m., every window lit but yours. At the ATM you meet a man on cardboard, alone like you. “Allah is with us, brother.”\n\n“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].” (93:3)\n\nTonight, before you sleep: two rak‘ahs. Tell Him everything.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #loneliness #dua #isha #allahisnear",
+  "youtube_title": "0 messages tonight. Allah never left you on seen 🤍 #islam #quran"
+ },
+ "hook": {
+  "text": "0 messages tonight. Allah never left you on “seen.”",
+  "gold": [
+   "0",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 4.83
+ },
+ "verses": [
+  {
+   "text": "“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].”",
+   "ref": "Surah Ad-Duha — 93:3",
+   "t0": 33.25,
+   "t1": 43.15
+  }
+ ],
+ "end": {
+  "text": "0 messages tonight. And Allah?",
+  "gold": "Tonight, before you sleep: two rak‘ahs. Tell Him everything.",
+  "t0": 59.82,
+  "goldT0": 61.42,
+  "t1": 67.96
+ },
+ "captions": [
+  [
+   4.93,
+   9.76,
+   "11:10 p.m. Every window on this street is lit."
+  ],
+  [
+   9.86,
+   14.45,
+   "Families. Tables. Laughter. You’re at an ATM."
+  ],
+  [
+   14.55,
+   18.98,
+   "Your last message: “anyone free tonight?” Seen by 4."
+  ],
+  [
+   19.08,
+   23.05,
+   "Then you notice him. Cardboard. A paper cup."
+  ],
+  [
+   23.15,
+   27.46,
+   "Same street. Same cold. Same night alone."
+  ],
+  [
+   27.56,
+   32.75,
+   "You give him the 20. He says: “Allah is with us, brother.”"
+  ],
+  [
+   43.65,
+   47.26,
+   "You walk home slower. The snow is fresh."
+  ],
+  [
+   47.36,
+   51.47,
+   "Footprints ahead of you. Someone went to Isha."
+  ],
+  [
+   51.57,
+   55.28,
+   "You follow them. The green light of the minaret."
+  ],
+  [
+   55.38,
+   59.32,
+   "No one texted back. He was there the whole time."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "atm",
+   "dur": 32.95,
+   "opts": {
+    "amount": "20 €",
+    "look": 0.579
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.5
+  },
+  {
+   "scene": "snow_street",
+   "dur": 16.07,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.84
+  }
+ ],
+ "hud": [
+  {
+   "label": "MESSAGES TONIGHT",
+   "time": "0",
+   "sub": "SEEN BY 4",
+   "box": true,
+   "t0": 4.93,
+   "t1": 32.75
+  },
+  {
+   "label": "ISHA TONIGHT",
+   "time": "1",
+   "sub": "HE WAS THERE",
+   "box": true,
+   "t0": 43.65,
+   "t1": 59.32
+  }
+ ]
+}

@@ -34,6 +34,13 @@ Elke video vertelt één echt, klein verhaal, geen losse spreuken. Controleer el
 6. **De decors dienen het verhaal.** Kies de decors die bij dit verhaal horen (bv. `hospital` voor ouders, `study` voor de Koran, `office` voor werk boven gebed, `train` voor scrollen, `park` voor de tijd die voorbijgaat, `kitchen` voor Fajr/suhoor, `wudu` voor de stap naar het gebed, `desert` voor bezinning) en laat elke scène één stap van het verhaal tonen.
 Test: als je de hook en de laatste gouden zin wegneemt, moet het verhaal nog steeds een begin, een kantelpunt en een einde hebben.
 
+## ALTIJD 3 VIDEO'S PER DAG (wens van de gebruiker 24/12) — gaat vóór "plan niets half in"
+Elke dag worden per account 3 video's gemaakt en ingepland, ook als de stem niet lukt.
+- Lukt Speko niet (geen krediet, verkeerde provider), gebruik dan **ElevenLabs** (connector): `creative_generate_speech`, model `eleven_multilingual_v2`, voor de hele vertelling in één take (regels gescheiden door een lege regel). De `words`-tijdstempels in `creative_get_flow_run_status` geven per vertelregel [start, eind] voor de segs. Stemmen: Charon-rol → "Octavius - Deep, Warm & Calm Narrator" (`OMCB2ADMp3u6hVkSlUNz`), Puck-rol → "Matt - Natural, Restful, Gentle, Warm" (`PWJZIB053RxeJa0GQo0W`); ook de afsluiterzin ("Subscribe for more Islamic reminders. Back to Allah.") in dezelfde stem.
+  ElevenLabs-bestanden (`elevenlabsusercontent.com`) kunnen vanuit de cloud-sessie niet gedownload worden: render de video lokaal, push hem op de media-branch, koppel de raw-URL met `creative_attach_reference_file` en doe de mix (vo_mix-logica + afsluiter) in de ElevenLabs-sandbox; een sandbox-node die de eindvideo doorgeeft levert een `download_url` die Metricool overneemt.
+- Lukt geen enkele stem: render en plan de video's **zonder voice-over** (alleen geluidsdecor) en meld dat.
+- Zijn de vaste uren al voorbij, plan dan zo snel mogelijk (± 20–30 min uit elkaar) in plaats van de video's over te slaan.
+
 ## Dagelijkse routine (3 video's per dag: 10:00, 18:00 en 20:00)
 
 0. **Verzoeken van de gebruiker:** kijk of `requests/<datum van vandaag>.md` bestaat. Zo ja: volg dat verzoek voor de video die erin staat (onderwerp, tijd, stem) — dat gaat vóór de gewone variatieregels. De andere video's van die dag blijven vrij.

@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-24-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah.",
+  "Jumu‘ah.”",
+  "can’t.",
+  "7th."
+ ],
+ "post": {
+  "caption": "Allah called you 6 Fridays in a row. You were in a meeting. 🕌\n\nThursday night, alone at the office. A photo of Grandpa’s village on the desk, where everything stopped for Jumu‘ah.\n\n“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu‘ah [Friday], then proceed to the remembrance of Allah and leave trade.” (62:9)\n\nTomorrow is Friday. At 12:45, close the laptop. Go.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #jumuah #friday #jummahmubarak #salah",
+  "youtube_title": "6 Fridays in a meeting. Tomorrow is Jumu‘ah 🕌 #islam #jumuah"
+ },
+ "hook": {
+  "text": "Allah called you 6 Fridays in a row. You were in a meeting.",
+  "gold": [
+   "6",
+   "meeting."
+  ],
+  "t0": 0.3,
+  "t1": 6.78
+ },
+ "verses": [
+  {
+   "text": "“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade.”",
+   "ref": "Surah Al-Jumu'ah — 62:9",
+   "t0": 40.85,
+   "t1": 57.81
+  }
+ ],
+ "end": {
+  "text": "6 Fridays in a meeting. And tomorrow?",
+  "gold": "Tomorrow is Friday. At 12:45, close the laptop. Go.",
+  "t0": 77.24,
+  "goldT0": 78.84,
+  "t1": 86.71
+ },
+ "captions": [
+  [
+   6.88,
+   12.71,
+   "Thursday, 9:40 p.m. The office is empty. You’re not."
+  ],
+  [
+   12.81,
+   17.68,
+   "Tomorrow is Friday. Another deadline at 1 p.m."
+  ],
+  [
+   17.78,
+   22.58,
+   "Your calendar says “busy.” It always does."
+  ],
+  [
+   22.68,
+   26.7,
+   "A photo on your desk. Grandpa’s village."
+  ],
+  [
+   26.8,
+   30.36,
+   "Friday noon there, the whole village stopped."
+  ],
+  [
+   30.46,
+   35.94,
+   "Shops closed. Old men in white. Kids running ahead."
+  ],
+  [
+   36.04,
+   40.35,
+   "Nobody was too busy for Allah. Nobody."
+  ],
+  [
+   58.31,
+   64.5,
+   "You open the calendar. Friday, 12:45 to 2:00."
+  ],
+  [
+   64.6,
+   69.54,
+   "You type one word: “Jumu‘ah.” You don’t explain."
+  ],
+  [
+   69.64,
+   73.05,
+   "The deadline can move. This one can’t."
+  ],
+  [
+   73.15,
+   76.74,
+   "6 Fridays missed. Tomorrow is the 7th."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "office",
+   "dur": 26.7,
+   "opts": {
+    "screen": "mail"
+   }
+  },
+  {
+   "scene": "village",
+   "dur": 13.85,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 17.56
+  },
+  {
+   "scene": "courtyard",
+   "dur": 18.83,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.17
+  }
+ ],
+ "hud": [
+  {
+   "label": "JUMU‘AHS MISSED",
+   "time": "6",
+   "sub": "MEETINGS ATTENDED: 6",
+   "box": true,
+   "t0": 6.88,
+   "t1": 40.35
+  },
+  {
+   "label": "FRIDAY 25 DEC",
+   "time": "12:45",
+   "sub": "BLOCKED: JUMU‘AH",
+   "box": true,
+   "t0": 58.31,
+   "t1": 76.74
+  }
+ ]
+}
