@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-25-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.96,
+  "text": "8 fois « sale pluie » aujourd’hui. 0 Astaghfirullah.",
+  "gold": [
+   "8",
+   "fois",
+   "pluie",
+   "0",
+   "Astaghfirullah."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 37.52,
+   "t1": 47.42,
+   "text": "« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu'Il vous envoie du ciel des pluies abondantes. »",
+   "ref": "Sourate Nûh — 71:10-11"
+  }
+ ],
+ "end": {
+  "text": "8 fois « sale pluie ». Et pour Allah ?",
+  "t0": 67.52,
+  "goldT0": 69.32,
+  "gold": "À la prochaine pluie : Astaghfirullah. Dès ce soir.",
+  "t1": 74.92
+ },
+ "captions": [
+  [
+   5.04,
+   9.36,
+   "18 h 05. L’abribus. Le bus a douze minutes de retard."
+  ],
+  [
+   9.44,
+   13.29,
+   "« Sale pluie. » La huitième fois aujourd’hui."
+  ],
+  [
+   13.37,
+   17.28,
+   "Ton téléphone vibre. Jeddi, depuis le village."
+  ],
+  [
+   17.36,
+   21.09,
+   "« Ici, pas une goutte depuis quatre mois. »"
+  ],
+  [
+   21.17,
+   24.72,
+   "« Le puits est presque vide, mon fils. »"
+  ],
+  [
+   24.8,
+   28.53,
+   "« Chaque soir, on demande pardon à Allah. »"
+  ],
+  [
+   28.61,
+   32.16,
+   "Tu regardes tomber ce que tu maudissais."
+  ],
+  [
+   32.24,
+   36.62,
+   "Tu murmures : Astaghfirullah. Pour toi. Puis pour eux."
+  ],
+  [
+   48.72,
+   52.74,
+   "Trois jours plus tard, Jeddi t’appelle en vidéo."
+  ],
+  [
+   52.82,
+   56.84,
+   "Derrière lui, les enfants courent sur le chemin."
+  ],
+  [
+   56.92,
+   60.12,
+   "« Il a plu cette nuit, mon fils. »"
+  ],
+  [
+   60.2,
+   63.52,
+   "Chez toi, la pluie ne t’énerve plus."
+  ],
+  [
+   63.6,
+   66.92,
+   "Elle te rappelle de demander pardon."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "bus_stop",
+   "dur": 37.02,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.4
+  },
+  {
+   "scene": "village",
+   "dur": 18.9,
+   "opts": {
+    "time": "dusk"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "« SALE PLUIE » · AUJOURD’HUI",
+   "time": "8",
+   "sub": "ASTAGHFIRULLAH : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 36.62
+  },
+  {
+   "label": "ASTAGHFIRULLAH · CETTE SEMAINE",
+   "time": "700",
+   "sub": "« SALE PLUIE » : 0",
+   "box": true,
+   "t0": 48.72,
+   "t1": 67.0
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah.",
+  "Allah",
+  "Astaghfirullah.",
+  "pardon.",
+  "Pardonneur,"
+ ],
+ "post": {
+  "caption": "8 fois « sale pluie » aujourd’hui. 0 Astaghfirullah. 🌧️\n\n« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu’Il vous envoie du ciel des pluies abondantes. » (71:10-11)\n\nAilleurs, on attend cette pluie depuis des mois. À la prochaine pluie : Astaghfirullah. Dès ce soir.",
+  "hashtags": "#rappel #islam #rappelislamique #istighfar #astaghfirullah #pluie #muslim #deen",
+  "youtube_title": "8 fois « sale pluie ». 0 Astaghfirullah. #rappel #islam"
+ }
+}

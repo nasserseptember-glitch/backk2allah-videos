@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-25-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.1,
+  "text": "20 secondes de turbulences. 12 fois « Yâ Allah ». Hier : 0.",
+  "gold": [
+   "20",
+   "secondes",
+   "12",
+   "Allah",
+   "0."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 37.11,
+   "t1": 45.21,
+   "text": "« Souvenez-vous de Moi, Je vous récompenserai. »",
+   "ref": "Sourate Al-Baqara — 2:152"
+  }
+ ],
+ "end": {
+  "text": "12 fois dans la peur. Et dans le calme ?",
+  "t0": 61.38,
+  "goldT0": 63.18,
+  "gold": "Ce soir, au calme : appelle-Le. Sans attendre la peur.",
+  "t1": 68.78
+ },
+ "captions": [
+  [
+   5.18,
+   9.26,
+   "1 h 40. Vol de nuit. Ta série sur le petit écran."
+  ],
+  [
+   9.34,
+   13.07,
+   "Épisode 4. Le plateau-repas. Les écouteurs."
+  ],
+  [
+   13.15,
+   16.7,
+   "Puis l’avion tombe. Une fois. Deux fois."
+  ],
+  [
+   16.78,
+   20.86,
+   "Les verres glissent. Quelqu’un crie derrière toi."
+  ],
+  [
+   20.94,
+   24.73,
+   "Tes mains serrent l’accoudoir. « Yâ Allah. »"
+  ],
+  [
+   24.81,
+   28.95,
+   "Vingt secondes. Puis le calme. Le signal s’éteint."
+  ],
+  [
+   29.03,
+   32.99,
+   "Ta main repart déjà vers l’écran. Tu t’arrêtes."
+  ],
+  [
+   33.07,
+   36.21,
+   "Hier, pas une seule fois Son nom."
+  ],
+  [
+   46.51,
+   50.0,
+   "7 h 10. L’autoroute. Le ciel est calme."
+  ],
+  [
+   50.08,
+   53.28,
+   "Personne ne crie. Rien ne tremble."
+  ],
+  [
+   53.36,
+   56.85,
+   "Et pourtant, tu dis : « Subhân Allah. »"
+  ],
+  [
+   56.93,
+   60.78,
+   "Pas parce que tu as peur. Parce qu’Il est là."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "plane_cabin",
+   "dur": 36.61,
+   "opts": {
+    "time": "night",
+    "shade": 0.08
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.6
+  },
+  {
+   "scene": "highway",
+   "dur": 14.97,
+   "opts": {
+    "time": "dawn",
+    "truckSpeed": 0.6
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "TURBULENCES · 20 S",
+   "time": "12",
+   "sub": "« YÂ ALLAH » · HIER : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 36.21
+  },
+  {
+   "label": "ROUTE CALME · CE MATIN",
+   "time": "33",
+   "sub": "SUBHÂN ALLAH",
+   "box": true,
+   "t0": 46.51,
+   "t1": 60.86
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah.",
+  "Allah",
+  "Subhân",
+  "Son",
+  "Moi,",
+  "Il"
+ ],
+ "post": {
+  "caption": "20 secondes de turbulences. 12 fois « Yâ Allah ». Hier : 0. ✈️\n\n« Souvenez-vous de Moi, Je vous récompenserai. » (2:152)\n\nOn L’appelle quand l’avion tombe. Et quand tout est calme ? Ce soir, au calme : appelle-Le. Sans attendre la peur.",
+  "hashtags": "#rappel #islam #rappelislamique #dhikr #subhanallah #voyage #muslim #deen",
+  "youtube_title": "20 secondes de turbulences. 12 fois « Yâ Allah ». Hier : 0. #rappel"
+ }
+}

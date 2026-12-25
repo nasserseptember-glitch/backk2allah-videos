@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-25-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.02,
+  "text": "38 messages sur Karim dans le groupe. 0 dua pour lui.",
+  "gold": [
+   "38",
+   "messages",
+   "0",
+   "dua"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 32.76,
+   "t1": 41.06,
+   "text": "« Allah aime ceux qui se repentent. »",
+   "ref": "Sourate Al-Baqara — 2:222"
+  }
+ ],
+ "end": {
+  "text": "38 messages sur lui. Et pour Allah ?",
+  "t0": 61.56,
+  "goldT0": 63.36,
+  "gold": "Ce soir : une dua pour celui dont tu as ri.",
+  "t1": 68.96
+ },
+ "captions": [
+  [
+   5.1,
+   8.95,
+   "22 h 47. Métro ligne 2. Le groupe s’enflamme."
+  ],
+  [
+   9.03,
+   12.23,
+   "Karim a encore raté son entretien."
+  ],
+  [
+   12.31,
+   16.1,
+   "Une blague. Puis une capture. Puis un audio."
+  ],
+  [
+   16.18,
+   19.67,
+   "Tout le monde rit. Toi, tu en rajoutes."
+  ],
+  [
+   19.75,
+   23.48,
+   "Puis une ligne s’affiche : « Karim écrit… »"
+  ],
+  [
+   23.56,
+   27.7,
+   "« Je suis dans le groupe, les gars. Je lis tout. »"
+  ],
+  [
+   27.78,
+   31.86,
+   "Le métro s’arrête. Ton pouce, lui, ne bouge plus."
+  ],
+  [
+   42.36,
+   45.56,
+   "Tu descends à sa station. 23 h 30."
+  ],
+  [
+   45.64,
+   49.6,
+   "Quatrième étage. Porte 12. La lumière s’éteint."
+  ],
+  [
+   49.68,
+   53.23,
+   "Tu rallumes. Ton cœur cogne. Tu frappes."
+  ],
+  [
+   53.31,
+   56.8,
+   "« Pardon, Karim. Pour tout le groupe. »"
+  ],
+  [
+   56.88,
+   60.96,
+   "Dans le métro du retour, une seule dua. Pour lui."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "train",
+   "dur": 32.26,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "stairwell",
+   "dur": 19.3,
+   "opts": {
+    "light": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "MESSAGES SUR KARIM · CE SOIR",
+   "time": "38",
+   "sub": "DUA POUR LUI : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 31.86
+  },
+  {
+   "label": "POUR KARIM · CE SOIR",
+   "time": "1 DUA",
+   "sub": "1 PARDON DEMANDÉ",
+   "box": true,
+   "t0": 42.36,
+   "t1": 61.04
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "dua.",
+  "dua",
+  "Pardon,",
+  "repentent.",
+  "Lui."
+ ],
+ "post": {
+  "caption": "38 messages sur Karim dans le groupe. 0 dua pour lui. 🤍\n\n« Allah aime ceux qui se repentent. » (2:222)\n\nUne blague, une capture, un audio… Et puis il lit tout. Ce soir : une dua pour celui dont tu as ri. Et si tu peux, va lui demander pardon.",
+  "hashtags": "#rappel #islam #rappelislamique #médisance #ghiba #tawba #muslim #deen",
+  "youtube_title": "38 messages sur lui. 0 dua pour lui. #rappel #islam"
+ }
+}
