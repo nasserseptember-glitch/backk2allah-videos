@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-25-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Him.",
+  "lighter",
+  "still."
+ ],
+ "post": {
+  "caption": "€10 too much in your change. No one saw. Allah did. 🤍\n\nSaturday, 9:40 a.m. The cashier counts wrong. You pocket the note. Four floors up, the stairwell light clicks off — and you realise you were never alone.\n\n“We are closer to him than [his] jugular vein.” (50:16)\n\nThis morning: give back what isn’t yours. Even €1.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #honesty #amanah #allahsees #halal",
+  "youtube_title": "€10 too much in your change. No one saw. Allah did 🤍 #islam #quran"
+ },
+ "hook": {
+  "text": "€10 too much in your change. No one saw. Allah did.",
+  "gold": [
+   "€10",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 4.65
+ },
+ "verses": [
+  {
+   "t0": 38.66,
+   "t1": 46.75,
+   "text": "“We are closer to him than [his] jugular vein.”",
+   "ref": "Surah Qaf — 50:16"
+  }
+ ],
+ "end": {
+  "text": "No one saw. Allah did.",
+  "gold": "This morning: give back what isn’t yours. Even €1.",
+  "t0": 64.02,
+  "goldT0": 65.52,
+  "t1": 71.99
+ },
+ "captions": [
+  [
+   4.75,
+   10.33,
+   "Saturday, 9:40 a.m. The queue is long. You’re tired."
+  ],
+  [
+   10.43,
+   15.58,
+   "“€30 change,” she says. You count. It’s €40."
+  ],
+  [
+   15.68,
+   19.74,
+   "€10. It’s nothing. It’s their mistake."
+  ],
+  [
+   19.84,
+   23.93,
+   "You slip it into your pocket. Nobody noticed."
+  ],
+  [
+   24.33,
+   28.94,
+   "Home. Four floors. The note feels heavy."
+  ],
+  [
+   29.04,
+   32.91,
+   "The light clicks off. Total darkness."
+  ],
+  [
+   33.01,
+   37.86,
+   "No camera. No cashier. Just you… and Him."
+  ],
+  [
+   48.26,
+   53.47,
+   "You turn around. Back down the stairs. Back out."
+  ],
+  [
+   53.57,
+   57.54,
+   "At the till: “You gave me €10 too much.”"
+  ],
+  [
+   57.64,
+   63.32,
+   "She smiles. €10 lighter. Your heart, lighter still."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "checkout",
+   "dur": 24.33,
+   "opts": {
+    "pay": 0.429
+   }
+  },
+  {
+   "scene": "stairwell",
+   "dur": 13.93,
+   "opts": {
+    "light": 0.324
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.0
+  },
+  {
+   "scene": "street",
+   "dur": 15.46,
+   "opts": {
+    "dayFrom": 0,
+    "dayTo": 0.15,
+    "phone": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.67
+  }
+ ],
+ "hud": [
+  {
+   "label": "CHANGE IN YOUR HAND",
+   "time": "€40",
+   "sub": "OWED TO YOU: €30",
+   "box": true,
+   "t0": 4.75,
+   "t1": 24.03
+  },
+  {
+   "label": "CHANGE RETURNED",
+   "time": "€10",
+   "sub": "SEEN BY ALLAH",
+   "box": true,
+   "t0": 48.26,
+   "t1": 63.42
+  }
+ ]
+}

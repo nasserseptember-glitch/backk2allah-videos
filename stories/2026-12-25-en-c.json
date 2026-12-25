@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-25-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Labbayk.”",
+  "Hajj",
+  "Kaaba."
+ ],
+ "post": {
+  "caption": "“Hajj next year,” you said. 13 years ago. 🤍\n\nIn Grandpa’s old chest: his folded ihram and a faded photo — 1987, in front of the Kaaba. On the back: “20 harvests. Worth every one.” You earn more in a month than he did in a year.\n\n“And what is the worldly life except the enjoyment of delusion.” (57:20)\n\nTonight: open a Hajj fund. Put in your first €50.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #hajj #labbayk #makkah #grandpa",
+  "youtube_title": "“Hajj next year,” you said. 13 years ago 🤍 #islam #hajj #quran"
+ },
+ "hook": {
+  "text": "“Hajj next year,” you said. 13 years ago.",
+  "gold": [
+   "Hajj",
+   "13"
+  ],
+  "t0": 0.3,
+  "t1": 4.54
+ },
+ "verses": [
+  {
+   "t0": 36.16,
+   "t1": 45.98,
+   "text": "“And what is the worldly life except the enjoyment of delusion.”",
+   "ref": "Surah Al-Hadid — 57:20"
+  }
+ ],
+ "end": {
+  "text": "“Hajj next year”? This year.",
+  "gold": "Tonight: open a Hajj fund. Put in your first €50.",
+  "t0": 62.22,
+  "goldT0": 63.72,
+  "t1": 71.43
+ },
+ "captions": [
+  [
+   4.64,
+   9.57,
+   "Grandpa’s village. Same dusty path. Same goats."
+  ],
+  [
+   9.97,
+   14.16,
+   "Upstairs, his old chest. You lift the lid."
+  ],
+  [
+   14.26,
+   19.22,
+   "A folded white cloth. His ihram. A faded photo."
+  ],
+  [
+   19.32,
+   25.41,
+   "Grandpa, 1987, in front of the Kaaba. Smiling."
+  ],
+  [
+   25.51,
+   30.98,
+   "On the back: “20 harvests. Worth every one.”"
+  ],
+  [
+   31.08,
+   35.36,
+   "You earn more in a month than he did in a year."
+  ],
+  [
+   46.38,
+   51.61,
+   "On his balcony, the minaret lights up for Maghrib."
+  ],
+  [
+   51.71,
+   56.15,
+   "You open your banking app. A new savings pot."
+  ],
+  [
+   56.25,
+   61.52,
+   "You name it “Labbayk.” First transfer: €50."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "village",
+   "dur": 9.97,
+   "opts": {
+    "time": "dusk"
+   }
+  },
+  {
+   "scene": "attic",
+   "dur": 25.79,
+   "opts": {
+    "open": 0.039
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.61
+  },
+  {
+   "scene": "balcony",
+   "dur": 15.54,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.91
+  }
+ ],
+ "hud": [
+  {
+   "label": "“HAJJ NEXT YEAR”",
+   "time": "13 YRS",
+   "sub": "SAVED FOR IT: €0",
+   "box": true,
+   "t0": 4.64,
+   "t1": 9.67
+  },
+  {
+   "label": "HAJJ FUND · LABBAYK",
+   "time": "€50",
+   "sub": "BISMILLAH",
+   "box": true,
+   "t0": 46.38,
+   "t1": 61.62
+  }
+ ]
+}

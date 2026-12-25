@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-25-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "goldWords": [
+  "Allah",
+  "Asr.",
+  "adhan.",
+  "pray."
+ ],
+ "post": {
+  "caption": "She’s 3 hours old. In 7 years, she’ll pray like you. 🤍\n\nThird crib on the left, a pink card: Amina. The nurse asks if you gave her the adhan. You lean to her ear… and you don’t know the words.\n\n“So whoever does an atom’s weight of good will see it.” (99:7)\n\nThis afternoon: pray Asr. Let her learn it from you.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #muslimdad #parenting #salah #asr",
+  "youtube_title": "She’s 3 hours old. In 7 years, she’ll pray like you 🤍 #islam #quran"
+ },
+ "hook": {
+  "text": "She’s 3 hours old. In 7 years, she’ll pray like you.",
+  "gold": [
+   "3",
+   "7",
+   "pray"
+  ],
+  "t0": 0.3,
+  "t1": 4.96
+ },
+ "verses": [
+  {
+   "t0": 31.24,
+   "t1": 40.07,
+   "text": "“So whoever does an atom's weight of good will see it.”",
+   "ref": "Surah Az-Zalzalah — 99:7"
+  }
+ ],
+ "end": {
+  "text": "In 7 years, she’ll pray like you.",
+  "gold": "This afternoon: pray Asr. Let her learn it from you.",
+  "t0": 54.52,
+  "goldT0": 56.02,
+  "t1": 61.67
+ },
+ "captions": [
+  [
+   5.06,
+   9.11,
+   "Third crib on the left. A pink card: Amina."
+  ],
+  [
+   9.21,
+   14.2,
+   "Tiny fingers. She yawns. You forget to breathe."
+  ],
+  [
+   14.3,
+   18.48,
+   "The nurse smiles: “Did you give her the adhan yet?”"
+  ],
+  [
+   18.58,
+   22.7,
+   "You lean toward her ear. You don’t know the words."
+  ],
+  [
+   22.8,
+   26.54,
+   "You know every song on your playlist. Not this."
+  ],
+  [
+   26.64,
+   30.44,
+   "One day she’ll watch how you pray. If you pray."
+  ],
+  [
+   40.84,
+   45.53,
+   "Floor two. A small prayer room. Asr is almost gone."
+  ],
+  [
+   45.63,
+   49.9,
+   "Your forehead on the carpet. The first time in months."
+  ],
+  [
+   50.0,
+   53.82,
+   "Tonight you’ll learn the adhan. For her ear."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "maternity",
+   "dur": 30.84,
+   "opts": {
+    "hand": 0.603
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.0
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 13.38,
+   "opts": {
+    "rows": 1,
+    "ruku": [
+     [
+      4.49,
+      9.36
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 7.84
+  }
+ ],
+ "hud": [
+  {
+   "label": "AMINA · AGE",
+   "time": "3 H",
+   "sub": "YOUR PRAYERS TODAY: 0",
+   "box": true,
+   "t0": 5.06,
+   "t1": 30.54
+  },
+  {
+   "label": "PRAYERS TODAY",
+   "time": "1",
+   "sub": "FOR AMINA: DAY 1",
+   "box": true,
+   "t0": 40.84,
+   "t1": 53.92
+  }
+ ]
+}
