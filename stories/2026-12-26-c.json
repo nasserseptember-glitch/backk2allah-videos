@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-26-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.77,
+  "text": "13 ans sans sajda. Tu crois qu’Il ne t’attend plus ?",
+  "gold": [
+   "13",
+   "ans",
+   "sajda."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 33.59,
+   "t1": 42.09,
+   "text": "« Ne désespérez pas de la miséricorde d'Allah. »",
+   "ref": "Sourate Az-Zumar — 39:53"
+  }
+ ],
+ "end": {
+  "text": "13 ans loin. Et Il t’attend encore.",
+  "t0": 63.78,
+  "goldT0": 65.58,
+  "gold": "Une sajda. Demain, à Fajr. Il t’attend.",
+  "t1": 71.18
+ },
+ "captions": [
+  [
+   4.85,
+   8.81,
+   "1 h 52. La vitre de la maternité. Ta sœur dort."
+  ],
+  [
+   8.89,
+   13.27,
+   "Ton neveu, dans le deuxième berceau. Une heure de vie."
+  ],
+  [
+   13.35,
+   17.08,
+   "Rien sur lui. Pas une faute. Pas un regret."
+  ],
+  [
+   17.16,
+   20.77,
+   "Toi, tu as arrêté de compter les tiennes."
+  ],
+  [
+   20.85,
+   24.81,
+   "Treize ans que ton front n’a pas touché le sol."
+  ],
+  [
+   24.89,
+   28.74,
+   "Ton front contre la vitre. Il ouvre les yeux."
+  ],
+  [
+   28.82,
+   32.61,
+   "Tu murmures : « C’est trop tard pour moi ? »"
+  ],
+  [
+   43.29,
+   47.02,
+   "5 h 40. Le lavabo du couloir. L’eau froide."
+  ],
+  [
+   47.1,
+   51.12,
+   "Tu as oublié l’ordre. Tu cherches. Tu retrouves."
+  ],
+  [
+   52.0,
+   55.67,
+   "La mosquée en face. Fajr. Le dernier rang."
+  ],
+  [
+   55.75,
+   59.66,
+   "Ton front touche le sol. Treize ans d’un coup."
+  ],
+  [
+   59.74,
+   63.0,
+   "Personne ne te demande où tu étais."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "maternity",
+   "dur": 33.09,
+   "opts": {
+    "time": "night",
+    "clock": "01:52",
+    "hand": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "wudu",
+   "dur": 8.71,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 11.88,
+   "opts": {
+    "povBow": true,
+    "ruku": [
+     [
+      4.6,
+      8.0
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "SANS SAJDA",
+   "time": "13 ANS",
+   "sub": "LUI : 1 HEURE DE VIE",
+   "box": true,
+   "t0": 0.2,
+   "t1": 32.69
+  },
+  {
+   "label": "PREMIÈRE SAJDA",
+   "time": "FAJR",
+   "sub": "APRÈS 13 ANS",
+   "box": true,
+   "t0": 51.8,
+   "t1": 63.08
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "front",
+  "sol.",
+  "Fajr.",
+  "sajda"
+ ],
+ "post": {
+  "caption": "13 ans sans sajda. Tu crois qu’Il ne t’attend plus ? 🤍\n\n« Ne désespérez pas de la miséricorde d'Allah. » (39:53)\n\nIl n’est jamais trop tard. Une sajda. Demain, à Fajr. Il t’attend.",
+  "hashtags": "#rappel #islam #rappelislamique #tawba #salat #fajr #muslim #deen #coran",
+  "youtube_title": "13 ans sans sajda. Tu crois qu’Il ne t’attend plus ? #rappel #islam"
+ }
+}

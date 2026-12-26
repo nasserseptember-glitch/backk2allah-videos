@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-26-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.77,
+  "text": "16 h sans boire pour Allah. 90 s de file : tu exploses.",
+  "gold": [
+   "16",
+   "h",
+   "Allah.",
+   "90",
+   "s",
+   "exploses."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 37.97,
+   "t1": 46.47,
+   "text": "« Allah est avec ceux qui sont endurants. »",
+   "ref": "Sourate Al-Baqara — 2:153"
+  }
+ ],
+ "end": {
+  "text": "Tu sais attendre pour Allah. Et pour les autres ?",
+  "t0": 63.91,
+  "goldT0": 65.71,
+  "gold": "Ta prochaine colère : 90 secondes de silence. Aujourd’hui.",
+  "t1": 71.31
+ },
+ "captions": [
+  [
+   4.85,
+   9.11,
+   "12 h 05. Caisse 4. La dame devant compte ses pièces."
+  ],
+  [
+   9.19,
+   12.74,
+   "Ton soupir s’entend jusqu’au rayon pain."
+  ],
+  [
+   12.82,
+   16.67,
+   "« Vous pouvez pas ouvrir une autre caisse ? »"
+  ],
+  [
+   16.75,
+   20.89,
+   "La caissière baisse les yeux. Elle a dix-neuf ans."
+  ],
+  [
+   20.97,
+   24.29,
+   "Tu paies sans un mot. Sans un merci."
+  ],
+  [
+   25.17,
+   29.25,
+   "En juin, tu jeûnais seize heures sous la chaleur."
+  ],
+  [
+   29.33,
+   33.06,
+   "La datte dans la main. L’adhan qui tardait."
+  ],
+  [
+   33.14,
+   36.99,
+   "Et tu souriais. Pour Lui, tu savais attendre."
+  ],
+  [
+   47.67,
+   51.75,
+   "Le lendemain, midi. La même rue. Le cœur qui bat."
+  ],
+  [
+   51.83,
+   55.62,
+   "Caisse 4. Elle te reconnaît. Elle se crispe."
+  ],
+  [
+   55.7,
+   59.14,
+   "« Pardon pour hier. J’étais injuste. »"
+  ],
+  [
+   59.22,
+   63.13,
+   "Elle sourit. La file attend. Toi aussi, enfin."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "checkout",
+   "dur": 24.77,
+   "opts": {
+    "pay": 0.8
+   }
+  },
+  {
+   "scene": "iftar",
+   "dur": 12.7,
+   "opts": {
+    "adhan": 0.62
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "street",
+   "dur": 16.34,
+   "opts": {
+    "dayFrom": 0.1,
+    "dayTo": 0.35,
+    "phone": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "ATTENTE · CAISSE 4",
+   "time": "1:30",
+   "sub": "PATIENCE : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 24.37
+  },
+  {
+   "label": "JUIN · JEÛNE",
+   "time": "16 H",
+   "sub": "SANS UN MOT DE TROP",
+   "box": true,
+   "t0": 24.97,
+   "t1": 37.07
+  },
+  {
+   "label": "LE LENDEMAIN · CAISSE 4",
+   "time": "PARDON",
+   "sub": "PATIENCE : RETROUVÉE",
+   "box": true,
+   "t0": 47.47,
+   "t1": 63.21
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah.",
+  "Allah",
+  "Lui,",
+  "Pardon",
+  "datte",
+  "sourit."
+ ],
+ "post": {
+  "caption": "16 h sans boire pour Allah. 90 secondes de file : tu exploses. 🤍\n\n« Allah est avec ceux qui sont endurants. » (2:153)\n\nTu sais attendre pour Lui. Ta prochaine colère : 90 secondes de silence. Aujourd’hui.",
+  "hashtags": "#rappel #islam #rappelislamique #sabr #patience #muslim #deen #coran",
+  "youtube_title": "16 h sans boire pour Allah. 90 s de file : tu exploses. #rappel #islam"
+ }
+}

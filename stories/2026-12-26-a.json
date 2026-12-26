@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-26-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.77,
+  "text": "150 € retirés. Pas un regard pour l’homme à côté.",
+  "gold": [
+   "150",
+   "€",
+   "regard"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 35.73,
+   "t1": 44.23,
+   "text": "« Nous sommes plus près de lui que sa veine jugulaire. »",
+   "ref": "Sourate Qâf — 50:16"
+  }
+ ],
+ "end": {
+  "text": "150 € dans ta poche. Et un salam pour lui ?",
+  "t0": 61.36,
+  "goldT0": 63.16,
+  "gold": "Ce soir, dis-lui salam. Et demande son prénom.",
+  "t1": 68.76
+ },
+ "captions": [
+  [
+   4.85,
+   8.46,
+   "22 h 40. Le distributeur près de la gare."
+  ],
+  [
+   8.54,
+   11.62,
+   "Ton code. Tes billets. Ton reçu."
+  ],
+  [
+   11.7,
+   15.31,
+   "À un mètre, un homme assis sur un carton."
+  ],
+  [
+   15.39,
+   19.3,
+   "Tu passes devant lui chaque soir depuis l’été."
+  ],
+  [
+   19.38,
+   22.76,
+   "Tu ne sais même pas s’il a un prénom."
+  ],
+  [
+   22.84,
+   27.24,
+   "Ce soir, il lève les yeux : « Bonne soirée, mon frère. »"
+  ],
+  [
+   27.32,
+   30.76,
+   "Tu ne lui as jamais rien dit. Lui, si."
+  ],
+  [
+   30.84,
+   34.75,
+   "Et Allah le voyait. Chaque soir. Et toi aussi."
+  ],
+  [
+   45.43,
+   49.22,
+   "Dix minutes plus tard. La terrasse d’à côté."
+  ],
+  [
+   49.3,
+   52.85,
+   "Deux thés brûlants. Il s’appelle Moussa."
+  ],
+  [
+   52.93,
+   56.54,
+   "Boulanger pendant vingt ans. Il rit fort."
+  ],
+  [
+   56.62,
+   60.58,
+   "Tu lui as offert un thé. Il t’a rendu un frère."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "atm",
+   "dur": 35.23,
+   "opts": {
+    "amount": "150 €",
+    "look": 0.6
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "cafe",
+   "dur": 16.03,
+   "opts": {
+    "friends": 1
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "RETRAIT · 22 H 40",
+   "time": "150 €",
+   "sub": "SALAM À L’HOMME : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 34.83
+  },
+  {
+   "label": "CE SOIR · LA TERRASSE",
+   "time": "2 THÉS",
+   "sub": "SON PRÉNOM : MOUSSA",
+   "box": true,
+   "t0": 45.23,
+   "t1": 60.66
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah.",
+  "Allah",
+  "Moussa.",
+  "frère.",
+  "frère",
+  "salam",
+  "thé."
+ ],
+ "post": {
+  "caption": "150 € retirés. Pas un regard pour l’homme à côté. 🤍\n\n« Nous sommes plus près de lui que sa veine jugulaire. » (50:16)\n\nCelui que tu ne vois plus, Allah le voit. Ce soir, dis-lui salam. Et demande son prénom.",
+  "hashtags": "#rappel #islam #rappelislamique #sadaqa #salam #muslim #deen #coran",
+  "youtube_title": "150 € retirés. Pas un regard pour lui. #rappel #islam"
+ }
+}
