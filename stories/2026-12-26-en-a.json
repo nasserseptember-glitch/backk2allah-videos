@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-26-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "€43 left. Rent in 6 days. Astaghfirullah: 0 times.",
+  "gold": [
+   "€43",
+   "Astaghfirullah:"
+  ],
+  "t0": 0.3,
+  "t1": 5.04
+ },
+ "hud": [
+  {
+   "label": "BALANCE · 11:52 PM",
+   "time": "€43",
+   "sub": "ISTIGHFAR TODAY: 0",
+   "t0": 0.2,
+   "t1": 31.7,
+   "box": true
+  },
+  {
+   "label": "THIS MORNING · 6:40",
+   "time": "100",
+   "sub": "× ASTAGHFIRULLAH",
+   "t0": 43.3,
+   "t1": 60.43,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 32.6,
+   "t1": 42.3,
+   "text": "“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.”",
+   "ref": "Surah Nuh — 71:10-11"
+  }
+ ],
+ "end": {
+  "text": "€43 in your account. And your istighfar?",
+  "gold": "This morning: 100× astaghfirullah. Before you open the app.",
+  "t0": 61.03,
+  "goldT0": 62.83,
+  "t1": 68.53
+ },
+ "captions": [
+  [
+   5.14,
+   8.81,
+   "Thursday, 11:52 p.m. The last bus is late."
+  ],
+  [
+   8.89,
+   12.03,
+   "You open your banking app. Again."
+  ],
+  [
+   12.11,
+   15.43,
+   "€43. Rent is €650. Due on Wednesday."
+  ],
+  [
+   15.51,
+   19.42,
+   "You refresh it. As if the number could change."
+  ],
+  [
+   20.2,
+   24.11,
+   "The cash machine on the corner. Your last €40."
+  ],
+  [
+   24.19,
+   27.63,
+   "You counted every euro tonight. Twice."
+  ],
+  [
+   27.71,
+   31.62,
+   "Not once did you turn to the One who provides."
+  ],
+  [
+   43.5,
+   47.82,
+   "6:40 a.m. The harbour. The fishermen are already out."
+  ],
+  [
+   47.9,
+   51.86,
+   "You whisper it with every step: Astaghfirullah."
+  ],
+  [
+   51.94,
+   55.79,
+   "Seventy times. A hundred. Your chest loosens."
+  ],
+  [
+   55.87,
+   60.25,
+   "The rent isn’t paid yet. But you’re not alone with it."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "bus_stop",
+   "dur": 19.9,
+   "opts": {
+    "phone": true,
+    "bus": 9
+   }
+  },
+  {
+   "scene": "atm",
+   "dur": 12.2,
+   "opts": {
+    "amount": "€40",
+    "poor": false,
+    "look": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "harbor",
+   "dur": 17.63,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.3
+  }
+ ],
+ "goldWords": [
+  "Astaghfirullah.",
+  "Astaghfirullah",
+  "One",
+  "provides.",
+  "alone"
+ ],
+ "post": {
+  "caption": "€43 left. Rent in 6 days. Astaghfirullah: 0 times. 🤍\n\n11:52 p.m. at a rainy bus stop, refreshing your banking app as if the number could change. You counted every euro — but never turned to the One who provides.\n\n“Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.” (71:10-11)\n\nThis morning: 100× astaghfirullah. Before you open the app.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #istighfar #rizq #tawakkul #astaghfirullah",
+  "youtube_title": "€43 left. Rent in 6 days. Astaghfirullah: 0 times 🤍 #islam #quran"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-26-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "3h40 of music in your ears. Not one ayah of Allah.",
+  "gold": [
+   "3h40",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 5.04
+ },
+ "hud": [
+  {
+   "label": "LISTENED TODAY",
+   "time": "3H40",
+   "sub": "QURAN: 0 MIN",
+   "t0": 0.2,
+   "t1": 31.16,
+   "box": true
+  },
+  {
+   "label": "TRAIN HOME",
+   "time": "12 MIN",
+   "sub": "SURAH AR-RAHMAN",
+   "t0": 40.76,
+   "t1": 56.65,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 32.06,
+   "t1": 39.76,
+   "text": "“Unquestionably, by the remembrance of Allah hearts are assured.”",
+   "ref": "Surah Ar-Ra'd — 13:28"
+  }
+ ],
+ "end": {
+  "text": "3h40 of music. And for Allah?",
+  "gold": "On your way home today: swap one song for one surah.",
+  "t0": 57.25,
+  "goldT0": 59.05,
+  "t1": 64.75
+ },
+ "captions": [
+  [
+   5.14,
+   8.52,
+   "Seat 23A. Earbuds in before take-off."
+  ],
+  [
+   8.6,
+   12.56,
+   "Playlist on repeat. Song after song after song."
+  ],
+  [
+   12.64,
+   16.55,
+   "Outside, a sea of clouds. You don’t even look."
+  ],
+  [
+   16.63,
+   20.3,
+   "Your heart is restless. So you turn it up."
+  ],
+  [
+   20.38,
+   24.11,
+   "Then: “Low battery.” The earbuds go silent."
+  ],
+  [
+   24.19,
+   27.51,
+   "Only the engines now. And a thought."
+  ],
+  [
+   27.59,
+   31.08,
+   "When did you last let Him speak to you?"
+  ],
+  [
+   40.96,
+   44.51,
+   "Landed. The train home. Earbuds charged."
+  ],
+  [
+   44.59,
+   48.38,
+   "You search: Surah Ar-Rahman. You press play."
+  ],
+  [
+   48.46,
+   52.72,
+   "Same ears. A different voice. Your heart slows down."
+  ],
+  [
+   52.8,
+   56.47,
+   "For the first time today, the noise stops."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "plane_cabin",
+   "dur": 31.56,
+   "opts": {
+    "time": "dawn",
+    "shade": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "train",
+   "dur": 16.39,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.3
+  }
+ ],
+ "goldWords": [
+  "Him",
+  "Ar-Rahman.",
+  "heart",
+  "stops."
+ ],
+ "post": {
+  "caption": "3h40 of music in your ears. Not one ayah of Allah. 🤍\n\nSeat 23A, earbuds in, playlist on repeat — until the battery dies and only the engines are left. And one question: when did you last let Him speak to you?\n\n“Unquestionably, by the remembrance of Allah hearts are assured.” (13:28)\n\nOn your way home today: swap one song for one surah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #quranrecitation #dhikr #surahrahman #peaceofheart",
+  "youtube_title": "3h40 of music in your ears. Not one ayah of Allah 🤍 #islam #quran"
+ }
+}

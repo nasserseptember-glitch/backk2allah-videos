@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-26-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "5 errands before sunset. 0 minutes for Asr.",
+  "gold": [
+   "5",
+   "Asr."
+  ],
+  "t0": 0.3,
+  "t1": 4.63
+ },
+ "hud": [
+  {
+   "label": "ERRANDS DONE",
+   "time": "5 / 5",
+   "sub": "ASR: NOT YET",
+   "t0": 0.2,
+   "t1": 33.64,
+   "box": true
+  },
+  {
+   "label": "4:39 PM · THE MOSQUE",
+   "time": "ASR",
+   "sub": "PRAYED · JUST IN TIME",
+   "t0": 42.84,
+   "t1": 58.67,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 34.54,
+   "t1": 41.84,
+   "text": "“Establish prayer for My remembrance.”",
+   "ref": "Surah Ta-Ha — 20:14"
+  }
+ ],
+ "end": {
+  "text": "5 errands for the dunya. And for Allah?",
+  "gold": "Tonight, when the adhan for Isha calls: pray first. Errands after.",
+  "t0": 59.27,
+  "goldT0": 61.07,
+  "t1": 66.77
+ },
+ "captions": [
+  [
+   4.73,
+   9.11,
+   "Saturday, 4:21 p.m. Groceries. Post. Pharmacy. Petrol."
+  ],
+  [
+   9.19,
+   13.1,
+   "Last on the list: the car wash. Eight minutes."
+  ],
+  [
+   13.18,
+   17.26,
+   "Asr came in two hours ago. “After this,” you say."
+  ],
+  [
+   17.34,
+   21.66,
+   "The foam covers the windscreen. Everything goes dark."
+  ],
+  [
+   21.74,
+   26.06,
+   "Only the tasbih swings. Your grandfather’s. 99 beads."
+  ],
+  [
+   26.14,
+   29.99,
+   "He never put Allah after an errand. Not once."
+  ],
+  [
+   30.07,
+   33.56,
+   "The exit light. The sun is almost down."
+  ],
+  [
+   43.04,
+   46.89,
+   "You don’t drive home. You park at the mosque."
+  ],
+  [
+   46.97,
+   50.93,
+   "Wudu in cold water. Four rak‘ahs. Just in time."
+  ],
+  [
+   51.01,
+   55.15,
+   "Your clean car waits outside. Your heart, cleaner."
+  ],
+  [
+   55.23,
+   58.49,
+   "Tomorrow, the list starts with Him."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "car_wash",
+   "dur": 34.04,
+   "opts": {
+    "led": "blue"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.6
+  },
+  {
+   "scene": "mosque_ext",
+   "dur": 16.33,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.3
+  }
+ ],
+ "goldWords": [
+  "Allah",
+  "Him.",
+  "cleaner.",
+  "time."
+ ],
+ "post": {
+  "caption": "5 errands before sunset. 0 minutes for Asr. 🤍\n\nSaturday afternoon: groceries, post, pharmacy, petrol, car wash. “After this,” you said about Asr. Then the foam covers the windscreen, and only your grandfather’s tasbih is still moving.\n\n“Establish prayer for My remembrance.” (20:14)\n\nTonight, when the adhan for Isha calls: pray first. Errands after.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #prayontime #asr #priorities",
+  "youtube_title": "5 errands before sunset. 0 minutes for Asr 🤍 #islam #quran"
+ }
+}
