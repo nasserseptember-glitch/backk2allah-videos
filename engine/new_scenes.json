@@ -1,14 +1,14 @@
 {
- "week": "2026-12-21",
- "file": "engine/scenes10.js",
+ "week": "2026-12-28",
+ "file": "engine/scenes11.js",
  "scenes": [
-  "plane_cabin",
-  "car_wash",
-  "atm",
-  "maternity",
-  "iftar",
-  "stairwell",
-  "village"
+  "taxi",
+  "clock_shop",
+  "tent",
+  "metro_platform",
+  "window_rain",
+  "oasis",
+  "parking"
  ],
  "history": [
   {
@@ -103,6 +103,19 @@
     "halaqa",
     "janaza",
     "factory"
+   ]
+  },
+  {
+   "week": "2026-12-21",
+   "file": "engine/scenes10.js",
+   "scenes": [
+    "plane_cabin",
+    "car_wash",
+    "atm",
+    "maternity",
+    "iftar",
+    "stairwell",
+    "village"
    ]
   }
  ]
