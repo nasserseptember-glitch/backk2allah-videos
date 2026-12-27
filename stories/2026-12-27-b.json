@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-27-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.77,
+  "text": "19 h pour te mettre au monde. 12 jours sans l’appeler.",
+  "gold": [
+   "19",
+   "h",
+   "12",
+   "jours"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 34.59,
+   "t1": 43.09,
+   "text": "« Toute âme goûtera la mort. »",
+   "ref": "Sourate Âl ʿImrân — 3:185"
+  }
+ ],
+ "end": {
+  "text": "19 h pour te mettre au monde. Et pour elle, 5 minutes ?",
+  "t0": 64.53,
+  "goldT0": 66.33,
+  "gold": "Appelle ta mère. Ce soir, avant 21 h.",
+  "t1": 71.93
+ },
+ "captions": [
+  [
+   5.65,
+   9.73,
+   "16 h 30. La maternité. Ta sœur vient d’accoucher."
+  ],
+  [
+   9.81,
+   13.89,
+   "La sage-femme : « Dix-neuf heures. Elle a tenu. »"
+  ],
+  [
+   13.97,
+   17.88,
+   "Dix-neuf heures. Ta mère te l’a dit cent fois."
+  ],
+  [
+   17.96,
+   22.36,
+   "Derrière la vitre, un bébé ouvre la main. Elle est vide."
+  ],
+  [
+   22.44,
+   26.58,
+   "Ton journal d’appels. « Maman » : il y a 12 jours."
+  ],
+  [
+   26.66,
+   29.92,
+   "Trois messages vocaux. Pas écoutés."
+  ],
+  [
+   30.0,
+   33.61,
+   "Elle ne sera pas toujours au bout du fil."
+  ],
+  [
+   44.29,
+   47.43,
+   "19 h 10. Tu sonnes sans prévenir."
+  ],
+  [
+   47.51,
+   51.91,
+   "Elle ouvre, inquiète : « Il s’est passé quelque chose ? »"
+  ],
+  [
+   51.99,
+   55.6,
+   "« Non, maman. Je voulais juste te voir. »"
+  ],
+  [
+   55.68,
+   59.76,
+   "Elle te raconte sa semaine. Tu écoutes. Vraiment."
+  ],
+  [
+   59.84,
+   63.75,
+   "En partant, tu embrasses sa main. Elle sourit."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 5.25
+  },
+  {
+   "scene": "maternity",
+   "dur": 28.84,
+   "opts": {
+    "hand": 0.55,
+    "clock": "16:30"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "living",
+   "dur": 20.34,
+   "opts": {
+    "lookMother": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "DERNIER APPEL · MAMAN",
+   "time": "12 JOURS",
+   "sub": "VOCAUX NON ÉCOUTÉS : 3",
+   "box": true,
+   "t0": 5.45,
+   "t1": 33.69
+  },
+  {
+   "label": "CHEZ MAMAN · CE SOIR",
+   "time": "19 H 10",
+   "sub": "VISITE SANS PRÉVENIR",
+   "box": true,
+   "t0": 44.09,
+   "t1": 63.83
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "maman.",
+  "Maman",
+  "mère",
+  "main."
+ ],
+ "post": {
+  "caption": "19 h pour te mettre au monde. 12 jours sans l’appeler. 🤍\n\n« Toute âme goûtera la mort. » (3:185)\n\nElle ne sera pas toujours au bout du fil. Appelle ta mère. Ce soir, avant 21 h. Et si tu peux, va la voir.",
+  "hashtags": "#rappel #islam #rappelislamique #mere #parents #birr #muslim #deen #coran",
+  "youtube_title": "19 h pour te mettre au monde. 12 jours sans l’appeler. #rappel #islam"
+ }
+}

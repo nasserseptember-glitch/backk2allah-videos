@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-27-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.77,
+  "text": "1 825 prières en 2026. Dans combien étais-tu là ?",
+  "gold": [
+   "1",
+   "825",
+   "prières"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 39.21,
+   "t1": 47.71,
+   "text": "« Accomplis la Salât pour te souvenir de Moi. »",
+   "ref": "Sourate Tâ-Hâ — 20:14"
+  }
+ ],
+ "end": {
+  "text": "1 825 prières en 2026. Combien avec ton cœur ?",
+  "t0": 65.14,
+  "goldT0": 66.94,
+  "gold": "Ta prochaine prière : lente et présente. Dhuhr, aujourd’hui.",
+  "t1": 72.54
+ },
+ "captions": [
+  [
+   4.85,
+   9.25,
+   "Dimanche, 10 h 20. Le lavage auto. Le dernier de l’année."
+  ],
+  [
+   9.33,
+   13.35,
+   "La radio : « Plus que quatre jours avant 2027. »"
+  ],
+  [
+   13.43,
+   17.83,
+   "Cinq par jour. 365 jours. Tu les as presque toutes faites."
+  ],
+  [
+   17.91,
+   22.23,
+   "Vite. En pensant aux courses. Au match. Aux messages."
+  ],
+  [
+   22.31,
+   26.45,
+   "La mousse couvre le pare-brise. Tout devient noir."
+  ],
+  [
+   26.53,
+   30.38,
+   "Quatre minutes sans rien à faire. Le silence."
+  ],
+  [
+   30.46,
+   34.42,
+   "Le tasbih de ta mère se balance au rétroviseur."
+  ],
+  [
+   34.5,
+   38.23,
+   "Accroché là depuis deux ans. Jamais touché."
+  ],
+  [
+   48.91,
+   52.99,
+   "12 h 41. La mosquée. L’eau froide de la fontaine."
+  ],
+  [
+   53.07,
+   56.8,
+   "« Allahu akbar. » Cette fois, tu l’entends."
+  ],
+  [
+   56.88,
+   60.32,
+   "Chaque mot de la Fâtiha, tu le penses."
+  ],
+  [
+   60.4,
+   64.36,
+   "Tu ne rattraperas pas 2026. Mais ce Dhuhr, oui."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "car_wash",
+   "dur": 38.71,
+   "opts": {
+    "led": "blue"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "courtyard",
+   "dur": 16.33,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "PRIÈRES · 2026",
+   "time": "1 825",
+   "sub": "LE CŒUR PRÉSENT : ?",
+   "box": true,
+   "t0": 0.2,
+   "t1": 38.31
+  },
+  {
+   "label": "DHUHR · 27 DÉCEMBRE",
+   "time": "12 H 41",
+   "sub": "CETTE FOIS : PRÉSENT",
+   "box": true,
+   "t0": 48.71,
+   "t1": 64.44
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "cœur",
+  "tasbih",
+  "Dhuhr.",
+  "présent",
+  "Fâtiha,"
+ ],
+ "post": {
+  "caption": "1 825 prières en 2026. Dans combien étais-tu vraiment là ? 🤍\n\n« Accomplis la Salât pour te souvenir de Moi. » (20:14)\n\nTu ne rattraperas pas l’année. Mais ta prochaine prière peut être différente : lente, présente, avec ton cœur. Dhuhr, aujourd’hui.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #khushu #2027 #muslim #deen #coran",
+  "youtube_title": "1 825 prières en 2026. Dans combien étais-tu là ? #rappel #islam"
+ }
+}

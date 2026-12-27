@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-27-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.77,
+  "text": "1 h 47 : tu rentres. Isha t’attend depuis 18 h 34.",
+  "gold": [
+   "1",
+   "h",
+   "47",
+   "Isha",
+   "18",
+   "34."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 38.42,
+   "t1": 46.92,
+   "text": "« La Salât préserve de la turpitude et du blâmable. »",
+   "ref": "Sourate Al-ʿAnkabût — 29:45"
+  }
+ ],
+ "end": {
+  "text": "Isha t’attend depuis 18 h 34. Et toi ?",
+  "t0": 65.4,
+  "goldT0": 67.2,
+  "gold": "Ce soir, Isha à l’heure. Avant de sortir.",
+  "t1": 72.8
+ },
+ "captions": [
+  [
+   4.85,
+   8.93,
+   "L’escalier de ton immeuble. Tu rentres de soirée."
+  ],
+  [
+   9.01,
+   13.41,
+   "Rien de grave. Juste ce que tu ne faisais jamais avant."
+  ],
+  [
+   13.49,
+   17.69,
+   "Un mot de trop sur quelqu’un. Un regard qui traîne."
+  ],
+  [
+   17.77,
+   21.91,
+   "Tout a commencé en septembre. Isha, « plus tard »."
+  ],
+  [
+   21.99,
+   25.54,
+   "Puis un autre soir. Puis tous les soirs."
+  ],
+  [
+   25.62,
+   29.41,
+   "Deuxième étage. La minuterie s’éteint. Noir."
+  ],
+  [
+   29.49,
+   33.57,
+   "Derrière la porte 12, une voix récite. Doucement."
+  ],
+  [
+   33.65,
+   37.44,
+   "Monsieur Haddad. Il prie, comme chaque nuit."
+  ],
+  [
+   48.12,
+   52.14,
+   "Chez toi, tu ne t’allonges pas. Ablutions. Isha."
+  ],
+  [
+   52.22,
+   56.36,
+   "Le lendemain, 18 h 30. Tu marches vers la mosquée."
+  ],
+  [
+   56.44,
+   60.58,
+   "Monsieur Haddad est déjà là. Il te fait une place."
+  ],
+  [
+   60.66,
+   64.62,
+   "Ce soir-là, tu rentres tôt. Et tu te reconnais."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "stairwell",
+   "dur": 37.92,
+   "opts": {
+    "light": 0.67
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "mosque_ext",
+   "dur": 17.38,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "ISHA · PAS ENCORE PRIÉ",
+   "time": "7 H 13",
+   "sub": "DEPUIS SEPTEMBRE : « PLUS TARD »",
+   "box": true,
+   "t0": 0.2,
+   "t1": 37.52
+  },
+  {
+   "label": "ISHA · LE LENDEMAIN",
+   "time": "18 H 34",
+   "sub": "À L’HEURE",
+   "box": true,
+   "t0": 47.92,
+   "t1": 64.7
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Isha.",
+  "Isha,",
+  "récite.",
+  "mosquée."
+ ],
+ "post": {
+  "caption": "1 h 47 : tu rentres. Isha t’attend depuis 18 h 34. 🌙\n\n« La Salât préserve de la turpitude et du blâmable. » (29:45)\n\nCe n’est jamais un grand pas qui nous éloigne. C’est un « plus tard ». Ce soir, Isha à l’heure. Avant de sortir.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #isha #tawba #muslim #deen #coran",
+  "youtube_title": "1 h 47 : tu rentres. Isha t’attend depuis 18 h 34. #rappel #islam"
+ }
+}
