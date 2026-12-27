@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-27-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "“Never again,” you said. 11 times this year.",
+  "gold": [
+   "“Never",
+   "11"
+  ],
+  "t0": 0.3,
+  "t1": 4.69
+ },
+ "hud": [
+  {
+   "label": "2026 · DAYS LEFT",
+   "time": "4",
+   "sub": "“NEVER AGAIN”: 11×",
+   "t0": 0.2,
+   "t1": 35.91,
+   "box": true
+  },
+  {
+   "label": "THIS MORNING · BEFORE DHUHR",
+   "time": "2",
+   "sub": "RAK‘AHS OF TAWBA",
+   "t0": 45.21,
+   "t1": 60.17,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 36.61,
+   "t1": 44.41,
+   "text": "“Do not despair of the mercy of Allah.”",
+   "ref": "Surah Az-Zumar — 39:53"
+  }
+ ],
+ "end": {
+  "text": "11 falls this year. Is His door closed?",
+  "gold": "Before Dhuhr today: wudu, two rak‘ahs, and come back.",
+  "t0": 60.87,
+  "goldT0": 62.67,
+  "t1": 68.07
+ },
+ "captions": [
+  [
+   4.79,
+   8.64,
+   "4 days left in 2026. The same sin as January."
+  ],
+  [
+   8.72,
+   12.45,
+   "March. A street iftar. A date in your hand."
+  ],
+  [
+   12.53,
+   16.67,
+   "The adhan. You whispered: “Never again, Ya Allah.”"
+  ],
+  [
+   16.75,
+   20.6,
+   "Three weeks later, you were back. Then again."
+  ],
+  [
+   21.08,
+   24.75,
+   "Last night, 1:12 a.m. Driving home. Again."
+  ],
+  [
+   24.83,
+   28.68,
+   "Eleven times this year. You stopped counting."
+  ],
+  [
+   28.76,
+   32.43,
+   "You didn’t even ask forgiveness this time."
+  ],
+  [
+   32.51,
+   35.83,
+   "“He must be tired of me,” you think."
+  ],
+  [
+   45.31,
+   48.86,
+   "This morning. Cold water on your wrists."
+  ],
+  [
+   48.94,
+   52.9,
+   "No speech. Just: “Ya Allah, I came back again.”"
+  ],
+  [
+   52.98,
+   56.42,
+   "Tawba isn’t for people who never fall."
+  ],
+  [
+   56.5,
+   59.99,
+   "It’s for the ones who keep coming back."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "iftar",
+   "dur": 20.78,
+   "opts": {
+    "adhan": 0.617
+   }
+  },
+  {
+   "scene": "car_night",
+   "dur": 15.23,
+   "opts": {
+    "clock": "01:12"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "wudu",
+   "dur": 15.36,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "“Never",
+  "Allah.”",
+  "forgiveness",
+  "back.",
+  "back",
+  "Tawba"
+ ],
+ "post": {
+  "caption": "“Never again,” you said. 11 times this year. 🤍\n\nA promise at iftar in March. A fall three weeks later. Then another. Last night, 1:12 a.m., again — and this time you didn’t even ask forgiveness, because you think He’s tired of you.\n\n“Do not despair of the mercy of Allah.” (39:53)\n\nTawba isn’t for people who never fall. It’s for the ones who keep coming back.\n\nBefore Dhuhr today: wudu, two rak‘ahs, and come back.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tawba #repentance #mercy #newyear",
+  "youtube_title": "“Never again,” you said. 11 times this year 🤍 #islam #quran"
+ }
+}

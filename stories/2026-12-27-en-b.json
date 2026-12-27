@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-27-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "52 refreshes of your inbox. 0 sajdas for Allah.",
+  "gold": [
+   "52",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 4.86
+ },
+ "hud": [
+  {
+   "label": "INBOX REFRESHED",
+   "time": "52",
+   "sub": "SAJDAS TODAY: 0",
+   "t0": 0.2,
+   "t1": 30.97,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB · 4:45 PM",
+   "time": "3",
+   "sub": "RAK‘AHS · PHONE FACE DOWN",
+   "t0": 40.07,
+   "t1": 55.62,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 31.67,
+   "t1": 39.27,
+   "text": "“Indeed, Allah is with the patient.”",
+   "ref": "Surah Al-Baqarah — 2:153"
+  }
+ ],
+ "end": {
+  "text": "52 refreshes for a job. And for Allah?",
+  "gold": "Today at Maghrib: pray first. Then open the email.",
+  "t0": 56.32,
+  "goldT0": 58.12,
+  "t1": 63.52
+ },
+ "captions": [
+  [
+   4.96,
+   8.81,
+   "Tuesday’s interview. “We’ll email you today.”"
+  ],
+  [
+   8.89,
+   12.97,
+   "3:58 p.m. You’re on the stairs outside your flat."
+  ],
+  [
+   13.05,
+   16.01,
+   "You can’t go in. Mum will ask."
+  ],
+  [
+   16.09,
+   19.35,
+   "Refresh. Nothing. Refresh. Nothing."
+  ],
+  [
+   19.43,
+   23.39,
+   "Asr came and went. “After the email,” you said."
+  ],
+  [
+   23.47,
+   27.55,
+   "Click. The stair light goes out. Just the screen."
+  ],
+  [
+   27.63,
+   30.89,
+   "Your whole future, in a grey inbox."
+  ],
+  [
+   40.17,
+   44.19,
+   "4:45 p.m. Maghrib. You turn the phone face down."
+  ],
+  [
+   44.27,
+   48.0,
+   "Three rak‘ahs. Your forehead on the carpet."
+  ],
+  [
+   48.08,
+   51.69,
+   "The email can wait. He was waiting first."
+  ],
+  [
+   51.77,
+   55.44,
+   "Whatever it says, you won’t read it alone."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "stairwell",
+   "dur": 31.07,
+   "opts": {
+    "light": 0.762
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.8
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 15.95,
+   "opts": {
+    "night": true,
+    "ruku": [
+     [
+      6.0,
+      9.5
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Maghrib.",
+  "forehead",
+  "waiting",
+  "alone."
+ ],
+ "post": {
+  "caption": "52 refreshes of your inbox. 0 sajdas for Allah. 🤍\n\n3:58 p.m., sitting on the stairs outside your flat, waiting for the email that decides everything. Asr came and went. “After the email,” you said.\n\n“Indeed, Allah is with the patient.” (2:153)\n\nThe email can wait. He was waiting first. Whatever it says, you won’t read it alone.\n\nToday at Maghrib: pray first. Then open the email.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #sabr #patience #tawakkul #salah",
+  "youtube_title": "52 inbox refreshes. 0 sajdas for Allah 🤍 #islam #quran"
+ }
+}

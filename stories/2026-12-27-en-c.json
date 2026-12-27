@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-27-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "Awake at 3 a.m. 5 nights this week. Never for Him.",
+  "gold": [
+   "3",
+   "5",
+   "Him."
+  ],
+  "t0": 0.3,
+  "t1": 5.04
+ },
+ "hud": [
+  {
+   "label": "AWAKE AT",
+   "time": "3:12",
+   "sub": "TAHAJJUD THIS WEEK: 0",
+   "t0": 0.2,
+   "t1": 28.34,
+   "box": true
+  },
+  {
+   "label": "THE NEXT NIGHT · 4:50 AM",
+   "time": "2",
+   "sub": "RAK‘AHS BEFORE FAJR",
+   "t0": 38.64,
+   "t1": 54.84,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 29.04,
+   "t1": 37.84,
+   "text": "“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.”",
+   "ref": "Surah Adh-Dhariyat — 51:17-18"
+  }
+ ],
+ "end": {
+  "text": "Awake at 3 a.m. for your phone. When for Him?",
+  "gold": "Tonight: set an alarm 20 minutes before Fajr. Two rak‘ahs.",
+  "t0": 55.54,
+  "goldT0": 57.34,
+  "t1": 62.74
+ },
+ "captions": [
+  [
+   5.54,
+   9.39,
+   "Grandpa’s village. Winter holidays. 3:12 a.m."
+  ],
+  [
+   9.47,
+   13.61,
+   "Everyone asleep. You, scrolling under the blanket."
+  ],
+  [
+   13.69,
+   17.36,
+   "Then a door creaks. A lantern on the path."
+  ],
+  [
+   17.44,
+   21.29,
+   "Grandpa. 81 years old. Walking to the mosque."
+  ],
+  [
+   21.37,
+   25.22,
+   "No alarm. No audience. Just him and his Lord."
+  ],
+  [
+   25.3,
+   28.26,
+   "You were awake too. For reels."
+  ],
+  [
+   38.74,
+   42.47,
+   "The next night, you set an alarm. 4:50 a.m."
+  ],
+  [
+   42.55,
+   46.46,
+   "Cold water. An empty courtyard. Then: Grandpa."
+  ],
+  [
+   46.54,
+   50.5,
+   "He smiles. Says nothing. You pray side by side."
+  ],
+  [
+   50.58,
+   54.66,
+   "Two rak‘ahs in the dark. Lighter than any scroll."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 5.24
+  },
+  {
+   "scene": "village",
+   "dur": 23.2,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.0
+  },
+  {
+   "scene": "courtyard",
+   "dur": 16.6,
+   "opts": {
+    "time": "dawn"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Lord.",
+  "lantern",
+  "Grandpa.",
+  "Lighter"
+ ],
+ "post": {
+  "caption": "Awake at 3 a.m. 5 nights this week. Never for Him. 🤍\n\nWinter holidays in grandpa’s village. 3:12 a.m., scrolling under the blanket — then a door creaks, and an 81-year-old man walks to the mosque with a lantern. No alarm. No audience. Just him and his Lord.\n\n“They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness.” (51:17-18)\n\nTonight: set an alarm 20 minutes before Fajr. Two rak‘ahs.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tahajjud #qiyam #night #grandparents",
+  "youtube_title": "Awake at 3 a.m. 5 nights this week. Never for Him 🤍 #islam #quran"
+ }
+}
