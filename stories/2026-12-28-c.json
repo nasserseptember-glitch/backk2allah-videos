@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-28-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.1,
+  "text": "« Plus tard. » 147 fois cette année. L’horloge, elle, avance.",
+  "gold": [
+   "147",
+   "fois",
+   "avance."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 39.19,
+   "t1": 47.69,
+   "text": "« Quiconque fait un bien fût-ce du poids d'un atome, le verra. »",
+   "ref": "Sourate Az-Zalzala — 99:7"
+  }
+ ],
+ "end": {
+  "text": "147 fois « plus tard ». Combien en reste-t-il ?",
+  "t0": 64.59,
+  "goldT0": 66.39,
+  "gold": "Ta prochaine prière, à l’heure. Ce soir, Isha.",
+  "t1": 71.99
+ },
+ "captions": [
+  [
+   5.18,
+   9.58,
+   "17 h 40. Une boutique d’horloges. Ça tic-taque partout."
+  ],
+  [
+   9.66,
+   13.86,
+   "Dans ta main, la montre de ton grand-père. Arrêtée."
+  ],
+  [
+   13.94,
+   17.9,
+   "Le vieil horloger l’ouvre. Il lit à voix haute."
+  ],
+  [
+   17.98,
+   22.0,
+   "Gravé dedans : « Pour Yassine. Prie à l’heure. »"
+  ],
+  [
+   22.08,
+   25.52,
+   "Yassine, c’est toi. Tu avais onze ans."
+  ],
+  [
+   25.6,
+   30.0,
+   "Depuis, tu dis : « Plus tard. Quand j’aurai le temps. »"
+  ],
+  [
+   30.08,
+   33.93,
+   "Et d’un coup, toutes les horloges s’arrêtent."
+  ],
+  [
+   34.01,
+   38.21,
+   "Le silence. Comme le jour où son cœur s’est arrêté."
+  ],
+  [
+   48.89,
+   52.27,
+   "18 h 02. Rentré. L’eau coule, froide."
+  ],
+  [
+   52.35,
+   56.61,
+   "Pas une grande résolution. Juste Maghrib, à l’heure."
+  ],
+  [
+   56.69,
+   60.65,
+   "À ton poignet, sa montre. Réparée. Elle avance."
+  ],
+  [
+   60.73,
+   63.81,
+   "Toi aussi. Une prière à la fois."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "clock_shop",
+   "dur": 38.69,
+   "opts": {
+    "stop": 0.77
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "wudu",
+   "dur": 15.8,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "« PLUS TARD » · 2026",
+   "time": "147",
+   "sub": "COMMENCÉ : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 38.29
+  },
+  {
+   "label": "MAGHRIB · 28 DÉCEMBRE",
+   "time": "18 H 02",
+   "sub": "À L’HEURE",
+   "box": true,
+   "t0": 48.69,
+   "t1": 63.89
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "heure",
+  "Maghrib",
+  "avance",
+  "fois"
+ ],
+ "post": {
+  "caption": "« Plus tard. » 147 fois cette année. L’horloge, elle, n’attend pas. 🤍\n\n« Quiconque fait un bien fût-ce du poids d’un atome, le verra. » (99:7)\n\nPas besoin d’une grande résolution. Juste ta prochaine prière, à l’heure. Ce soir, Isha.",
+  "hashtags": "#rappel #islam #rappelislamique #salat #temps #muslim #deen #coran #priere",
+  "youtube_title": "« Plus tard. » 147 fois cette année. L’horloge avance. #rappel #islam"
+ }
+}

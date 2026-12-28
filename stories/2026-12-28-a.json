@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-28-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.78,
+  "text": "17 questions à ton téléphone ce matin. 0 à Allah.",
+  "gold": [
+   "17",
+   "questions",
+   "0"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 39.27,
+   "t1": 47.77,
+   "text": "« Je suis tout proche : Je réponds à l'appel de celui qui Me prie quand il Me prie. »",
+   "ref": "Sourate Al-Baqara — 2:186"
+  }
+ ],
+ "end": {
+  "text": "17 questions à ton téléphone. Et à Allah ?",
+  "t0": 68.31,
+  "goldT0": 70.11,
+  "gold": "Ce soir, avant de dormir : deux minutes de dua, mains ouvertes.",
+  "t1": 75.71
+ },
+ "captions": [
+  [
+   4.86,
+   8.82,
+   "Lundi, 8 h 14. Quai de la ligne 4. Tu as froid."
+  ],
+  [
+   8.9,
+   13.3,
+   "« Météo ? » « Retard ligne 4 ? » « Pharmacie ouverte ? »"
+  ],
+  [
+   13.38,
+   17.29,
+   "Ton téléphone répond à tout. En deux secondes."
+  ],
+  [
+   17.37,
+   21.77,
+   "La pharmacie, c’est pour ton père. Ses examens : jeudi."
+  ],
+  [
+   21.85,
+   25.81,
+   "Cette nuit, tu as tout lu sur sa maladie. Tout."
+  ],
+  [
+   25.89,
+   29.85,
+   "À côté de toi, une vieille dame lève les mains."
+  ],
+  [
+   29.93,
+   33.95,
+   "Ses lèvres bougent. Elle ne regarde aucun écran."
+  ],
+  [
+   34.03,
+   38.29,
+   "Le métro arrive. Et toi, tu n’as rien demandé à Lui."
+  ],
+  [
+   48.97,
+   52.29,
+   "22 h 10. La pluie contre ta fenêtre."
+  ],
+  [
+   52.37,
+   55.63,
+   "Le téléphone retourné, loin de toi."
+  ],
+  [
+   55.71,
+   59.38,
+   "Tu ouvres les mains. Comme elle, ce matin."
+  ],
+  [
+   59.46,
+   63.25,
+   "« Yâ Allah, guéris mon père. » Rien de plus."
+  ],
+  [
+   63.33,
+   67.53,
+   "La 18e question de ta journée. La seule qui compte."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "metro_platform",
+   "dur": 38.77,
+   "opts": {
+    "train": 0.82,
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "window_rain",
+   "dur": 19.44,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "QUESTIONS AU TÉLÉPHONE · CE MATIN",
+   "time": "17",
+   "sub": "À ALLAH : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 38.37
+  },
+  {
+   "label": "QUESTIONS À ALLAH · CE SOIR",
+   "time": "1",
+   "sub": "MAINS OUVERTES",
+   "box": true,
+   "t0": 48.77,
+   "t1": 67.61
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "mains",
+  "père",
+  "compte"
+ ],
+ "post": {
+  "caption": "17 questions à ton téléphone ce matin. Combien à Allah ? 🤍\n\n« Je suis tout proche : Je réponds à l’appel de celui qui Me prie quand il Me prie. » (2:186)\n\nTon téléphone répond en deux secondes. Allah t’entend avant même que tu parles. Ce soir, avant de dormir : deux minutes de dua, mains ouvertes.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #invocation #muslim #deen #coran #allah",
+  "youtube_title": "17 questions à ton téléphone ce matin. 0 à Allah. #rappel #islam"
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-28-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.1,
+  "text": "9 fois ton appli bancaire aujourd’hui. 0 « Yâ Razzâq ».",
+  "gold": [
+   "9",
+   "fois",
+   "0"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 37.98,
+   "t1": 46.48,
+   "text": "« Et quiconque place sa confiance en Allah, Il lui suffit. »",
+   "ref": "Sourate At-Talâq — 65:3"
+  }
+ ],
+ "end": {
+  "text": "9 fois ton solde aujourd’hui. Et ton cœur, à qui ?",
+  "t0": 68.84,
+  "goldT0": 70.64,
+  "gold": "Ce soir, deux rak’as. Confie-Lui ton lendemain.",
+  "t1": 76.24
+ },
+ "captions": [
+  [
+   5.18,
+   8.97,
+   "7 h 52. Un taxi. Ton entretien est à 8 h 30."
+  ],
+  [
+   9.05,
+   12.43,
+   "Le compteur grimpe. Ton solde : 63 €."
+  ],
+  [
+   12.51,
+   16.65,
+   "Le loyer tombe dans six jours. Tu rouvres l’appli."
+  ],
+  [
+   16.73,
+   20.58,
+   "Même chiffre. Ton ventre se serre quand même."
+  ],
+  [
+   20.66,
+   24.57,
+   "Feu rouge. Le chauffeur murmure quelque chose."
+  ],
+  [
+   24.65,
+   28.91,
+   "« Hasbiyallah. » Il croise ton regard dans le rétro."
+  ],
+  [
+   28.99,
+   33.25,
+   "« Le rizq est écrit, mon frère. Toi, fais ta part. »"
+  ],
+  [
+   33.33,
+   37.0,
+   "Il dit ça en souriant. Comme une évidence."
+  ],
+  [
+   47.68,
+   51.82,
+   "8 h 21. Salle d’attente. Ticket A052 dans la main."
+  ],
+  [
+   51.9,
+   55.92,
+   "Le téléphone reste dans ta poche. Pour une fois."
+  ],
+  [
+   56.0,
+   60.14,
+   "Tu murmures : « Yâ Allah, je Te confie la suite. »"
+  ],
+  [
+   60.22,
+   64.13,
+   "Ton numéro s’affiche. Tu te lèves, plus léger."
+  ],
+  [
+   64.21,
+   68.06,
+   "Le poste n’est pas encore à toi. La paix, si."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "taxi",
+   "dur": 37.48,
+   "opts": {
+    "time": "dawn",
+    "meter": 7.2
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "waiting_room",
+   "dur": 21.26,
+   "opts": {
+    "call": 0.6
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "APPLI BANCAIRE · AUJOURD’HUI",
+   "time": "9",
+   "sub": "« YÂ RAZZÂQ » : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 37.08
+  },
+  {
+   "label": "APPLI BANCAIRE · DEPUIS LE TAXI",
+   "time": "0",
+   "sub": "CONFIÉ À ALLAH",
+   "box": true,
+   "t0": 47.48,
+   "t1": 68.14
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "rizq",
+  "Hasbiyallah",
+  "Allah",
+  "suite",
+  "paix",
+  "léger"
+ ],
+ "post": {
+  "caption": "9 fois ton appli bancaire aujourd’hui. Et combien de fois « Yâ Razzâq » ? 🤍\n\n« Et quiconque place sa confiance en Allah, Il lui suffit. » (65:3)\n\nFais ta part, puis confie-Lui la suite. Ce soir, deux rak’as : confie-Lui ton lendemain.",
+  "hashtags": "#rappel #islam #rappelislamique #tawakkul #rizq #muslim #deen #coran #confiance",
+  "youtube_title": "9 fois ton appli bancaire aujourd’hui. 0 « Yâ Razzâq ». #rappel #islam"
+ }
+}
