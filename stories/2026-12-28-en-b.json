@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-28-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "4 deadlines. 2 hours of sleep. 0 words to Allah.",
+  "gold": [
+   "4",
+   "Allah."
+  ],
+  "t0": 0.3,
+  "t1": 4.6
+ },
+ "hud": [
+  {
+   "label": "DEADLINES THIS WEEK",
+   "time": "4",
+   "sub": "TOLD ALLAH: 0",
+   "t0": 0.2,
+   "t1": 29.31,
+   "box": true
+  },
+  {
+   "label": "WORRIES TOLD TO ALLAH",
+   "time": "4",
+   "sub": "OUT OF 4",
+   "t0": 38.61,
+   "t1": 56.05,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 30.01,
+   "t1": 37.81,
+   "text": "“Allah does not charge a soul except [with that within] its capacity.”",
+   "ref": "Surah Al-Baqarah — 2:286"
+  }
+ ],
+ "end": {
+  "text": "4 deadlines. Did you tell Him even one?",
+  "gold": "Before you sleep today: 2 rak‘ahs. Tell Him what’s too heavy.",
+  "t0": 56.65,
+  "goldT0": 58.45,
+  "t1": 63.85
+ },
+ "captions": [
+  [
+   4.7,
+   7.61,
+   "Monday. 7:12 a.m. Platform 2."
+  ],
+  [
+   7.69,
+   11.36,
+   "Your chest is tight before the day starts."
+  ],
+  [
+   11.44,
+   15.05,
+   "Report at 10. Client at 1. Exam Thursday."
+  ],
+  [
+   15.13,
+   18.92,
+   "You told your boss. You told the group chat."
+  ],
+  [
+   19.0,
+   22.02,
+   "The doors open. You can’t move."
+  ],
+  [
+   22.1,
+   25.48,
+   "Everyone rushes in. You let it leave."
+  ],
+  [
+   25.56,
+   29.11,
+   "You never told the One who can carry it."
+  ],
+  [
+   38.71,
+   41.56,
+   "Evening. Rain on the window."
+  ],
+  [
+   41.64,
+   45.13,
+   "You pray two rak‘ahs. Slowly, for once."
+  ],
+  [
+   45.21,
+   49.0,
+   "Then you just talk. Every deadline, by name."
+  ],
+  [
+   49.08,
+   52.16,
+   "Nothing on the list has changed."
+  ],
+  [
+   52.24,
+   55.85,
+   "But you’re not carrying it alone anymore."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "metro_platform",
+   "dur": 29.41,
+   "opts": {
+    "train": 0.626
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "window_rain",
+   "dur": 17.74,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "One",
+  "carry",
+  "rak‘ahs.",
+  "alone"
+ ],
+ "post": {
+  "caption": "4 deadlines. 2 hours of sleep. 0 words to Allah. 🤍\n\n7:12 a.m., platform 2. Report at 10, client at 1, exam on Thursday. You told your boss. You told the group chat. You told your pillow at 3 a.m. You never told the One who can carry it.\n\n“Allah does not charge a soul except [with that within] its capacity.” (2:286)\n\nTwo rak‘ahs, slowly. Then just talk to Him, every deadline by name. The list hasn’t changed. But you’re not carrying it alone anymore.\n\nBefore you sleep today: 2 rak‘ahs. Tell Him what’s too heavy.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #stress #dua #tawakkul #salah",
+  "youtube_title": "4 deadlines. 0 words to Allah 🤍 #islam #quran"
+ }
+}

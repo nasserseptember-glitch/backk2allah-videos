@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-28-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "You’ve had 9,125 mornings. You thanked Him for none.",
+  "gold": [
+   "9,125",
+   "none."
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "MORNINGS SO FAR",
+   "time": "9,125",
+   "sub": "ALHAMDULILLAH: 0",
+   "t0": 0.2,
+   "t1": 28.53,
+   "box": true
+  },
+  {
+   "label": "THIS MORNING · 7:02 AM",
+   "time": "3",
+   "sub": "BLESSINGS COUNTED",
+   "t0": 37.83,
+   "t1": 55.45,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 29.23,
+   "t1": 37.03,
+   "text": "“So remember Me; I will remember you.”",
+   "ref": "Surah Al-Baqarah — 2:152"
+  }
+ ],
+ "end": {
+  "text": "9,125 mornings. How many did you thank Him for?",
+  "gold": "Right now: name 3 blessings from this morning. Say Alhamdulillah.",
+  "t0": 56.05,
+  "goldT0": 57.85,
+  "t1": 63.25
+ },
+ "captions": [
+  [
+   4.8,
+   8.06,
+   "Your first night camping. 6:41 a.m."
+  ],
+  [
+   8.14,
+   11.34,
+   "Cold toes. No signal. You grumble."
+  ],
+  [
+   11.42,
+   14.21,
+   "Then you pull the zip open."
+  ],
+  [
+   14.29,
+   17.67,
+   "And the sun rises over the mountains."
+  ],
+  [
+   17.75,
+   21.42,
+   "Air in your lungs. Eyes that can see this."
+  ],
+  [
+   21.5,
+   24.76,
+   "Nobody ever sent you a bill for it."
+  ],
+  [
+   24.84,
+   28.33,
+   "25 years of mornings. All of them free."
+  ],
+  [
+   37.93,
+   41.31,
+   "You walk down to the water. Ice cold."
+  ],
+  [
+   41.39,
+   44.77,
+   "Wudu, with a whole mountain watching."
+  ],
+  [
+   44.85,
+   48.34,
+   "First word of the day: “Alhamdulillah.”"
+  ],
+  [
+   48.42,
+   52.03,
+   "For the eyes. For the air. For the water."
+  ],
+  [
+   52.11,
+   55.25,
+   "Morning 9,126 won’t go unthanked."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "tent",
+   "dur": 28.63,
+   "opts": {
+    "open": 0.409
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "waterfall",
+   "dur": 17.92,
+   "opts": {
+    "hands": 0.254
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "sun",
+  "free.",
+  "“Alhamdulillah.”",
+  "unthanked."
+ ],
+ "post": {
+  "caption": "You’ve had 9,125 mornings. You thanked Him for none. 🤍\n\n6:41 a.m., your first night camping. Cold toes, stiff back, no signal. You grumble about everything. Then you pull the zip open, and the sun rises over the mountains. Nobody ever sent you a bill for it.\n\n“So remember Me; I will remember you.” (2:152)\n\nFirst word of the day: “Alhamdulillah.” For the eyes. For the air. For the water.\n\nRight now: name 3 blessings from this morning. Say Alhamdulillah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #alhamdulillah #gratitude #shukr #dhikr",
+  "youtube_title": "9,125 mornings. You thanked Him for none 🤍 #islam #quran"
+ }
+}

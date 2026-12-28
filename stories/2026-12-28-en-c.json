@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-28-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "11 years he parked next to you. Today, his spot is empty.",
+  "gold": [
+   "11",
+   "empty."
+  ],
+  "t0": 0.3,
+  "t1": 4.8
+ },
+ "hud": [
+  {
+   "label": "LEVEL B2 · SPOT 48",
+   "time": "11",
+   "sub": "YEARS SIDE BY SIDE",
+   "t0": 0.2,
+   "t1": 29.63,
+   "box": true
+  },
+  {
+   "label": "ISHA TONIGHT",
+   "time": "6:31",
+   "sub": "ON TIME · FIRST ROW",
+   "t0": 38.93,
+   "t1": 56.43,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 30.33,
+   "t1": 38.13,
+   "text": "“Every soul will taste death.”",
+   "ref": "Surah Al-Imran — 3:185"
+  }
+ ],
+ "end": {
+  "text": "11 years of “next time.” What if there isn’t one?",
+  "gold": "Tonight at Isha: go to the mosque. Pray it like your last.",
+  "t0": 57.03,
+  "goldT0": 58.83,
+  "t1": 64.23
+ },
+ "captions": [
+  [
+   4.9,
+   8.34,
+   "Level B2. 6:04 p.m. End of your shift."
+  ],
+  [
+   8.42,
+   11.44,
+   "Spot 48 is empty. Karim’s spot."
+  ],
+  [
+   11.52,
+   15.07,
+   "Every evening: “See you tomorrow, akhi.”"
+  ],
+  [
+   15.15,
+   18.7,
+   "Friday he didn’t come in. His heart. 46."
+  ],
+  [
+   18.78,
+   21.69,
+   "His mug is still on his desk."
+  ],
+  [
+   21.77,
+   25.56,
+   "You never once prayed with him. “Next time.”"
+  ],
+  [
+   25.64,
+   29.43,
+   "Your car flashes. You can’t just drive home."
+  ],
+  [
+   39.03,
+   42.05,
+   "You park by the mosque instead."
+  ],
+  [
+   42.13,
+   45.98,
+   "Snow. Footprints already leading to the door."
+  ],
+  [
+   46.06,
+   48.97,
+   "Someone got there before you."
+  ],
+  [
+   49.05,
+   52.66,
+   "Isha. First row. You pray like it counts."
+  ],
+  [
+   52.74,
+   56.23,
+   "Du‘a for Karim. Then, quietly, for you."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "parking",
+   "dur": 29.73,
+   "opts": {
+    "unlock": 0.869
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "snow_street",
+   "dur": 17.8
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "empty.",
+  "“Next",
+  "Isha.",
+  "counts."
+ ],
+ "post": {
+  "caption": "11 years he parked next to you. Today, his spot is empty. 🤍\n\nLevel B2, end of your shift. Spot 48 is Karim’s spot. Every evening: “See you tomorrow, akhi.” Friday he didn’t come in. His heart. 46 years old. You never once prayed with him. Always “next time.”\n\n“Every soul will taste death.” (3:185)\n\nYou park by the mosque instead. Snow, and footprints already leading to the door. Isha, first row. Du‘a for him. Then, quietly, for you.\n\nTonight at Isha: go to the mosque. Pray it like your last.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #death #akhirah #salah #brotherhood",
+  "youtube_title": "11 years side by side. Today his spot is empty 🤍 #islam #quran"
+ }
+}
