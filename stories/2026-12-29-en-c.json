@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-29-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "9 minutes on the platform. 0 seconds of du‘a.",
+  "gold": [
+   "9",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 4.9
+ },
+ "hud": [
+  {
+   "label": "WAITING FOR THE METRO",
+   "time": "9 MIN",
+   "sub": "DU‘A: 0 SEC",
+   "t0": 5.2,
+   "t1": 30.03,
+   "box": true
+  },
+  {
+   "label": "LINE 4 · STOPS",
+   "time": "12",
+   "sub": "DU‘AS ON THE WAY HOME",
+   "t0": 39.23,
+   "t1": 52.56,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 30.83,
+   "t1": 38.33,
+   "text": "“Call upon Me; I will respond to you.”",
+   "ref": "Surah Ghafir — 40:60"
+  }
+ ],
+ "end": {
+  "text": "9 minutes of waiting. Who did you talk to?",
+  "gold": "Tonight, on your way home: one du‘a per stop.",
+  "t0": 53.26,
+  "goldT0": 55.06,
+  "t1": 60.46
+ },
+ "captions": [
+  [
+   5.1,
+   8.83,
+   "5:41 p.m. Line 4. Nine minutes to wait."
+  ],
+  [
+   8.91,
+   11.76,
+   "You sigh. Thumb out. Scroll."
+  ],
+  [
+   11.84,
+   15.27,
+   "Reels. Prices. Someone else’s holiday."
+  ],
+  [
+   15.35,
+   18.73,
+   "Next to you, an old man. Lips moving."
+  ],
+  [
+   18.81,
+   22.77,
+   "Beads slipping through his fingers. One by one."
+  ],
+  [
+   22.85,
+   26.41,
+   "“Nine minutes,” he smiles. “A gift, no?”"
+  ],
+  [
+   26.49,
+   29.8,
+   "The train comes in. You saw nothing."
+  ],
+  [
+   39.23,
+   42.37,
+   "Same train. Phone in your pocket."
+  ],
+  [
+   42.45,
+   45.83,
+   "You close your eyes between stations."
+  ],
+  [
+   45.91,
+   49.46,
+   "You ask Him what you never asked anyone."
+  ],
+  [
+   49.54,
+   52.33,
+   "Twelve stops. Twelve du‘as."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 5.0
+  },
+  {
+   "scene": "metro_platform",
+   "opts": {
+    "phone": true,
+    "train": 0.86
+   },
+   "dur": 25.13
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "train",
+   "opts": {
+    "phone": false
+   },
+   "dur": 13.53
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "gift,",
+  "Him",
+  "du‘as."
+ ],
+ "post": {
+  "caption": "9 minutes on the platform. 0 seconds of du‘a. 🤍\n\n5:41 p.m., line 4. The board says 9 minutes. You sigh, thumb out, scroll. Next to you, an old man, lips moving, beads slipping through his fingers. “Nine minutes,” he smiles. “A gift, no?”\n\n“Call upon Me; I will respond to you.” (40:60)\n\nSame train, phone in your pocket. You close your eyes between stations and ask Him what you never asked anyone. Twelve stops. Twelve du‘as.\n\nTonight, on your way home: one du‘a per stop.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dua #dhikr #commute #screentime",
+  "youtube_title": "9 minutes on the platform. 0 seconds of du‘a 🤍 #islam #quran"
+ }
+}

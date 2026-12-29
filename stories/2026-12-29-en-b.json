@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-29-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "47 messages about her today. Not one du‘a for her.",
+  "gold": [
+   "47",
+   "du‘a"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "GROUP CHAT · ABOUT YASMIN",
+   "time": "47",
+   "sub": "DU‘A FOR HER: 0",
+   "t0": 0.2,
+   "t1": 30.85,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB · FOR YASMIN",
+   "time": "1",
+   "sub": "DU‘A · BY NAME",
+   "t0": 40.05,
+   "t1": 54.08,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 31.65,
+   "t1": 39.15,
+   "text": "“Indeed, Allah loves those who are constantly repentant.”",
+   "ref": "Surah Al-Baqarah — 2:222"
+  }
+ ],
+ "end": {
+  "text": "47 messages about her. How many du‘as?",
+  "gold": "Before Maghrib today: one du‘a for her, by name.",
+  "t0": 54.78,
+  "goldT0": 56.58,
+  "t1": 61.98
+ },
+ "captions": [
+  [
+   4.8,
+   8.71,
+   "4:52 p.m. Back seat of a taxi. The meter runs."
+  ],
+  [
+   8.79,
+   12.34,
+   "The group chat is on fire. About Yasmin."
+  ],
+  [
+   12.42,
+   16.03,
+   "Her divorce. Her clothes. Her “attitude.”"
+  ],
+  [
+   16.11,
+   20.02,
+   "You add a line. Then another. Everyone laughs."
+  ],
+  [
+   20.1,
+   23.53,
+   "Every cent is counted. Every word too."
+  ],
+  [
+   23.61,
+   26.93,
+   "Then a private message. From Yasmin."
+  ],
+  [
+   27.01,
+   30.62,
+   "“Can you make du‘a for me? I’m not okay.”"
+  ],
+  [
+   40.05,
+   42.96,
+   "You leave the group. Quietly."
+  ],
+  [
+   43.04,
+   46.71,
+   "Maghrib. The tea goes cold on the balcony."
+  ],
+  [
+   46.79,
+   50.28,
+   "You raise your hands. You say her name."
+  ],
+  [
+   50.36,
+   53.85,
+   "The first kind words about her all day."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "taxi",
+   "opts": {
+    "phone": true,
+    "meter": 9.8
+   },
+   "dur": 30.95
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "balcony",
+   "opts": {},
+   "dur": 14.23
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Yasmin.",
+  "okay.”",
+  "name.",
+  "kind"
+ ],
+ "post": {
+  "caption": "47 messages about her today. Not one du‘a for her. 🤍\n\n4:52 p.m., back seat of a taxi. The group chat is on fire, all about Yasmin. Her divorce. Her clothes. Her “attitude.” You add a line, then another. Then a private message, from Yasmin: “Can you make du‘a for me? I’m not okay.”\n\n“Indeed, Allah loves those who are constantly repentant.” (2:222)\n\nYou leave the group, quietly. Maghrib on the balcony. You raise your hands and say her name: the first kind words about her all day.\n\nBefore Maghrib today: one du‘a for her, by name.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #gheebah #backbiting #dua #tawba",
+  "youtube_title": "47 messages about her. Not one du‘a for her 🤍 #islam #quran"
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-29-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "7 New Years. 7 promises to Allah. 0 prayers started.",
+  "gold": [
+   "7",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "“NEXT YEAR, I’LL PRAY”",
+   "time": "7×",
+   "sub": "PRAYERS STARTED: 0",
+   "t0": 0.2,
+   "t1": 32.13,
+   "box": true
+  },
+  {
+   "label": "TODAY · DHUHR",
+   "time": "12:47",
+   "sub": "DAY 1 · NOT “NEXT YEAR”",
+   "t0": 41.33,
+   "t1": 54.81,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 32.93,
+   "t1": 40.43,
+   "text": "“For indeed, with hardship [will be] ease.”",
+   "ref": "Surah Ash-Sharh — 94:5"
+  }
+ ],
+ "end": {
+  "text": "7 New Years of “next year.” Why wait for an 8th?",
+  "gold": "Today, at Dhuhr: pray. Don’t wait for January 1st.",
+  "t0": 55.51,
+  "goldT0": 57.31,
+  "t1": 62.71
+ },
+ "captions": [
+  [
+   4.8,
+   8.18,
+   "Monday, 10:14 a.m. A tiny clock shop."
+  ],
+  [
+   8.26,
+   11.63,
+   "You bring Grandpa’s old pocket watch."
+  ],
+  [
+   11.71,
+   14.8,
+   "“It stopped years ago,” you say."
+  ],
+  [
+   14.88,
+   17.96,
+   "The old man opens it. He smiles."
+  ],
+  [
+   18.04,
+   21.3,
+   "“It isn’t broken. Nobody wound it.”"
+  ],
+  [
+   21.38,
+   25.11,
+   "Grandpa wound it every morning. After Fajr."
+  ],
+  [
+   25.19,
+   28.56,
+   "You stopped praying the year he died."
+  ],
+  [
+   28.64,
+   31.9,
+   "Every clock in the shop goes quiet."
+  ],
+  [
+   41.33,
+   44.88,
+   "12:47 p.m. You wind the watch. It ticks."
+  ],
+  [
+   44.96,
+   48.05,
+   "Your first Dhuhr in seven years."
+  ],
+  [
+   48.13,
+   51.8,
+   "Your hands still remember. He taught them."
+  ],
+  [
+   51.88,
+   54.58,
+   "Not “next year.” Today."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "clock_shop",
+   "opts": {
+    "time": "day",
+    "stop": 0.889
+   },
+   "dur": 32.23
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "mosque_int",
+   "opts": {
+    "povBow": true,
+    "ruku": [
+     [
+      6.5,
+      10.0
+     ]
+    ]
+   },
+   "dur": 13.68
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Fajr.",
+  "quiet.",
+  "ticks.",
+  "Today."
+ ],
+ "post": {
+  "caption": "7 New Years. 7 promises to Allah. 0 prayers started. 🤍\n\n10:14 a.m., a tiny clock shop. You bring Grandpa’s old pocket watch. The old man opens it and smiles: “It isn’t broken. Nobody wound it.” Grandpa wound it every morning, after Fajr. You stopped praying the year he died.\n\n“For indeed, with hardship [will be] ease.” (94:5)\n\n12:47 p.m. You wind the watch. It ticks. Your first Dhuhr in seven years. Not “next year.” Today.\n\nToday, at Dhuhr: pray. Don’t wait for January 1st.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #salah #newyear #tawba #prayer",
+  "youtube_title": "7 New Years. 7 promises to Allah. 0 prayers 🤍 #islam #quran"
+ }
+}
