@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-29-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.9,
+  "text": "52 vendredis cette année. Tu étais à Jumu’a 9 fois.",
+  "gold": [
+   "52",
+   "9"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 39.77,
+   "t1": 49.49,
+   "text": "« Ô vous qui avez cru ! Quand on appelle à la Salât du jour du Vendredi, accourez à l'invocation d'Allah et laissez tout négoce. »",
+   "ref": "Sourate Al-Jumuʿa — 62:9"
+  }
+ ],
+ "end": {
+  "text": "52 vendredis par an. Combien pour Lui ?",
+  "t0": 69.86,
+  "goldT0": 71.66,
+  "gold": "Ce vendredi, 12 h 45 : bloque ton agenda. Jumu’a d’abord.",
+  "t1": 77.26
+ },
+ "captions": [
+  [
+   4.98,
+   9.18,
+   "Vendredi, 13 h 12. Parking B2. Ton badge à la main."
+  ],
+  [
+   9.26,
+   13.4,
+   "Réunion à 13 h 30. Puis une autre. Puis le client."
+  ],
+  [
+   13.48,
+   17.33,
+   "Ton téléphone vibre : « Jumu’a dans 10 min »."
+  ],
+  [
+   17.41,
+   21.79,
+   "Tu glisses la notification. Comme 42 fois cette année."
+  ],
+  [
+   21.87,
+   26.07,
+   "Karim, ton collègue, passe, son tapis sous le bras."
+  ],
+  [
+   26.15,
+   30.41,
+   "« Tu viens ? » « Pas aujourd’hui. Trop de travail. »"
+  ],
+  [
+   30.49,
+   34.51,
+   "Il sourit. « Le travail sera encore là à 14 h. »"
+  ],
+  [
+   34.59,
+   38.79,
+   "Ses pas s’éloignent. Tu restes seul, sous le béton."
+  ],
+  [
+   50.59,
+   54.14,
+   "Dans trois jours : vendredi 1er janvier."
+  ],
+  [
+   54.22,
+   57.77,
+   "Ton agenda, 12 h 45 – 14 h : « Absent. »"
+  ],
+  [
+   57.85,
+   61.23,
+   "Karim te fait une place dans le rang."
+  ],
+  [
+   61.31,
+   65.27,
+   "Ton téléphone est resté dans la voiture. Au B2."
+  ],
+  [
+   65.35,
+   69.08,
+   "Une heure pour Lui. Le reste peut attendre."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "parking",
+   "dur": 39.27,
+   "opts": {
+    "unlock": 0.8
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.92
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 19.37
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "VENDREDIS EN 2026",
+   "time": "52",
+   "sub": "À LA JUMU’A : 9",
+   "t0": 0.2,
+   "t1": 38.87,
+   "box": true
+  },
+  {
+   "label": "VENDREDI 1ER JANVIER",
+   "time": "13:05",
+   "sub": "PREMIÈRE JUMU’A DE 2027",
+   "t0": 50.39,
+   "t1": 69.16,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "Jumu'a",
+  "Karim",
+  "Absent"
+ ],
+ "post": {
+  "caption": "52 vendredis cette année. Combien de fois étais-tu à Jumu'a ? 🤍\n\n« Ô vous qui avez cru ! Quand on appelle à la Salât du jour du Vendredi, accourez à l'invocation d'Allah et laissez tout négoce. » (62:9)\n\nLe travail sera encore là à 14 h. Vendredi 1er janvier, première Jumu'a de 2027 : bloque ton agenda à 12 h 45. Jumu'a d'abord.",
+  "hashtags": "#rappel #islam #rappelislamique #jumua #vendredi #salat #muslim #deen #allah",
+  "youtube_title": "52 vendredis cette année. Tu étais à Jumu'a 9 fois. #rappel #islam"
+ }
+}

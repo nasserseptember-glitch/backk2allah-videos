@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-29-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.1,
+  "text": "1 240 cartons portés cette nuit. 0 souci confié à Allah.",
+  "gold": [
+   "1",
+   "240",
+   "0"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 34.87,
+   "t1": 43.57,
+   "text": "« Allah n'impose à aucune âme une charge supérieure à sa capacité. »",
+   "ref": "Sourate Al-Baqara — 2:286"
+  }
+ ],
+ "end": {
+  "text": "1 240 cartons cette nuit. Et tes soucis ?",
+  "t0": 65.3,
+  "goldT0": 67.1,
+  "gold": "Ce soir, avant de dormir : confie-Lui un souci, par son nom.",
+  "t1": 72.7
+ },
+ "captions": [
+  [
+   5.18,
+   9.56,
+   "5 h 40. Ligne 3. Un carton toutes les quatre secondes."
+  ],
+  [
+   9.64,
+   13.96,
+   "Un carton : le loyer. Un autre : la facture de maman."
+  ],
+  [
+   14.04,
+   18.24,
+   "Un autre : le frigo vide. Ton dos ne dit plus rien."
+  ],
+  [
+   18.32,
+   21.76,
+   "Tu portes tout. Seul. Depuis des mois."
+  ],
+  [
+   21.84,
+   25.51,
+   "6 h 02. Moussa, ligne 2, enlève ses gants."
+  ],
+  [
+   25.59,
+   29.67,
+   "Il pose un carton par terre. Et il prie Fajr, là."
+  ],
+  [
+   29.75,
+   33.89,
+   "Toi, tu soulèves le carton suivant. Et le suivant."
+  ],
+  [
+   44.67,
+   48.58,
+   "6 h 40. Le taxi du retour. Le compteur tourne."
+  ],
+  [
+   48.66,
+   52.62,
+   "Tu fermes les yeux. Et tu Lui parles, tout bas."
+  ],
+  [
+   52.7,
+   56.55,
+   "Le loyer. Maman. La fatigue. Tu Lui dis tout."
+  ],
+  [
+   56.63,
+   60.3,
+   "Rien n’est réglé. Mais ton dos se relâche."
+  ],
+  [
+   60.38,
+   64.52,
+   "Pour la première fois, tu n’es plus seul à porter."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "factory",
+   "dur": 34.37,
+   "opts": {
+    "clock": "05:40"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.9
+  },
+  {
+   "scene": "taxi",
+   "dur": 20.73,
+   "opts": {
+    "time": "dawn",
+    "rain": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "CARTONS CETTE NUIT",
+   "time": "1 240",
+   "sub": "SOUCIS CONFIÉS À ALLAH : 0",
+   "t0": 0.2,
+   "t1": 33.97,
+   "box": true
+  },
+  {
+   "label": "TAXI · 6 H 40",
+   "time": "1",
+   "sub": "SOUCI CONFIÉ",
+   "t0": 44.47,
+   "t1": 64.6,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "Fajr",
+  "Moussa",
+  "seul"
+ ],
+ "post": {
+  "caption": "1 240 cartons portés cette nuit. Combien de soucis confiés à Allah ? 🤍\n\n« Allah n'impose à aucune âme une charge supérieure à sa capacité. » (2:286)\n\nTu n'as pas à tout porter seul. Ce soir, avant de dormir : confie-Lui un souci, par son nom.",
+  "hashtags": "#rappel #islam #rappelislamique #tawakkul #dua #travail #muslim #deen #allah",
+  "youtube_title": "1 240 cartons cette nuit. 0 souci confié à Allah. #rappel #islam"
+ }
+}

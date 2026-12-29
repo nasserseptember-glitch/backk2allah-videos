@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-29-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.9,
+  "text": "23 jours enfermé. 0 sajda. Allah t’attend toujours.",
+  "gold": [
+   "23",
+   "0"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 54.18,
+   "t1": 62.88,
+   "text": "« Ne vous laissez pas abattre, ne vous affligez pas. »",
+   "ref": "Sourate Âl ʿImrân — 3:139"
+  }
+ ],
+ "end": {
+  "text": "23 jours enfermé. Ta prochaine sajda, c’est quand ?",
+  "t0": 63.88,
+  "goldT0": 65.68,
+  "gold": "Demain, à Fajr : une sajda. Une seule. Il t’attend.",
+  "t1": 71.28
+ },
+ "captions": [
+  [
+   4.98,
+   9.18,
+   "4 h 26. La manette chauffe. La partie ne finit pas."
+  ],
+  [
+   9.26,
+   13.66,
+   "Ta boutique a fermé le 6 décembre. Sept ans de travail."
+  ],
+  [
+   13.74,
+   17.41,
+   "Depuis, tu joues la nuit. Tu dors le jour."
+  ],
+  [
+   17.49,
+   21.28,
+   "Fajr passe. Dhuhr passe. Tu ne comptes plus."
+  ],
+  [
+   21.36,
+   25.09,
+   "Tu te dis qu’Allah aussi t’a laissé tomber."
+  ],
+  [
+   25.17,
+   28.72,
+   "On frappe. Ton frère, un sac sur le dos."
+  ],
+  [
+   28.8,
+   32.35,
+   "« Prends ta veste. On part avant Fajr. »"
+  ],
+  [
+   33.23,
+   36.96,
+   "6 h 58. La toile est orange. Il fait froid."
+  ],
+  [
+   37.04,
+   40.83,
+   "Ton frère ouvre la tente. Le soleil se lève."
+  ],
+  [
+   40.91,
+   45.17,
+   "Fajr sur l’herbe mouillée. Deux frères, côte à côte."
+  ],
+  [
+   45.25,
+   49.27,
+   "Ton front touche la terre. Et tu pleures, enfin."
+  ],
+  [
+   49.35,
+   53.2,
+   "La boutique est fermée. Pas la porte d’Allah."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "gaming",
+   "dur": 32.83,
+   "opts": {
+    "clock": "04:26"
+   }
+  },
+  {
+   "scene": "tent",
+   "dur": 20.85,
+   "opts": {
+    "open": 0.32
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.9
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "JOURS SANS SORTIR",
+   "time": "23",
+   "sub": "SAJDA : 0",
+   "t0": 0.2,
+   "t1": 32.43,
+   "box": true
+  },
+  {
+   "label": "FAJR · DEHORS",
+   "time": "6:58",
+   "sub": "JOUR 24",
+   "t0": 33.03,
+   "t1": 53.28,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Fajr",
+  "frère",
+  "sajda",
+  "enfin"
+ ],
+ "post": {
+  "caption": "23 jours enfermé. 0 sajda. Allah t'attend toujours. 🤍\n\n« Ne vous laissez pas abattre, ne vous affligez pas. » (3:139)\n\nUne porte s'est fermée. Pas la porte d'Allah. Demain, à Fajr : une sajda. Une seule.",
+  "hashtags": "#rappel #islam #rappelislamique #fajr #espoir #sabr #muslim #deen #allah",
+  "youtube_title": "23 jours enfermé. 0 sajda. Allah t'attend toujours. #rappel #islam"
+ }
+}
