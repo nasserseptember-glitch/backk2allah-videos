@@ -27,7 +27,7 @@
    "time": "23:14",
    "sub": "SHE PICKED UP: 1ST RING",
    "t0": 39.72,
-   "t1": 53.72,
+   "t1": 53.83,
    "box": true
   }
  ],
@@ -42,9 +42,9 @@
  "end": {
   "text": "8 calls from Mum. How many back?",
   "gold": "This morning: call her first. Then make du‘a for her.",
-  "t0": 54.57,
-  "goldT0": 56.37,
-  "t1": 61.77
+  "t0": 54.68,
+  "goldT0": 56.48,
+  "t1": 61.88
  },
  "captions": [
   [
@@ -84,22 +84,22 @@
   ],
   [
    39.82,
-   43.26,
-   "11:14 p.m. You don’t start the engine."
+   43.49,
+   "11:14 p.m. On the road. You call her back."
   ],
   [
-   43.34,
-   46.6,
-   "You call her. First ring. “Habibi?”"
+   43.57,
+   46.71,
+   "Speaker on. First ring. “Habibi?”"
   ],
   [
-   46.68,
-   50.17,
+   46.79,
+   50.28,
    "Twenty minutes. She laughs. You do too."
   ],
   [
-   50.25,
-   53.69,
+   50.36,
+   53.8,
    "Then, in the dark car, a du‘a for her."
   ]
  ],
@@ -121,7 +121,7 @@
     "rain": false,
     "clock": "23:14"
    },
-   "dur": 14.35
+   "dur": 14.46
   },
   {
    "scene": "black",
@@ -135,7 +135,7 @@
   "du‘a"
  ],
  "post": {
-  "caption": "Mum called 8 times. You were “busy.” Allah never is. 🤍\n\n11:06 p.m., parking level B2. Twelve hours at work. 8 missed calls: “Mum.” One voicemail: “Nothing, habibi. I just missed your voice.”\n\n“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.” (2:186)\n\nYou don’t start the engine. You call her. First ring. Then, in the dark car, a du‘a for her.\n\nThis morning: call her first. Then make du‘a for her.",
+  "caption": "Mum called 8 times. You were “busy.” Allah never is. 🤍\n\n11:06 p.m., parking level B2. Twelve hours at work. 8 missed calls: “Mum.” One voicemail: “Nothing, habibi. I just missed your voice.”\n\n“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.” (2:186)\n\n11:14 p.m., on the road, you call her back. First ring: “Habibi?” Then, in the dark car, a du‘a for her.\n\nThis morning: call her first. Then make du‘a for her.",
   "hashtags": "#islamicreminder #islam #muslim #quran #deen #parents #mother #dua #family",
   "youtube_title": "Mum called 8 times. You were “busy.” Allah never is 🤍 #islam #quran"
  }
