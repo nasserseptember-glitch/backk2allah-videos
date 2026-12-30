@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-30-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "23 balance checks this week. 0 du‘as to the Provider.",
+  "gold": [
+   "23",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "BANKING APP · THIS WEEK",
+   "time": "23",
+   "sub": "DU‘A FOR RIZQ: 0",
+   "t0": 0.2,
+   "t1": 30.65,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB",
+   "time": "17:09",
+   "sub": "WORRIES HANDED OVER: ALL",
+   "t0": 40.0,
+   "t1": 52.01,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 31.6,
+   "t1": 39.1,
+   "text": "“And whoever relies upon Allah - then He is sufficient for him.”",
+   "ref": "Surah At-Talaq — 65:3"
+  }
+ ],
+ "end": {
+  "text": "23 checks of your balance. 1 du‘a to the Provider?",
+  "gold": "Tonight at Isha: hand Him your worry. Then sleep.",
+  "t0": 52.86,
+  "goldT0": 54.66,
+  "t1": 60.06
+ },
+ "captions": [
+  [
+   4.8,
+   8.47,
+   "Friday, 5:02 p.m. A taxi home in the rain."
+  ],
+  [
+   8.55,
+   12.16,
+   "Contract ended today. Rent is due Monday."
+  ],
+  [
+   12.24,
+   15.5,
+   "You open your bank app. Again. €61."
+  ],
+  [
+   15.58,
+   19.37,
+   "The meter keeps climbing. So does your fear."
+  ],
+  [
+   19.45,
+   23.3,
+   "The adhan. The driver pulls over by a mosque."
+  ],
+  [
+   23.38,
+   26.87,
+   "“Five minutes, brother. My Lord first.”"
+  ],
+  [
+   26.95,
+   30.62,
+   "“And the meter?” He smiles. “Rizq is His.”"
+  ],
+  [
+   40.1,
+   43.95,
+   "You get out too. Your first Maghrib in weeks."
+  ],
+  [
+   44.03,
+   47.82,
+   "You don’t ask for money. Only: “Suffice me.”"
+  ],
+  [
+   47.9,
+   51.98,
+   "Back in the taxi: still €61. But you can breathe."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "taxi",
+   "opts": {
+    "meter": 7.2
+   },
+   "dur": 30.8
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "mosque_ext",
+   "opts": {
+    "time": "night"
+   },
+   "dur": 12.36
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "€61.",
+  "“Suffice",
+  "breathe."
+ ],
+ "post": {
+  "caption": "23 balance checks this week. 0 du‘as to the Provider. 🤍\n\n5:02 p.m., a taxi home in the rain. Contract ended today. Rent is due Monday. €61. The adhan. The driver pulls over by a mosque: “Five minutes, brother. My Lord first.” “And the meter?” He smiles. “Rizq is His.”\n\n“And whoever relies upon Allah - then He is sufficient for him.” (65:3)\n\nYour first Maghrib in weeks. You don’t ask for money. Only: “Suffice me.”\n\nTonight at Isha: hand Him your worry. Then sleep.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #tawakkul #rizq #dua #maghrib",
+  "youtube_title": "23 balance checks. 0 du‘as to the Provider 🤍 #islam #quran #tawakkul"
+ }
+}

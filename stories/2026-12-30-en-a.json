@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-30-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "Mum called 8 times. You were “busy.” Allah never is.",
+  "gold": [
+   "8",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "MISSED CALLS · MUM",
+   "time": "8",
+   "sub": "CALLED BACK: 0",
+   "t0": 0.2,
+   "t1": 29.37,
+   "box": true
+  },
+  {
+   "label": "CALLING · MUM",
+   "time": "23:14",
+   "sub": "SHE PICKED UP: 1ST RING",
+   "t0": 39.72,
+   "t1": 53.72,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 30.32,
+   "t1": 38.82,
+   "text": "“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.”",
+   "ref": "Surah Al-Baqarah — 2:186"
+  }
+ ],
+ "end": {
+  "text": "8 calls from Mum. How many back?",
+  "gold": "This morning: call her first. Then make du‘a for her.",
+  "t0": 54.57,
+  "goldT0": 56.37,
+  "t1": 61.77
+ },
+ "captions": [
+  [
+   4.8,
+   8.18,
+   "Tuesday, 11:06 p.m. Parking level B2."
+  ],
+  [
+   8.26,
+   11.64,
+   "Twelve hours at work. Your feet ache."
+  ],
+  [
+   11.72,
+   14.92,
+   "Your phone: 8 missed calls. “Mum.”"
+  ],
+  [
+   15.0,
+   18.73,
+   "“I’ll call her tomorrow,” you think. Again."
+  ],
+  [
+   18.81,
+   22.25,
+   "One voicemail. You finally press play."
+  ],
+  [
+   22.33,
+   26.12,
+   "“Nothing, habibi. I just missed your voice.”"
+  ],
+  [
+   26.2,
+   29.34,
+   "When did you last call her first?"
+  ],
+  [
+   39.82,
+   43.26,
+   "11:14 p.m. You don’t start the engine."
+  ],
+  [
+   43.34,
+   46.6,
+   "You call her. First ring. “Habibi?”"
+  ],
+  [
+   46.68,
+   50.17,
+   "Twenty minutes. She laughs. You do too."
+  ],
+  [
+   50.25,
+   53.69,
+   "Then, in the dark car, a du‘a for her."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "parking",
+   "opts": {
+    "unlock": 0.86
+   },
+   "dur": 29.52
+  },
+  {
+   "scene": "black",
+   "dur": 10.0
+  },
+  {
+   "scene": "car_night",
+   "opts": {
+    "rain": false,
+    "clock": "23:14"
+   },
+   "dur": 14.35
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "“Mum.”",
+  "habibi.",
+  "“Habibi?”",
+  "du‘a"
+ ],
+ "post": {
+  "caption": "Mum called 8 times. You were “busy.” Allah never is. 🤍\n\n11:06 p.m., parking level B2. Twelve hours at work. 8 missed calls: “Mum.” One voicemail: “Nothing, habibi. I just missed your voice.”\n\n“Indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.” (2:186)\n\nYou don’t start the engine. You call her. First ring. Then, in the dark car, a du‘a for her.\n\nThis morning: call her first. Then make du‘a for her.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #parents #mother #dua #family",
+  "youtube_title": "Mum called 8 times. You were “busy.” Allah never is 🤍 #islam #quran"
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-30-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "14 hours a day of studying. 0 minutes asking Allah.",
+  "gold": [
+   "14",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "STUDY HOURS · THIS WEEK",
+   "time": "98",
+   "sub": "DU‘A FOR THE EXAM: 0",
+   "t0": 0.2,
+   "t1": 31.75,
+   "box": true
+  },
+  {
+   "label": "ASR · TODAY",
+   "time": "15:58",
+   "sub": "STEP 1: ASK HIM",
+   "t0": 40.6,
+   "t1": 56.53,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 32.7,
+   "t1": 39.7,
+   "text": "“So do not weaken and do not grieve.”",
+   "ref": "Surah Al-Imran — 3:139"
+  }
+ ],
+ "end": {
+  "text": "14 hours for the exam. And for Allah?",
+  "gold": "This afternoon: pray Asr first. Then open the book.",
+  "t0": 57.38,
+  "goldT0": 59.18,
+  "t1": 64.58
+ },
+ "captions": [
+  [
+   4.8,
+   8.35,
+   "Wednesday, 3:12 p.m. Rain on the window."
+  ],
+  [
+   8.43,
+   11.39,
+   "Your tea has gone cold. Again."
+  ],
+  [
+   11.47,
+   14.91,
+   "Results are out. You refresh the page."
+  ],
+  [
+   14.99,
+   18.13,
+   "“FAILED.” Second time. Same exam."
+  ],
+  [
+   18.21,
+   21.7,
+   "Months of studying. Every single night."
+  ],
+  [
+   21.78,
+   25.16,
+   "Not once did you ask Him to help you."
+  ],
+  [
+   25.24,
+   28.5,
+   "Thunder. Your chest feels so heavy."
+  ],
+  [
+   28.58,
+   31.72,
+   "“Maybe I’m just not good enough.”"
+  ],
+  [
+   40.7,
+   43.55,
+   "3:58 p.m. Asr. You stand up."
+  ],
+  [
+   43.63,
+   46.71,
+   "Cold water on your face. Slowly."
+  ],
+  [
+   46.79,
+   50.05,
+   "In sujood, you tell Him everything."
+  ],
+  [
+   50.13,
+   53.04,
+   "Then you open the book again."
+  ],
+  [
+   53.12,
+   56.5,
+   "Same pages. But you’re not alone now."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "window_rain",
+   "opts": {
+    "thunder": 0.8
+   },
+   "dur": 31.9
+  },
+  {
+   "scene": "black",
+   "dur": 8.5
+  },
+  {
+   "scene": "wudu",
+   "opts": {
+    "time": "day"
+   },
+   "dur": 9.83
+  },
+  {
+   "scene": "library",
+   "opts": {
+    "time": "evening"
+   },
+   "dur": 6.45
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "“FAILED.”",
+  "everything.",
+  "alone"
+ ],
+ "post": {
+  "caption": "14 hours a day of studying. 0 minutes asking Allah. 🤍\n\n3:12 p.m., rain on the window. Results are out: “FAILED.” Second time. Months of studying, every night. Not once did you ask Him to help you.\n\n“So do not weaken and do not grieve.” (3:139)\n\n3:58 p.m. Asr. Cold water on your face. In sujood, you tell Him everything. Then you open the book again. Same pages. But you’re not alone now.\n\nThis afternoon: pray Asr first. Then open the book.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #exam #student #dua #salah",
+  "youtube_title": "14 hours of studying. 0 minutes asking Allah 🤍 #islam #quran"
+ }
+}
