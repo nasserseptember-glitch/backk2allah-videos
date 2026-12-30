@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-30-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.9,
+  "text": "Le 31 : 0 invitation. Allah, Lui, t’appelle à Fajr.",
+  "gold": [
+   "0",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 39.6,
+   "t1": 48.6,
+   "text": "« Ton Seigneur ne t'a ni abandonné, ni détesté. »",
+   "ref": "Sourate Ad-Duhâ — 93:3"
+  }
+ ],
+ "end": {
+  "text": "Le 31, personne ne t’a invité ?",
+  "t0": 70.56,
+  "goldT0": 72.36,
+  "gold": "Lui, si. Demain, 6 h 58 : Fajr à la mosquée.",
+  "t1": 77.96
+ },
+ "captions": [
+  [
+   4.98,
+   9.18,
+   "Mercredi, 22 h 40. Ta fenêtre. Il pleut sur la rue."
+  ],
+  [
+   9.26,
+   13.52,
+   "En face, chez les voisins, ça rit. Ça prépare le 31."
+  ],
+  [
+   13.6,
+   17.92,
+   "Sur ton téléphone : des stories de soirées. Sans toi."
+  ],
+  [
+   18.0,
+   22.32,
+   "Le groupe « Les gars » : plus un message depuis Noël."
+  ],
+  [
+   22.4,
+   26.6,
+   "Tu tapes « Vous faites quoi demain ? »… Tu effaces."
+  ],
+  [
+   26.68,
+   30.53,
+   "La bougie tremble. Tu te sens oublié de tous."
+  ],
+  [
+   30.61,
+   34.69,
+   "Puis l’écran s’allume : « Fajr demain : 6 h 58 »."
+  ],
+  [
+   34.77,
+   38.62,
+   "Une invitation. Elle ne s’est jamais arrêtée."
+  ],
+  [
+   49.7,
+   53.37,
+   "Le 31, 6 h 45. La pluie est devenue neige."
+  ],
+  [
+   53.45,
+   57.83,
+   "Dans la neige, des pas. Quelqu’un est passé avant toi."
+  ],
+  [
+   57.91,
+   61.93,
+   "Ils mènent à la mosquée. La lumière est allumée."
+  ],
+  [
+   62.01,
+   66.15,
+   "Là-bas, on te dit « Salam ». On te fait une place."
+  ],
+  [
+   66.23,
+   69.78,
+   "Tu n’étais pas oublié. Tu étais attendu."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "window_rain",
+   "dur": 39.1,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.2
+  },
+  {
+   "scene": "snow_street",
+   "dur": 20.96
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "INVITATIONS POUR LE 31",
+   "time": "0",
+   "sub": "MESSAGES REÇUS CE SOIR : 0",
+   "t0": 0.2,
+   "t1": 38.7,
+   "box": true
+  },
+  {
+   "label": "31 DÉCEMBRE · FAJR",
+   "time": "06:58",
+   "sub": "INVITATION ACCEPTÉE",
+   "t0": 49.5,
+   "t1": 69.86,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "Seigneur",
+  "attendu",
+  "invitation"
+ ],
+ "post": {
+  "caption": "Le 31 : 0 invitation. Mais Allah, Lui, t'appelle à Fajr. 🤍\n\n« Ton Seigneur ne t'a ni abandonné, ni détesté. » (93:3)\n\nTu te sens oublié de tous ce soir ? L'adhan ne s'est jamais arrêté de t'inviter. Demain matin, réponds à Son invitation : Fajr à la mosquée.",
+  "hashtags": "#rappel #islam #rappelislamique #fajr #solitude #31decembre #muslim #deen #allah",
+  "youtube_title": "Le 31 : 0 invitation. Allah, Lui, t'appelle à Fajr. #rappel #islam"
+ }
+}

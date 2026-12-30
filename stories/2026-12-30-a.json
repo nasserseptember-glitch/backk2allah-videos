@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-30-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.9,
+  "text": "4 vœux pour 2027. Dits à tout le monde. Sauf à Allah.",
+  "gold": [
+   "4",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 37.11,
+   "t1": 46.11,
+   "text": "« Invoquez-Moi, Je vous répondrai. »",
+   "ref": "Sourate Ghâfir — 40:60"
+  }
+ ],
+ "end": {
+  "text": "4 vœux pour 2027. Tu les as demandés à Qui ?",
+  "t0": 66.19,
+  "goldT0": 67.99,
+  "gold": "Ce soir, avant de dormir : lève les mains. 4 minutes.",
+  "t1": 73.59
+ },
+ "captions": [
+  [
+   4.98,
+   9.12,
+   "Bivouac près de Merzouga. 23 h 10. Le feu crépite."
+  ],
+  [
+   9.2,
+   12.87,
+   "Yassine demande : « Tes vœux pour 2027 ? »"
+  ],
+  [
+   12.95,
+   16.74,
+   "Tu as ta liste. Dans tes notes depuis lundi."
+  ],
+  [
+   16.82,
+   20.43,
+   "Un CDI. Te marier. Maman guérie. La Omra."
+  ],
+  [
+   20.51,
+   24.59,
+   "Tu l’as lue à ta mère. Au groupe. À ton collègue."
+  ],
+  [
+   24.67,
+   28.16,
+   "Yassine lève les yeux vers les étoiles."
+  ],
+  [
+   28.24,
+   32.03,
+   "« Et à Celui qui donne, tu l’as demandée ? »"
+  ],
+  [
+   32.11,
+   36.13,
+   "Silence. Le feu. Les étoiles. Ta liste, intacte."
+  ],
+  [
+   47.21,
+   50.65,
+   "6 h 52. Fajr prié. Tu ouvres la tente."
+  ],
+  [
+   50.73,
+   54.34,
+   "L’Atlas s’allume. Personne ne te regarde."
+  ],
+  [
+   54.42,
+   57.97,
+   "Tu lèves les mains. Tu Lui dis la liste."
+  ],
+  [
+   58.05,
+   61.19,
+   "Mot à mot. Sans honte. Il écoute."
+  ],
+  [
+   61.27,
+   65.41,
+   "Pour la première fois, tu demandes au bon endroit."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "desert",
+   "dur": 36.61
+  },
+  {
+   "scene": "black",
+   "dur": 10.2
+  },
+  {
+   "scene": "tent",
+   "dur": 19.08,
+   "opts": {
+    "open": 0.3
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "VŒUX POUR 2027",
+   "time": "4",
+   "sub": "DEMANDÉS À ALLAH : 0",
+   "t0": 0.2,
+   "t1": 36.21,
+   "box": true
+  },
+  {
+   "label": "FAJR · BIVOUAC",
+   "time": "06:52",
+   "sub": "DEMANDÉS À ALLAH : 4",
+   "t0": 47.01,
+   "t1": 65.49,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "Qui",
+  "Celui",
+  "Yassine"
+ ],
+ "post": {
+  "caption": "4 vœux pour 2027. Tu les as dits à tout le monde… sauf à Allah ? 🤍\n\n« Invoquez-Moi, Je vous répondrai. » (40:60)\n\nTa liste, tu l'as racontée à ta mère, au groupe, à ton collègue. Ce soir, avant de dormir, lève les mains et dis-la à Celui qui donne. 4 vœux, 4 minutes.",
+  "hashtags": "#rappel #islam #rappelislamique #dua #invocation #2027 #muslim #deen #allah",
+  "youtube_title": "4 vœux pour 2027. Dits à tout le monde. Sauf à Allah. #rappel #islam"
+ }
+}

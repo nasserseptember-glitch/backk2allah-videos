@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-30-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.9,
+  "text": "7 épisodes d’affilée hier. 1 page de Coran ? « Trop long. »",
+  "gold": [
+   "7",
+   "1"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 36.3,
+   "t1": 45.3,
+   "text": "« La vie présente n'est que jouissance trompeuse. »",
+   "ref": "Sourate Al-Hadîd — 57:20"
+  }
+ ],
+ "end": {
+  "text": "7 épisodes. Et pour Allah, combien de pages ?",
+  "t0": 66.59,
+  "goldT0": 68.39,
+  "gold": "Ce soir, avant l’épisode : 1 page. 3 minutes.",
+  "t1": 73.99
+ },
+ "captions": [
+  [
+   4.98,
+   8.89,
+   "Mardi, 1 h 40. Le salon. L’écran éclaire tout."
+  ],
+  [
+   8.97,
+   12.46,
+   "Épisode 7. « Suivant dans 5 secondes. »"
+  ],
+  [
+   12.54,
+   16.39,
+   "Tu ne choisis plus. L’écran choisit pour toi."
+  ],
+  [
+   16.47,
+   20.32,
+   "Maman s’est endormie dans le fauteuil à 23 h."
+  ],
+  [
+   20.4,
+   24.36,
+   "Sur l’étagère, ton Coran. Une page : 3 minutes."
+  ],
+  [
+   24.44,
+   27.93,
+   "Ce soir encore : « Trop long. Demain. »"
+  ],
+  [
+   28.01,
+   31.86,
+   "L’écran se fige : « Êtes-vous toujours là ? »"
+  ],
+  [
+   31.94,
+   35.32,
+   "Même la série te demande où tu en es."
+  ],
+  [
+   46.4,
+   50.8,
+   "Le lendemain, 7 h 48. Quai. Quelques minutes à attendre."
+  ],
+  [
+   50.88,
+   54.79,
+   "Avant, ces minutes, c’était un bout d’épisode."
+  ],
+  [
+   54.87,
+   58.54,
+   "Aujourd’hui, tu ouvres le Coran. Une page."
+  ],
+  [
+   58.62,
+   62.35,
+   "Le métro entre. Tu finis la dernière ligne."
+  ],
+  [
+   62.43,
+   65.81,
+   "Une page par jour. 365 pages en 2027."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "living",
+   "dur": 35.8
+  },
+  {
+   "scene": "black",
+   "dur": 10.2
+  },
+  {
+   "scene": "metro_platform",
+   "dur": 20.29,
+   "opts": {
+    "train": 0.72,
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "ÉPISODES CETTE NUIT",
+   "time": "7",
+   "sub": "PAGES DE CORAN : 0",
+   "t0": 0.2,
+   "t1": 35.4,
+   "box": true
+  },
+  {
+   "label": "QUAI · LE LENDEMAIN",
+   "time": "07:48",
+   "sub": "PAGES DE CORAN : 1",
+   "t0": 46.2,
+   "t1": 65.89,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Coran",
+  "page"
+ ],
+ "post": {
+  "caption": "7 épisodes d'affilée. Et une page de Coran, « trop long » ? 🤍\n\n« La vie présente n'est que jouissance trompeuse. » (57:20)\n\nUne page, c'est 3 minutes. Le temps d'attendre le métro. Ce soir, avant l'épisode : 1 page. Une page par jour, c'est 365 pages en 2027.",
+  "hashtags": "#rappel #islam #rappelislamique #coran #series #tempsdecran #muslim #deen #allah",
+  "youtube_title": "7 épisodes d'affilée. 1 page de Coran ? « Trop long. » #rappel #islam"
+ }
+}
