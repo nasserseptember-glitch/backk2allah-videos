@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-31-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.72,
+  "text": "614 jours sans parler à ton frère. Pour 3 000 €.",
+  "gold": [
+   "614",
+   "3 000 €"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 35.53,
+   "t1": 44.13,
+   "text": "« À côté de la difficulté est, certes, une facilité. »",
+   "ref": "Sourate Ash-Sharh — 94:5-6"
+  }
+ ],
+ "end": {
+  "text": "614 jours. Combien encore ?",
+  "t0": 64.98,
+  "goldT0": 66.78,
+  "gold": "Ce soir, avant Isha : écris-lui « Salam ». Un mot suffit.",
+  "t1": 72.38
+ },
+ "captions": [
+  [
+   4.8,
+   8.53,
+   "Samedi, 16 h 20. Une horlogerie, rue Haute."
+  ],
+  [
+   8.61,
+   12.22,
+   "Dans ta main, la montre de Papa. Arrêtée."
+  ],
+  [
+   12.3,
+   15.79,
+   "Il en avait deux. Une pour chaque fils."
+  ],
+  [
+   15.87,
+   19.78,
+   "Depuis l’héritage, ton frère et toi : silence."
+  ],
+  [
+   19.86,
+   23.35,
+   "L’horloger ouvre le boîtier. Il sourit."
+  ],
+  [
+   23.43,
+   27.28,
+   "« Votre frère est venu mardi. Avec la même. »"
+  ],
+  [
+   27.36,
+   30.74,
+   "« Il a demandé si vous alliez bien. »"
+  ],
+  [
+   30.82,
+   34.55,
+   "Tout s’arrête. 614 jours. Pour de l’argent."
+  ],
+  [
+   45.23,
+   48.96,
+   "19 h 05. L’immeuble de ton frère. 4e étage."
+  ],
+  [
+   49.04,
+   52.71,
+   "Dans ta poche, les deux montres. Réparées."
+  ],
+  [
+   52.79,
+   56.58,
+   "La lumière s’éteint. Tu rallumes. Tu montes."
+  ],
+  [
+   56.66,
+   60.04,
+   "Porte 12. Ton cœur cogne. Tu frappes."
+  ],
+  [
+   60.12,
+   64.2,
+   "Le premier pas pèse. Le reste, Allah le facilite."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "clock_shop",
+   "dur": 35.03,
+   "opts": {
+    "stop": 0.88
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "stairwell",
+   "dur": 19.85,
+   "opts": {
+    "light": 0.386
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "SILENCE AVEC TON FRÈRE",
+   "time": "614",
+   "sub": "JOURS · SALAM : 0",
+   "t0": 0.2,
+   "t1": 34.63,
+   "box": true
+  },
+  {
+   "label": "PORTE 12 · 19 H 05",
+   "time": "1",
+   "sub": "PREMIER PAS",
+   "t0": 45.03,
+   "t1": 64.28,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Papa",
+  "Salam"
+ ],
+ "post": {
+  "caption": "614 jours sans parler à ton frère. Pour 3 000 €. 🤍\n\n« À côté de la difficulté est, certes, une facilité. » (94:5-6)\n\nLe premier pas est le plus lourd. Après, Allah facilite. Ce soir, avant Isha, écris-lui « Salam ». Un mot suffit.",
+  "hashtags": "#rappel #islam #rappelislamique #famille #frere #liensdeparente #muslim #deen #allah",
+  "youtube_title": "614 jours sans parler à ton frère. Pour 3 000 €. #rappel #islam"
+ }
+}

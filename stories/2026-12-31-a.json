@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-31-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.1,
+  "text": "112 battements par minute. Pas une fois le nom d’Allah.",
+  "gold": [
+   "112",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 35.87,
+   "t1": 44.47,
+   "text": "« N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? »",
+   "ref": "Sourate Ar-Raʿd — 13:28"
+  }
+ ],
+ "end": {
+  "text": "112 battements. Combien de fois Son nom ?",
+  "t0": 68.42,
+  "goldT0": 70.22,
+  "gold": "Avant ton prochain stress : 2 minutes de dhikr. Aujourd’hui.",
+  "t1": 75.82
+ },
+ "captions": [
+  [
+   5.18,
+   9.09,
+   "7 h 48. Taxi vers La Défense. Entretien à 9 h."
+  ],
+  [
+   9.17,
+   13.08,
+   "Tu relis tes réponses. Pour la cinquième fois."
+  ],
+  [
+   13.16,
+   16.42,
+   "Le compteur tourne. Ton cœur aussi."
+  ],
+  [
+   16.5,
+   19.76,
+   "Ta montre vibre : « rythme élevé »."
+  ],
+  [
+   19.84,
+   23.98,
+   "Tu as appelé ta mère. Ton cousin. Ton ancien chef."
+  ],
+  [
+   24.06,
+   27.5,
+   "Le chauffeur te regarde dans le rétro."
+  ],
+  [
+   27.58,
+   31.02,
+   "« Et Lui, tu L’as appelé, ce matin ? »"
+  ],
+  [
+   31.1,
+   34.89,
+   "Tu baisses les yeux. Lui, non. Pas une fois."
+  ],
+  [
+   45.57,
+   48.59,
+   "8 h 52. L’ascenseur. 23e étage."
+  ],
+  [
+   48.67,
+   52.4,
+   "Tu ranges le téléphone. Tu fermes les yeux."
+  ],
+  [
+   52.48,
+   56.33,
+   "« Hasbunallah wa niʿma al-wakîl. » Doucement."
+  ],
+  [
+   56.41,
+   60.08,
+   "Les étages défilent. Ton souffle ralentit."
+  ],
+  [
+   60.16,
+   63.95,
+   "Le résultat est à Lui. Toi, tu fais ta part."
+  ],
+  [
+   64.03,
+   67.64,
+   "Les portes s’ouvrent. Tu entres. En paix."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "taxi",
+   "dur": 35.37,
+   "opts": {
+    "time": "dawn",
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "elevator",
+   "dur": 22.95,
+   "opts": {
+    "floors": [
+     1,
+     23
+    ]
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "RYTHME CARDIAQUE · TAXI",
+   "time": "112",
+   "sub": "NOM D’ALLAH : 0",
+   "t0": 0.2,
+   "t1": 34.97,
+   "box": true
+  },
+  {
+   "label": "ASCENSEUR · 8 H 52",
+   "time": "76",
+   "sub": "BPM · DHIKR EN COURS",
+   "t0": 45.37,
+   "t1": 67.72,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "L’as",
+  "Hasbunallah"
+ ],
+ "post": {
+  "caption": "112 battements par minute… et pas une fois le nom d’Allah ? 🤍\n\n« N’est-ce point par l’évocation d’Allah que se tranquillisent les cœurs ? » (13:28)\n\nAvant l’entretien, tu as appelé tout le monde. Sauf Lui. Avant ton prochain stress, donne-Lui 2 minutes de dhikr. Aujourd’hui.",
+  "hashtags": "#rappel #islam #rappelislamique #dhikr #stress #tawakkul #muslim #deen #allah",
+  "youtube_title": "112 battements par minute. Pas une fois le nom d’Allah. #rappel #islam"
+ }
+}

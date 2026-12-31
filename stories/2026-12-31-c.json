@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-31-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 5.1,
+  "text": "Debout jusqu’à minuit pour 10 secondes. Et pour Allah ?",
+  "gold": [
+   "10",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 40.76,
+   "t1": 50.36,
+   "text": "« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. »",
+   "ref": "Sourate Adh-Dhâriyât — 51:17-18"
+  }
+ ],
+ "end": {
+  "text": "Debout pour 10 secondes. Et pour Lui ?",
+  "t0": 72.67,
+  "goldT0": 74.47,
+  "gold": "Cette nuit, avant Fajr : 5 minutes de pardon pour 2026.",
+  "t1": 80.07
+ },
+ "captions": [
+  [
+   5.18,
+   8.79,
+   "23 h 59. Grand-Place. Le froid, la foule."
+  ],
+  [
+   8.87,
+   12.19,
+   "Dix. Neuf. Huit… Tout le monde crie."
+  ],
+  [
+   12.27,
+   16.29,
+   "Des milliers de téléphones levés. Le tien aussi."
+  ],
+  [
+   16.37,
+   20.33,
+   "Le ciel explose. Tu filmes. Tu ne regardes pas."
+  ],
+  [
+   20.41,
+   23.43,
+   "Tu postes. Tu attends les vues."
+  ],
+  [
+   23.51,
+   27.47,
+   "0 h 43. Parking B2. Le bruit est resté là-haut."
+  ],
+  [
+   27.55,
+   31.04,
+   "Notification : « Ta story : 212 vues. »"
+  ],
+  [
+   31.12,
+   35.44,
+   "Toute la ville est restée éveillée. Pour 10 secondes."
+  ],
+  [
+   35.52,
+   39.78,
+   "Et cette heure-là, avant Fajr. Personne ne l’attend."
+  ],
+  [
+   51.46,
+   55.54,
+   "5 h 10. Ta chambre. La pluie. Tout le monde dort."
+  ],
+  [
+   55.62,
+   59.41,
+   "Pas de foule. Pas de téléphone. Pas de vues."
+  ],
+  [
+   59.49,
+   63.63,
+   "Tu ouvres les mains. Tu nommes tes fautes de 2026."
+  ],
+  [
+   63.71,
+   67.85,
+   "Une à une. « Astaghfirullah. » Il voit. Il entend."
+  ],
+  [
+   67.93,
+   71.89,
+   "Pour la première fois, ton année se finit bien."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "newyear",
+   "dur": 23.47,
+   "opts": {
+    "year": 2027,
+    "midnight": 0.71
+   }
+  },
+  {
+   "scene": "parking",
+   "dur": 16.79,
+   "opts": {
+    "unlock": 0.6
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.8
+  },
+  {
+   "scene": "window_rain",
+   "dur": 21.31,
+   "opts": {
+    "time": "night",
+    "mug": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "COMPTE À REBOURS · 31 DÉCEMBRE",
+   "time": "10 S",
+   "sub": "POUR ALLAH : 0 MIN",
+   "dy": 175,
+   "t0": 0.2,
+   "t1": 39.86,
+   "box": true
+  },
+  {
+   "label": "AVANT FAJR · 1ER JANVIER",
+   "time": "05:10",
+   "sub": "POUR ALLAH · SANS PUBLIC",
+   "t0": 51.26,
+   "t1": 71.97,
+   "box": true
+  }
+ ],
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Lui",
+  "Il",
+  "Astaghfirullah",
+  "Fajr"
+ ],
+ "post": {
+  "caption": "Debout jusqu’à minuit pour 10 secondes de feux d’artifice. Et pour Allah ? 🤍\n\n« Ils dormaient peu, la nuit, et aux dernières heures de la nuit ils imploraient le pardon. » (51:17-18)\n\nCette nuit, avant Fajr, sans foule et sans téléphone : 5 minutes de pardon pour ton année 2026. Il entend.",
+  "hashtags": "#rappel #islam #rappelislamique #istighfar #nouvelan #2027 #fajr #muslim #allah",
+  "youtube_title": "Debout jusqu’à minuit pour 10 secondes. Et pour Allah ? #rappel #islam"
+ }
+}
