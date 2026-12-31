@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-31-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "3 alarms for the sunrise photo. 0 for Fajr.",
+  "gold": [
+   "3",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "ALARMS · SUNRISE HIKE",
+   "time": "3",
+   "sub": "ALARMS FOR FAJR: 0",
+   "t0": 0.2,
+   "t1": 31.76,
+   "box": true
+  },
+  {
+   "label": "NEXT MORNING · FAJR",
+   "time": "6:21",
+   "sub": "ALARMS: 1",
+   "t0": 41.11,
+   "t1": 54.68,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 32.71,
+   "t1": 40.11,
+   "text": "“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].”",
+   "ref": "Surah Ad-Duha — 93:3"
+  }
+ ],
+ "end": {
+  "text": "3 alarms for a photo. And for Allah?",
+  "gold": "Tonight: set one alarm. Just for Fajr.",
+  "t0": 55.53,
+  "goldT0": 57.33,
+  "t1": 62.73
+ },
+ "captions": [
+  [
+   4.8,
+   8.41,
+   "Day two of the trip. Your tent, 7:48 a.m."
+  ],
+  [
+   8.49,
+   11.75,
+   "Your phone buzzes. The third alarm."
+  ],
+  [
+   11.83,
+   15.56,
+   "The sunrise photo. You planned it all week."
+  ],
+  [
+   15.64,
+   18.55,
+   "You unzip the tent. Cold air."
+  ],
+  [
+   18.63,
+   22.12,
+   "The sun is already up. Gold everywhere."
+  ],
+  [
+   22.2,
+   25.05,
+   "Fajr ended four minutes ago."
+  ],
+  [
+   25.13,
+   28.45,
+   "You crossed a country for this view."
+  ],
+  [
+   28.53,
+   31.73,
+   "You couldn’t cross a tent for Him."
+  ],
+  [
+   41.21,
+   44.17,
+   "Next morning. One alarm. 6:21."
+  ],
+  [
+   44.25,
+   47.33,
+   "Icy water from the bottle. Wudu."
+  ],
+  [
+   47.41,
+   51.02,
+   "Your mat on the rock. The sky turns pink."
+  ],
+  [
+   51.1,
+   54.65,
+   "This time, you were awake for Him first."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "tent",
+   "opts": {
+    "open": 0.55
+   },
+   "dur": 31.91
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "mountain",
+   "opts": {},
+   "dur": 13.92
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Fajr",
+  "Him.",
+  "first."
+ ],
+ "post": {
+  "caption": "3 alarms for the sunrise photo. 0 for Fajr. 🤍\n\nDay two of the trip, 7:48 a.m. You unzip the tent: the sun is already up. Fajr ended four minutes ago. You crossed a country for this view… but couldn’t cross a tent for Him.\n\n“Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].” (93:3)\n\nNext morning. One alarm. 6:21. Icy water, wudu, your mat on the rock. This time, you were awake for Him first.\n\nTonight: set one alarm. Just for Fajr.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #fajr #salah #travel #hiking",
+  "youtube_title": "3 alarms for the sunrise. 0 for Fajr 🤍 #islam #fajr"
+ }
+}

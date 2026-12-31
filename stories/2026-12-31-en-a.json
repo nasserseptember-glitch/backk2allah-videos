@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-31-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "312 likes on your Umrah photo. Was it for Allah?",
+  "gold": [
+   "312",
+   "Allah?"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "LIKES · UMRAH PHOTO",
+   "time": "312",
+   "sub": "FAJR SINCE YOU CAME BACK: 0",
+   "t0": 0.2,
+   "t1": 30.29,
+   "box": true
+  },
+  {
+   "label": "DHUHR · TODAY",
+   "time": "12:58",
+   "sub": "WITNESSES: ONLY HIM",
+   "t0": 39.64,
+   "t1": 51.99,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 31.24,
+   "t1": 38.64,
+   "text": "“We are closer to him than [his] jugular vein.”",
+   "ref": "Surah Qaf — 50:16"
+  }
+ ],
+ "end": {
+  "text": "312 people saw your photo. Who saw your heart?",
+  "gold": "Today: one good deed no one will ever see.",
+  "t0": 52.84,
+  "goldT0": 54.64,
+  "t1": 60.04
+ },
+ "captions": [
+  [
+   4.8,
+   7.82,
+   "Thursday, 8:52 a.m. Platform 2."
+  ],
+  [
+   7.9,
+   10.81,
+   "You refresh the photo. Again."
+  ],
+  [
+   10.89,
+   13.68,
+   "312 likes. 41 “MashaAllah.”"
+  ],
+  [
+   13.76,
+   17.08,
+   "You smile. Three weeks since Makkah."
+  ],
+  [
+   17.16,
+   20.24,
+   "Three weeks. Not one Fajr since."
+  ],
+  [
+   20.32,
+   23.58,
+   "The train pulls in. The doors open."
+  ],
+  [
+   23.66,
+   26.86,
+   "In the dark glass, just your face."
+  ],
+  [
+   26.94,
+   30.26,
+   "No likes in there. Only you and Him."
+  ],
+  [
+   39.74,
+   42.82,
+   "12:58. A small mosque near work."
+  ],
+  [
+   42.9,
+   45.81,
+   "Your phone stays in your bag."
+  ],
+  [
+   45.89,
+   48.97,
+   "No photo. No story. Just sujood."
+  ],
+  [
+   49.05,
+   51.96,
+   "Only He knows you were there."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "metro_platform",
+   "opts": {
+    "phone": true,
+    "train": 0.66
+   },
+   "dur": 30.44
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "mosque_int",
+   "opts": {
+    "rows": 2
+   },
+   "dur": 12.7
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "“MashaAllah.”",
+  "Him.",
+  "sujood."
+ ],
+ "post": {
+  "caption": "312 likes on your Umrah photo. Was it for Allah? 🤍\n\n8:52 a.m., platform 2. You refresh the photo again. 312 likes, 41 “MashaAllah.” Three weeks since Makkah… and not one Fajr since. The train pulls in. In the dark glass, just your face. No likes in there. Only you and Him.\n\n“We are closer to him than [his] jugular vein.” (50:16)\n\n12:58. A small mosque near work. No photo. No story. Just sujood. Only He knows you were there.\n\nToday: one good deed no one will ever see.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #ikhlas #umrah #sincerity #salah",
+  "youtube_title": "312 likes on your Umrah photo. Was it for Allah? 🤍 #islam #quran"
+ }
+}

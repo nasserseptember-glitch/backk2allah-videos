@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-31-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "He drove you to school 2,000 times. 0 du‘as for him.",
+  "gold": [
+   "2,000",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "SCHOOL RUNS · DAD",
+   "time": "2,000",
+   "sub": "DU‘AS FOR HIM: 0",
+   "t0": 0.2,
+   "t1": 31.71,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB · TODAY",
+   "time": "16:51",
+   "sub": "DU‘AS FOR DAD: 1",
+   "t0": 41.06,
+   "t1": 54.83,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 32.66,
+   "t1": 40.06,
+   "text": "“So whoever does an atom's weight of good will see it.”",
+   "ref": "Surah Az-Zalzalah — 99:7"
+  }
+ ],
+ "end": {
+  "text": "He drove you 2,000 times. And your du‘a?",
+  "gold": "Tonight after Isha: one du‘a, just for him.",
+  "t0": 55.68,
+  "goldT0": 57.48,
+  "t1": 62.88
+ },
+ "captions": [
+  [
+   4.8,
+   7.65,
+   "4:20 p.m. The motorway home."
+  ],
+  [
+   7.73,
+   10.64,
+   "You’re driving Dad’s old car."
+  ],
+  [
+   10.72,
+   14.1,
+   "His tasbih still hangs on the mirror."
+  ],
+  [
+   14.18,
+   17.73,
+   "He can’t drive anymore. His hands shake."
+  ],
+  [
+   17.81,
+   21.48,
+   "Twelve years, he drove you. Every morning."
+  ],
+  [
+   21.56,
+   25.35,
+   "Rain or snow. Never late. Never a complaint."
+  ],
+  [
+   25.43,
+   28.34,
+   "You thanked him. Maybe twice."
+  ],
+  [
+   28.42,
+   31.68,
+   "You never once asked Allah for him."
+  ],
+  [
+   41.16,
+   44.01,
+   "Level B2. 4:51 p.m. Maghrib."
+  ],
+  [
+   44.09,
+   47.35,
+   "Dad’s car blinks. You stop walking."
+  ],
+  [
+   47.43,
+   50.87,
+   "His tasbih in your hand. Hands raised."
+  ],
+  [
+   50.95,
+   54.8,
+   "“Ya Allah, take care of him. Like he did me.”"
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "highway",
+   "opts": {
+    "time": "day",
+    "truckSpeed": 0.6
+   },
+   "dur": 31.86
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "parking",
+   "opts": {
+    "unlock": 0.3
+   },
+   "dur": 14.12
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "tasbih",
+  "Allah",
+  "“Ya"
+ ],
+ "post": {
+  "caption": "He drove you to school 2,000 times. 0 du‘as for him. 🤍\n\n4:20 p.m., the motorway home, in Dad’s old car. His tasbih still hangs on the mirror. He can’t drive anymore. Twelve years he drove you, every morning, never a complaint. You thanked him maybe twice. You never once asked Allah for him.\n\n“So whoever does an atom's weight of good will see it.” (99:7)\n\nLevel B2. Maghrib. You stop by the car, his tasbih in your hand: “Ya Allah, take care of him. Like he did me.”\n\nTonight after Isha: one du‘a, just for him.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #parents #dad #dua #family",
+  "youtube_title": "He drove you to school 2,000 times. 0 du‘as for him 🤍 #islam #dua"
+ }
+}
