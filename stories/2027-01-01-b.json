@@ -1,0 +1,159 @@
+{
+ "id": "2027-01-01-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.5,
+  "text": "30 litres d’eau ce matin. 0 « Alhamdulillah ».",
+  "gold": [
+   "30",
+   "litres",
+   "0",
+   "Alhamdulillah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 38.48,
+   "t1": 46.98,
+   "text": "« Souvenez-vous de Moi, Je vous récompenserai. »",
+   "ref": "Sourate Al-Baqara — 2:152"
+  }
+ ],
+ "captions": [
+  [
+   4.58,
+   8.72,
+   "7 h 20. Le robinet coule. Tu te brosses les dents."
+  ],
+  [
+   8.8,
+   12.12,
+   "La douche. L’évier. La chasse d’eau."
+  ],
+  [
+   12.2,
+   15.93,
+   "Trente litres avant même le petit-déjeuner."
+  ],
+  [
+   16.01,
+   20.21,
+   "L’eau chaude arrive toujours. Tu n’y penses jamais."
+  ],
+  [
+   20.99,
+   25.07,
+   "Au même moment, ailleurs. Un enfant et sa cruche."
+  ],
+  [
+   25.15,
+   28.82,
+   "Quarante minutes de marche jusqu’au puits."
+  ],
+  [
+   28.9,
+   33.1,
+   "Il boit une gorgée. Il murmure : « Alhamdulillah. »"
+  ],
+  [
+   33.18,
+   37.5,
+   "Lui, une cruche. Toi, trente litres. Et pas un merci."
+  ],
+  [
+   48.08,
+   52.34,
+   "13 h 10. La fontaine de la mosquée. Wudu pour Dhuhr."
+  ],
+  [
+   52.42,
+   55.97,
+   "Tu fermes le robinet entre chaque geste."
+  ],
+  [
+   56.05,
+   60.07,
+   "L’eau fraîche sur tes mains : « Alhamdulillah. »"
+  ],
+  [
+   60.15,
+   64.35,
+   "Pour la première fois, l’eau a le goût d’un cadeau."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "wudu",
+   "dur": 20.69,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "oasis",
+   "dur": 17.29,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "courtyard",
+   "dur": 17.05,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "EAU · CE MATIN",
+   "time": "30 L",
+   "sub": "ALHAMDULILLAH : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 20.29
+  },
+  {
+   "label": "AU MÊME MOMENT · AILLEURS",
+   "time": "40 MIN",
+   "sub": "POUR UNE CRUCHE",
+   "box": true,
+   "t0": 20.69,
+   "t1": 37.58
+  },
+  {
+   "label": "WUDU · DHUHR",
+   "time": "2 L",
+   "sub": "ALHAMDULILLAH : À CHAQUE GESTE",
+   "box": true,
+   "t0": 47.78,
+   "t1": 64.43
+  }
+ ],
+ "end": {
+  "text": "30 litres ce matin. Combien de « merci » ?",
+  "t0": 65.43,
+  "goldT0": 67.23,
+  "gold": "Ce soir, à chaque verre d’eau : « Alhamdulillah ».",
+  "t1": 72.83
+ },
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Alhamdulillah.",
+  "Alhamdulillah",
+  "cadeau.",
+  "merci."
+ ],
+ "post": {
+  "caption": "30 litres d’eau ce matin. 0 « Alhamdulillah ». 🤍\n\n« Souvenez-vous de Moi, Je vous récompenserai. » (2:152)\n\nLe robinet, la douche, l’eau chaude… et ailleurs, un enfant marche 40 minutes pour une cruche. Ce soir, à chaque verre d’eau : « Alhamdulillah ».",
+  "hashtags": "#rappel #islam #rappelislamique #alhamdulillah #gratitude #muslim #deen #coran",
+  "youtube_title": "30 litres d'eau ce matin. 0 « Alhamdulillah ». #rappel #islam"
+ }
+}

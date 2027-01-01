@@ -1,0 +1,142 @@
+{
+ "id": "2027-01-01-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.5,
+  "text": "Ta fille a 6 ans. Elle ne t’a jamais vu prier.",
+  "gold": [
+   "6",
+   "ans.",
+   "jamais",
+   "prier."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 29.48,
+   "t1": 37.98,
+   "text": "« Allah aime ceux qui se repentent. »",
+   "ref": "Sourate Al-Baqara — 2:222"
+  }
+ ],
+ "captions": [
+  [
+   4.58,
+   8.98,
+   "21 h 10. Tu la bordes. Les étoiles tournent au plafond."
+  ],
+  [
+   9.06,
+   12.91,
+   "Elle chuchote : « Papa, c’est quoi, prier ? »"
+  ],
+  [
+   12.99,
+   16.95,
+   "« Maman dit que tu sais. » Tu restes sans voix."
+  ],
+  [
+   17.03,
+   20.47,
+   "Tu sais. Tu as su. Tu as juste arrêté."
+  ],
+  [
+   20.55,
+   24.63,
+   "Elle s’endort. Toi, tu restes assis dans le noir."
+  ],
+  [
+   24.71,
+   28.5,
+   "Six ans qu’elle regarde tout ce que tu fais."
+  ],
+  [
+   39.08,
+   42.69,
+   "Samedi, 7 h 05. La tente. Le froid. Fajr."
+  ],
+  [
+   42.77,
+   46.68,
+   "Tu ouvres la fermeture. Tu déroules ton tapis."
+  ],
+  [
+   46.76,
+   50.9,
+   "Une petite voix derrière toi : « Je peux venir ? »"
+  ],
+  [
+   50.98,
+   55.18,
+   "Elle se met à côté de toi. Elle copie chaque geste."
+  ],
+  [
+   55.26,
+   59.4,
+   "Sa première prière. Ta première depuis des années."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "kids_room",
+   "dur": 28.98,
+   "opts": {
+    "tuck": 0.15
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "tent",
+   "dur": 21.1,
+   "opts": {
+    "open": 0.2
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "PRIÈRES QU’ELLE T’A VU FAIRE",
+   "time": "0",
+   "sub": "ELLE A 6 ANS",
+   "box": true,
+   "t0": 0.2,
+   "t1": 28.58
+  },
+  {
+   "label": "FAJR · SOUS LA TENTE",
+   "time": "2 RAK’AT",
+   "sub": "ELLE, À CÔTÉ DE TOI",
+   "box": true,
+   "t0": 38.78,
+   "t1": 59.48
+  }
+ ],
+ "end": {
+  "text": "Elle a 6 ans. Que verra-t-elle de toi ?",
+  "t0": 60.48,
+  "goldT0": 62.28,
+  "gold": "Ce soir, prie Isha là où elle peut te voir.",
+  "t1": 67.88
+ },
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "prier",
+  "prière.",
+  "Fajr.",
+  "geste.",
+  "Isha"
+ ],
+ "post": {
+  "caption": "Ta fille a 6 ans. Elle ne t’a jamais vu prier. 🤍\n\n« Allah aime ceux qui se repentent. » (2:222)\n\n« Papa, c’est quoi, prier ? » Il n’est jamais trop tard pour revenir. Ce soir, prie Isha là où elle peut te voir.",
+  "hashtags": "#rappel #islam #rappelislamique #priere #salat #famille #muslim #deen",
+  "youtube_title": "Ta fille a 6 ans. Elle ne t'a jamais vu prier. #rappel #islam"
+ }
+}

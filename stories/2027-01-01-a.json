@@ -1,0 +1,154 @@
+{
+ "id": "2027-01-01-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.5,
+  "text": "5 fois « pardon » ce matin. 0 fois à Allah.",
+  "gold": [
+   "5",
+   "fois",
+   "0",
+   "Allah."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 36.19,
+   "t1": 45.18,
+   "text": "« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu'Il vous envoie du ciel des pluies abondantes. »",
+   "ref": "Sourate Nûh — 71:10-11"
+  }
+ ],
+ "captions": [
+  [
+   4.58,
+   8.9,
+   "8 h 04. Quai de la ligne 4. Tout le monde est pressé."
+  ],
+  [
+   8.98,
+   12.59,
+   "Un coude. « Pardon. » Un sac. « Pardon. »"
+  ],
+  [
+   12.67,
+   16.4,
+   "Tu marches sur un pied. « Pardon, pardon. »"
+  ],
+  [
+   16.48,
+   20.44,
+   "Cinq fois en trois minutes. Sans même y penser."
+  ],
+  [
+   20.52,
+   24.31,
+   "La rame arrive. Tu heurtes une vieille dame."
+  ],
+  [
+   24.39,
+   27.88,
+   "Elle sourit : « C’est rien, mon fils. »"
+  ],
+  [
+   27.96,
+   31.34,
+   "Une inconnue pardonne en une seconde."
+  ],
+  [
+   31.42,
+   35.21,
+   "Et ton Seigneur ? Tu ne Lui as rien demandé."
+  ],
+  [
+   46.28,
+   50.24,
+   "19 h. La pluie contre la vitre. Le Coran fermé."
+  ],
+  [
+   50.32,
+   53.76,
+   "Tu poses ta tasse. Tu fermes les yeux."
+  ],
+  [
+   53.84,
+   57.75,
+   "« Astaghfirullah. » Une fois. La voix tremble."
+  ],
+  [
+   57.83,
+   62.09,
+   "Puis encore. Pour ce matin. Pour l’année. Pour tout."
+  ],
+  [
+   62.17,
+   66.25,
+   "Dehors, il pleut. Dedans, quelque chose s’apaise."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "metro_platform",
+   "dur": 35.69,
+   "opts": {
+    "train": 0.62
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 10.29
+  },
+  {
+   "scene": "window_rain",
+   "dur": 20.75,
+   "opts": {
+    "time": "night"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.2
+  }
+ ],
+ "hud": [
+  {
+   "label": "« PARDON » · CE MATIN",
+   "time": "5",
+   "sub": "À ALLAH : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 35.29
+  },
+  {
+   "label": "PARDON À ALLAH · CE SOIR",
+   "time": "1",
+   "sub": "PUIS ENCORE",
+   "box": true,
+   "t0": 45.98,
+   "t1": 66.33
+  }
+ ],
+ "end": {
+  "text": "5 « pardon » aux gens. Et à Allah ?",
+  "t0": 67.33,
+  "goldT0": 69.13,
+  "gold": "Ce soir, avant de dormir : 10 fois « Astaghfirullah ».",
+  "t1": 74.73
+ },
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Allah",
+  "Allah.",
+  "Seigneur",
+  "Astaghfirullah.",
+  "pardonne",
+  "s'apaise.",
+  "Lui"
+ ],
+ "post": {
+  "caption": "5 fois « pardon » ce matin. 0 fois à Allah. 🤍\n\n« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur, pour qu’Il vous envoie du ciel des pluies abondantes. » (71:10-11)\n\nTu t’excuses auprès de tout le monde… Ce soir, avant de dormir : 10 fois « Astaghfirullah ».",
+  "hashtags": "#rappel #islam #rappelislamique #istighfar #astaghfirullah #muslim #deen #coran",
+  "youtube_title": "5 fois « pardon » ce matin. 0 fois à Allah. #rappel #islam"
+ }
+}
