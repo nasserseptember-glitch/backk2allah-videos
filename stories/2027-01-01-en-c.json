@@ -1,0 +1,151 @@
+{
+ "id": "2027-01-01-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "4 rak‘as of Isha. 4 minutes later, you shouted at Mum.",
+  "gold": [
+   "4"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "ISHA PRAYED",
+   "time": "20:10",
+   "sub": "SHOUTED AT MUM: 20:14",
+   "t0": 0.2,
+   "t1": 27.82,
+   "box": true
+  },
+  {
+   "label": "SAME NIGHT",
+   "time": "20:41",
+   "sub": "HER HEAD, KISSED: 1",
+   "t0": 37.07,
+   "t1": 50.84,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 28.77,
+   "t1": 35.97,
+   "text": "“Indeed, prayer prohibits immorality and wrongdoing.”",
+   "ref": "Surah Al-Ankabut — 29:45"
+  }
+ ],
+ "end": {
+  "text": "4 rak‘as. And your words after them?",
+  "gold": "Tonight, after Isha: kiss her head. Softly.",
+  "t0": 51.69,
+  "goldT0": 53.49,
+  "t1": 58.89
+ },
+ "captions": [
+  [
+   4.8,
+   7.71,
+   "8:14 p.m. Dinner, still warm."
+  ],
+  [
+   7.79,
+   10.93,
+   "She asks, “Did you pray, habibi?”"
+  ],
+  [
+   11.01,
+   14.21,
+   "“Yes, Mum! Stop asking!” Too loud."
+  ],
+  [
+   14.29,
+   17.67,
+   "Dad lowers his eyes. Her spoon stops."
+  ],
+  [
+   17.82,
+   20.73,
+   "The prayer mat is still warm."
+  ],
+  [
+   20.81,
+   24.07,
+   "You prayed. But your tongue didn’t."
+  ],
+  [
+   24.15,
+   27.82,
+   "Through the wall: she’s washing up. Alone."
+  ],
+  [
+   36.97,
+   40.29,
+   "8:41 p.m. You walk into the kitchen."
+  ],
+  [
+   40.37,
+   43.57,
+   "You take the plate from her hands."
+  ],
+  [
+   43.65,
+   47.56,
+   "You kiss her head. She smiles. Just like that."
+  ],
+  [
+   47.64,
+   50.84,
+   "Let your prayer reach your tongue."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "dinner",
+   "opts": {
+    "family": [
+     "father",
+     "mother"
+    ],
+    "sad": true
+   },
+   "dur": 17.82
+  },
+  {
+   "scene": "window_rain",
+   "opts": {
+    "time": "night",
+    "thunder": 0.62
+   },
+   "dur": 10.15
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "kitchen",
+   "opts": {
+    "time": "night"
+   },
+   "dur": 14.02
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "prayer",
+  "habibi?”",
+  "Isha"
+ ],
+ "post": {
+  "caption": "4 rak‘as of Isha. 4 minutes later, you shouted at Mum. 🤍\n\n8:14 p.m., dinner still warm. She asks, “Did you pray, habibi?” “Yes, Mum! Stop asking!” Too loud. Dad lowers his eyes. Her spoon stops. Back in your room, the prayer mat is still warm. You prayed. But your tongue didn’t. Through the wall, she’s washing up. Alone.\n\n“Indeed, prayer prohibits immorality and wrongdoing.” (29:45)\n\n8:41 p.m. You walk into the kitchen, take the plate from her hands and kiss her head. She smiles. Just like that. Let your prayer reach your tongue.\n\nTonight, after Isha: kiss her head. Softly.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #mother #parents #salah #akhlaq",
+  "youtube_title": "4 rak‘as of Isha. 4 minutes later, you shouted at Mum 🤍 #islam #mother"
+ }
+}

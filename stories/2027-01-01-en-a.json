@@ -1,0 +1,139 @@
+{
+ "id": "2027-01-01-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "38 Fridays, your shop open at 1 p.m. 0 Jumu‘ah.",
+  "gold": [
+   "38",
+   "0"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "FRIDAYS OPEN · 1 PM",
+   "time": "38",
+   "sub": "JUMU‘AH: 0",
+   "t0": 0.2,
+   "t1": 29.04,
+   "box": true
+  },
+  {
+   "label": "FRIDAY · 1 JANUARY",
+   "time": "12:45",
+   "sub": "SHOP: CLOSED · JUMU‘AH: 1",
+   "t0": 40.29,
+   "t1": 55.48,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 29.99,
+   "t1": 39.19,
+   "text": "“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade.”",
+   "ref": "Surah Al-Jumu'ah — 62:9"
+  }
+ ],
+ "end": {
+  "text": "38 Fridays open. And this one?",
+  "gold": "Today, 12:45: close everything. Go to Jumu‘ah.",
+  "t0": 56.33,
+  "goldT0": 58.13,
+  "t1": 63.53
+ },
+ "captions": [
+  [
+   4.8,
+   8.59,
+   "Friday, 12:31 p.m. Grandpa’s old watch shop."
+  ],
+  [
+   8.67,
+   11.93,
+   "“Jumu‘ah? Next week, in sha Allah.”"
+  ],
+  [
+   12.01,
+   15.33,
+   "You said that in March. And in June."
+  ],
+  [
+   15.41,
+   19.32,
+   "Grandpa’s pocket watch lies open on the bench."
+  ],
+  [
+   19.4,
+   22.66,
+   "Inside the lid, in his handwriting:"
+  ],
+  [
+   22.74,
+   25.82,
+   "“Friday, 12:45. Close the door.”"
+  ],
+  [
+   25.9,
+   29.04,
+   "Fifty years. He never missed one."
+  ],
+  [
+   40.19,
+   43.63,
+   "12:45. You turn the sign: “Back at 2.”"
+  ],
+  [
+   43.71,
+   47.62,
+   "The courtyard is full. Pigeons. Running water."
+  ],
+  [
+   47.7,
+   51.55,
+   "Wudu at the fountain. Cold hands. Calm heart."
+  ],
+  [
+   51.63,
+   55.48,
+   "Everything else can wait. Allah called first."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "clock_shop",
+   "opts": {},
+   "dur": 29.19
+  },
+  {
+   "scene": "black",
+   "dur": 11.0
+  },
+  {
+   "scene": "courtyard",
+   "opts": {
+    "time": "dawn"
+   },
+   "dur": 15.44
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Jumu‘ah",
+  "Allah",
+  "“Friday,",
+  "Wudu"
+ ],
+ "post": {
+  "caption": "38 Fridays, your shop open at 1 p.m. 0 Jumu‘ah. 🤍\n\nFriday, 12:31 p.m., in Grandpa’s old watch shop. “Jumu‘ah? Next week, in sha Allah.” You said that in March. And in June. Then, inside the lid of Grandpa’s pocket watch, in his handwriting: “Friday, 12:45. Close the door.” Fifty years, he never missed one.\n\n“O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade.” (62:9)\n\n12:45. You turn the sign: “Back at 2.” Everything else can wait. Allah called first.\n\nToday is Friday. At 12:45, close everything. Go to Jumu‘ah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #jumuah #friday #jummahmubarak #salah",
+  "youtube_title": "38 Fridays, your shop open at 1 p.m. 0 Jumu‘ah 🤍 #islam #jumuah"
+ }
+}

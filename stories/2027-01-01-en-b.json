@@ -1,0 +1,140 @@
+{
+ "id": "2027-01-01-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "A 25-year mortgage. Who promised you 25 days?",
+  "gold": [
+   "25-year",
+   "25"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "MORTGAGE · APPROVED",
+   "time": "25 YEARS",
+   "sub": "DAYS GUARANTEED: 0",
+   "t0": 5.1,
+   "t1": 27.59,
+   "box": true
+  },
+  {
+   "label": "MAGHRIB · TONIGHT",
+   "time": "16:48",
+   "sub": "PRAYED LIKE THE LAST ONE",
+   "t0": 37.34,
+   "t1": 51.23,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "t0": 28.54,
+   "t1": 36.24,
+   "text": "“And what is the worldly life except the enjoyment of delusion.”",
+   "ref": "Surah Al-Hadid — 57:20"
+  }
+ ],
+ "end": {
+  "text": "A 25-year plan. And your plan for the Akhira?",
+  "gold": "Tonight at Maghrib: pray it like your last.",
+  "t0": 52.08,
+  "goldT0": 53.88,
+  "t1": 59.28
+ },
+ "captions": [
+  [
+   5.0,
+   9.08,
+   "6:10 a.m. A tent by the lake. Rain on the canvas."
+  ],
+  [
+   9.16,
+   12.83,
+   "Your phone lights up: “Mortgage approved.”"
+  ],
+  [
+   12.91,
+   16.87,
+   "You’re already planning the kitchen. You smile."
+  ],
+  [
+   16.95,
+   20.56,
+   "Two nights. One bag. Everything you need."
+  ],
+  [
+   20.64,
+   24.31,
+   "In an hour, you’ll fold it. Nothing stays."
+  ],
+  [
+   24.39,
+   27.59,
+   "That’s what this dunya is. A tent."
+  ],
+  [
+   37.24,
+   40.68,
+   "Home. 4:48 p.m. The minaret lights up."
+  ],
+  [
+   40.76,
+   44.08,
+   "The house can wait. The adhan can’t."
+  ],
+  [
+   44.16,
+   47.6,
+   "You put the plans aside. You stand up."
+  ],
+  [
+   47.68,
+   51.23,
+   "You pray it like it’s your last Maghrib."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 5.0
+  },
+  {
+   "scene": "tent",
+   "opts": {
+    "open": 0.5,
+    "rain": true
+   },
+   "dur": 22.74
+  },
+  {
+   "scene": "black",
+   "dur": 9.5
+  },
+  {
+   "scene": "balcony",
+   "opts": {},
+   "dur": 14.14
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "dunya",
+  "Maghrib.",
+  "Maghrib",
+  "adhan",
+  "Allah"
+ ],
+ "post": {
+  "caption": "A 25-year mortgage. Who promised you 25 days? 🤍\n\n6:10 a.m., a tent by the lake, rain on the canvas. Your phone lights up: “Mortgage approved.” Twenty-five years of payments, and you’ve already planned the kitchen. Then you look around the tent: two nights, one bag, everything you need. In an hour you’ll fold it. Nothing stays. That’s what this dunya is. A tent.\n\n“And what is the worldly life except the enjoyment of delusion.” (57:20)\n\nHome, 4:48 p.m. The minaret lights up. The house can wait. The adhan can’t.\n\nTonight at Maghrib: pray it like it’s your last.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dunya #akhirah #salah #reminder",
+  "youtube_title": "A 25-year mortgage. Who promised you 25 days? 🤍 #islam #dunya"
+ }
+}
