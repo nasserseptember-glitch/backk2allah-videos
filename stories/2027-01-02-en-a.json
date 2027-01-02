@@ -1,0 +1,143 @@
+{
+ "id": "2027-01-02-en-a",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "17 news alerts before 8 a.m. Not one SubhanAllah.",
+  "gold": [
+   "17",
+   "SubhanAllah."
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "NEWS ALERTS · BEFORE 8 AM",
+   "time": "17",
+   "sub": "DHIKR: 0",
+   "t0": 0.2,
+   "t1": 33.21,
+   "box": true
+  },
+  {
+   "label": "PLATFORM 2 · 7:58",
+   "time": "33",
+   "sub": "DHIKR: 33 · ALERTS: MUTED",
+   "t0": 42.46,
+   "t1": 57.72,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "text": "“Unquestionably, by the remembrance of Allah hearts are assured.”",
+   "ref": "Surah Ar-Ra'd — 13:28",
+   "t0": 34.16,
+   "t1": 41.56
+  }
+ ],
+ "end": {
+  "text": "17 alerts before 8. And for Allah?",
+  "gold": "Before you open the news: 33 × SubhanAllah. Now.",
+  "t0": 58.07,
+  "goldT0": 59.87,
+  "t1": 65.77
+ },
+ "captions": [
+  [
+   4.8,
+   9.0,
+   "Saturday, 7:41. Back seat of a taxi to the station."
+  ],
+  [
+   9.08,
+   12.87,
+   "Prices. War. Layoffs. Your thumb won’t stop."
+  ],
+  [
+   12.95,
+   16.85,
+   "Your chest is tight. The meter keeps climbing."
+  ],
+  [
+   16.93,
+   20.66,
+   "The driver hums something under his breath."
+  ],
+  [
+   20.74,
+   24.65,
+   "Red light. He looks at the sky: “SubhanAllah.”"
+  ],
+  [
+   24.73,
+   29.11,
+   "“Thirty-three at every light, brother. Keeps me calm.”"
+  ],
+  [
+   29.19,
+   33.21,
+   "You lock your phone. Your hand is still shaking."
+  ],
+  [
+   42.56,
+   46.11,
+   "7:58. Platform 2. Train in four minutes."
+  ],
+  [
+   46.19,
+   50.16,
+   "Phone in your pocket. Fingers counting instead."
+  ],
+  [
+   50.24,
+   53.85,
+   "SubhanAllah… thirty-three. Alhamdulillah…"
+  ],
+  [
+   53.93,
+   57.72,
+   "The train pulls in. Your heart slowed first."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "taxi",
+   "opts": {
+    "time": "dawn",
+    "phone": true
+   },
+   "dur": 33.36
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "metro_platform",
+   "opts": {
+    "train": 0.72
+   },
+   "dur": 15.51
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "SubhanAllah",
+  "“SubhanAllah.”",
+  "Alhamdulillah…",
+  "SubhanAllah…",
+  "heart"
+ ],
+ "post": {
+  "caption": "17 news alerts before 8 a.m. Not one SubhanAllah. 🤍\n\nSaturday, 7:41, in the back of a taxi. Prices. War. Layoffs. Your chest is tight. At the red light the driver looks at the sky: “SubhanAllah. Thirty-three at every light, brother. Keeps me calm.”\n\n“Unquestionably, by the remembrance of Allah hearts are assured.” (13:28)\n\nOn the platform, your phone stays in your pocket. Your fingers count instead. The train pulls in. Your heart slowed first.\n\nBefore you open the news this morning: 33 × SubhanAllah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #dhikr #anxiety #subhanallah #peace",
+  "youtube_title": "17 news alerts before 8 a.m. Not one SubhanAllah 🤍 #islam #dhikr"
+ }
+}

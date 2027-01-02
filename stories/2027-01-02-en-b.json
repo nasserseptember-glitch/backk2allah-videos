@@ -1,0 +1,141 @@
+{
+ "id": "2027-01-02-en-b",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "You rocked her 212 times tonight. Allah counted every one.",
+  "gold": [
+   "212",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "SLEEP · LAST 3 NIGHTS",
+   "time": "6H",
+   "sub": "QURAN THIS WEEK: 0 PAGES",
+   "t0": 0.2,
+   "t1": 32.33,
+   "box": true
+  },
+  {
+   "label": "TONIGHT",
+   "time": "3:40",
+   "sub": "DU‘A: 1 · INTENTION: FOR ALLAH",
+   "t0": 41.58,
+   "t1": 56.66,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "text": "“Allah does not charge a soul except [with that within] its capacity.”",
+   "ref": "Surah Al-Baqarah — 2:286",
+   "t0": 33.28,
+   "t1": 40.68
+  }
+ ],
+ "end": {
+  "text": "212 times tonight. Who saw them?",
+  "gold": "Tonight, when she wakes: rock her for Allah.",
+  "t0": 57.01,
+  "goldT0": 58.81,
+  "t1": 64.71
+ },
+ "captions": [
+  [
+   4.8,
+   9.0,
+   "3:12 a.m. She finally sleeps. Your arms still rock."
+  ],
+  [
+   9.08,
+   13.16,
+   "Third night like this. Six hours of sleep, total."
+  ],
+  [
+   13.24,
+   17.09,
+   "Fajr prayed in a rush. Not one page of Quran."
+  ],
+  [
+   17.17,
+   20.96,
+   "You whisper: “I used to be closer to Allah.”"
+  ],
+  [
+   21.04,
+   24.65,
+   "You tuck the blanket under her tiny chin."
+  ],
+  [
+   24.73,
+   28.75,
+   "Her breath. Slow. Warm. Trusting you completely."
+  ],
+  [
+   28.83,
+   32.33,
+   "And you wonder: does any of this count?"
+  ],
+  [
+   41.68,
+   45.7,
+   "3:40. Rain on the glass. Your tea is still warm."
+  ],
+  [
+   45.78,
+   49.22,
+   "No strength for a page. Just one du‘a."
+  ],
+  [
+   49.3,
+   52.85,
+   "“Ya Allah, accept these nights from me.”"
+  ],
+  [
+   52.93,
+   56.66,
+   "You weren’t far from Him. You were serving."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "kids_room",
+   "opts": {
+    "tuck": 0.58
+   },
+   "dur": 32.48
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "window_rain",
+   "opts": {
+    "time": "night"
+   },
+   "dur": 15.33
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Allah.”",
+  "du‘a.",
+  "Allah,",
+  "Him."
+ ],
+ "post": {
+  "caption": "You rocked her 212 times tonight. Allah counted every one. 🤍\n\n3:12 a.m. She finally sleeps. Third night like this. Fajr prayed in a rush, not one page of Quran, and you whisper: “I used to be closer to Allah.” Does any of this count?\n\n“Allah does not charge a soul except [with that within] its capacity.” (2:286)\n\nNo strength for a page tonight? Then just one du‘a: “Ya Allah, accept these nights from me.”\n\nTonight, when she wakes, rock her with the intention of pleasing Allah.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #muslimparents #motherhood #fatherhood #dua",
+  "youtube_title": "You rocked her 212 times tonight. Allah counted every one 🤍 #islam #parenting"
+ }
+}

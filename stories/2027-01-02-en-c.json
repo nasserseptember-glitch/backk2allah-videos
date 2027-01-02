@@ -1,0 +1,144 @@
+{
+ "id": "2027-01-02-en-c",
+ "lang": "en",
+ "hookBox": true,
+ "capBox": true,
+ "capBoxAlpha": 0.72,
+ "hook": {
+  "text": "186 people viewed your story. Only Allah saw you cry.",
+  "gold": [
+   "186",
+   "Allah"
+  ],
+  "t0": 0.3,
+  "t1": 4.7
+ },
+ "hud": [
+  {
+   "label": "STORY VIEWS",
+   "time": "186",
+   "sub": "“ARE YOU OK?”: 0",
+   "t0": 0.2,
+   "t1": 27.11,
+   "box": true
+  },
+  {
+   "label": "ISHA · TONIGHT",
+   "time": "6:40",
+   "sub": "SEEN BY: ALLAH",
+   "t0": 36.36,
+   "t1": 50.91,
+   "box": true
+  }
+ ],
+ "verses": [
+  {
+   "text": "“So remember Me; I will remember you.”",
+   "ref": "Surah Al-Baqarah — 2:152",
+   "t0": 28.06,
+   "t1": 35.46
+  }
+ ],
+ "end": {
+  "text": "186 views. But who really saw you?",
+  "gold": "Tonight at Isha: tell Him first. Then post.",
+  "t0": 51.26,
+  "goldT0": 53.06,
+  "t1": 58.96
+ },
+ "captions": [
+  [
+   4.8,
+   8.71,
+   "6:04 p.m. Level B2. The shift is finally over."
+  ],
+  [
+   8.79,
+   12.69,
+   "This afternoon you posted a sunset. Filter on."
+  ],
+  [
+   12.77,
+   15.8,
+   "186 views. Hearts. Fire emojis."
+  ],
+  [
+   15.88,
+   19.49,
+   "Nobody saw the red eyes behind the photo."
+  ],
+  [
+   19.57,
+   23.3,
+   "Your car blinks twice. You sit. Engine off."
+  ],
+  [
+   23.38,
+   27.11,
+   "Your phone lights up: “Isha in 25 minutes.”"
+  ],
+  [
+   36.46,
+   40.3,
+   "6:40 p.m. The small mosque by the roundabout."
+  ],
+  [
+   40.38,
+   43.82,
+   "Two rows. Nobody here knows your name."
+  ],
+  [
+   43.9,
+   47.27,
+   "In sujood, you finally say all of it."
+  ],
+  [
+   47.35,
+   50.91,
+   "No filter. No caption. He was listening."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "parking",
+   "opts": {
+    "unlock": 0.7
+   },
+   "dur": 27.26
+  },
+  {
+   "scene": "black",
+   "dur": 9.0
+  },
+  {
+   "scene": "mosque_int",
+   "opts": {
+    "night": true,
+    "rows": 2,
+    "ruku": [
+     [
+      7.5,
+      11.5
+     ]
+    ],
+    "povBow": true
+   },
+   "dur": 14.8
+  },
+  {
+   "scene": "black",
+   "dur": 8.0
+  }
+ ],
+ "goldWords": [
+  "Isha",
+  "Allah",
+  "sujood,",
+  "He"
+ ],
+ "post": {
+  "caption": "186 people viewed your story. Only Allah saw you cry. 🤍\n\n6:04 p.m., level B2, the shift is finally over. This afternoon you posted a sunset, filter on. 186 views, hearts, fire emojis. Nobody saw the red eyes behind the photo. Then your phone lights up: “Isha in 25 minutes.”\n\n“So remember Me; I will remember you.” (2:152)\n\nIn sujood, you finally say all of it. No filter. No caption. He was listening.\n\nTonight at Isha: tell Him first. Then post.",
+  "hashtags": "#islamicreminder #islam #muslim #quran #deen #isha #salah #loneliness #dua",
+  "youtube_title": "186 people viewed your story. Only Allah saw you cry 🤍 #islam #salah"
+ }
+}
