@@ -1,0 +1,168 @@
+{
+ "id": "2027-01-02-a",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.5,
+  "text": "4 vocaux sur Karim hier soir. Allah a tout entendu.",
+  "gold": [
+   "4",
+   "vocaux",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 39.73,
+   "t1": 48.23,
+   "text": "« Nous sommes plus près de lui que sa veine jugulaire. »",
+   "ref": "Sourate Qâf — 50:16"
+  }
+ ],
+ "captions": [
+  [
+   4.58,
+   8.6,
+   "22 h 30. Le thé refroidit. Karim n’est pas venu."
+  ],
+  [
+   8.68,
+   12.0,
+   "« Tu sais ce qu’il a fait, Karim ? »"
+  ],
+  [
+   12.08,
+   15.69,
+   "Tout le monde rit. Tu en rajoutes un peu."
+  ],
+  [
+   15.77,
+   19.26,
+   "Une histoire. Puis une autre. Puis dix."
+  ],
+  [
+   19.96,
+   24.36,
+   "23 h 14. Le taxi. Tu envoies encore un vocal au groupe."
+  ],
+  [
+   24.44,
+   27.64,
+   "Puis un autre. Le compteur tourne."
+  ],
+  [
+   27.72,
+   31.45,
+   "Une notif. Karim : « Bien rentré, frère ? »"
+  ],
+  [
+   31.53,
+   35.02,
+   "« J’ai fait une dua pour toi ce soir. »"
+  ],
+  [
+   35.1,
+   38.83,
+   "Tes vocaux sur lui sont encore là. Écoutés."
+  ],
+  [
+   49.33,
+   52.65,
+   "Le lendemain. Maghrib sur le balcon."
+  ],
+  [
+   52.73,
+   55.93,
+   "Tu supprimes tes vocaux du groupe."
+  ],
+  [
+   56.01,
+   59.74,
+   "Tu écris à Karim : « Pardonne-moi, frère. »"
+  ],
+  [
+   59.82,
+   63.49,
+   "Puis tu lèves les mains. Une dua pour lui."
+  ],
+  [
+   63.57,
+   67.12,
+   "Sans qu’il le sache. Allah, Lui, entend."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "cafe",
+   "dur": 19.66,
+   "opts": {
+    "friends": 2
+   }
+  },
+  {
+   "scene": "taxi",
+   "dur": 19.57,
+   "opts": {
+    "phone": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "balcony",
+   "dur": 18.49,
+   "opts": {}
+  },
+  {
+   "scene": "black",
+   "dur": 8.6
+  }
+ ],
+ "hud": [
+  {
+   "label": "VOCAUX SUR KARIM · HIER SOIR",
+   "time": "4",
+   "sub": "DUA POUR LUI : 0",
+   "box": true,
+   "t0": 0.2,
+   "t1": 19.26
+  },
+  {
+   "label": "TAXI · 23 H 14",
+   "time": "6 MIN 12",
+   "sub": "DE VOCAUX DANS LE GROUPE",
+   "box": true,
+   "t0": 19.66,
+   "t1": 38.83
+  },
+  {
+   "label": "LE LENDEMAIN · MAGHRIB",
+   "time": "1 DUA",
+   "sub": "POUR KARIM · EN SECRET",
+   "box": true,
+   "t0": 49.03,
+   "t1": 67.12
+  }
+ ],
+ "end": {
+  "text": "4 vocaux sur lui. Et combien de dua pour lui ?",
+  "t0": 68.12,
+  "goldT0": 69.92,
+  "gold": "Ce soir, fais une dua pour celui dont tu as parlé.",
+  "t1": 75.52
+ },
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "dua",
+  "Allah,",
+  "entend.",
+  "Pardonne-moi,"
+ ],
+ "post": {
+  "caption": "4 vocaux sur Karim hier soir. Allah a tout entendu. 🤍\n\n« Nous sommes plus près de lui que sa veine jugulaire. » (50:16)\n\nUn thé en terrasse, une histoire puis dix… et lui, pendant ce temps, faisait une dua pour toi. Ce soir, fais une dua pour celui dont tu as parlé.",
+  "hashtags": "#rappel #islam #rappelislamique #medisance #ghiba #muslim #deen #coran",
+  "youtube_title": "4 vocaux sur Karim hier soir. Allah a tout entendu. #rappel #islam"
+ }
+}

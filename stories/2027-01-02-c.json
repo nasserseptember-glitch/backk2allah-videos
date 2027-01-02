@@ -1,0 +1,154 @@
+{
+ "id": "2027-01-02-c",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.5,
+  "text": "47 CV envoyés. 0 réponse. Allah ne t’a pas oublié.",
+  "gold": [
+   "47",
+   "0",
+   "Allah"
+  ]
+ },
+ "verses": [
+  {
+   "t0": 32.65,
+   "t1": 41.15,
+   "text": "« Allah est avec ceux qui sont endurants. »",
+   "ref": "Sourate Al-Baqara — 2:153"
+  }
+ ],
+ "captions": [
+  [
+   5.1,
+   9.18,
+   "15 h 10. L’horloger répare la montre de ton père."
+  ],
+  [
+   9.26,
+   12.64,
+   "Toi, tu rafraîchis tes mails. Encore."
+  ],
+  [
+   12.72,
+   16.51,
+   "47 candidatures depuis mai. Pas une réponse."
+  ],
+  [
+   16.59,
+   20.03,
+   "Le vieil homme, lui, ne se presse pas."
+  ],
+  [
+   20.11,
+   24.07,
+   "« Une montre, ça ne se répare pas en vitesse. »"
+  ],
+  [
+   24.15,
+   28.06,
+   "Ton téléphone vibre. « Nous avons le regret… »"
+  ],
+  [
+   28.14,
+   31.75,
+   "La 48e. Tu serres la montre dans ta main."
+  ],
+  [
+   42.25,
+   46.21,
+   "16 h 02. Asr. La montre de ton père au poignet."
+  ],
+  [
+   46.29,
+   50.2,
+   "Tu poses ton front par terre. Tu Lui dis tout."
+  ],
+  [
+   50.28,
+   54.68,
+   "Pas « pourquoi moi ». Juste : « Donne-moi la patience. »"
+  ],
+  [
+   54.76,
+   58.49,
+   "Tu ressors. Tu envoies la 49e. Sans colère."
+  ],
+  [
+   58.57,
+   62.18,
+   "Chaque chose a son heure. Même la tienne."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "black",
+   "dur": 4.8
+  },
+  {
+   "scene": "clock_shop",
+   "dur": 27.35,
+   "opts": {
+    "time": "day"
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "mosque_int",
+   "dur": 20.63,
+   "opts": {
+    "ruku": [
+     [
+      3.8,
+      7.6
+     ]
+    ],
+    "povBow": true
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.6
+  }
+ ],
+ "hud": [
+  {
+   "label": "CANDIDATURES · DEPUIS MAI",
+   "time": "47",
+   "sub": "RÉPONSES : 0",
+   "box": true,
+   "t0": 4.8,
+   "t1": 31.75
+  },
+  {
+   "label": "ASR · 16 H 02",
+   "time": "4 RAK’AS",
+   "sub": "CANDIDATURE 49 · CE SOIR",
+   "box": true,
+   "t0": 41.95,
+   "t1": 62.18
+  }
+ ],
+ "end": {
+  "text": "47 portes fermées. Et la Sienne, tu y as frappé ?",
+  "t0": 63.18,
+  "goldT0": 64.98,
+  "gold": "Ce soir, après Isha : deux rak’as et ta demande à Allah.",
+  "t1": 70.58
+ },
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "patience.",
+  "heure.",
+  "tienne."
+ ],
+ "post": {
+  "caption": "47 CV envoyés. 0 réponse. Allah ne t’a pas oublié. 🤍\n\n« Allah est avec ceux qui sont endurants. » (2:153)\n\nL’horloger répare la montre de ton père sans se presser. Toi, tu rafraîchis tes mails… Ce soir, après Isha : deux rak’as et ta demande à Allah.",
+  "hashtags": "#rappel #islam #rappelislamique #sabr #patience #muslim #deen #coran",
+  "youtube_title": "47 CV envoyés. 0 réponse. Allah ne t’a pas oublié. #rappel #islam"
+ }
+}

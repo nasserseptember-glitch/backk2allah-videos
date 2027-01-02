@@ -1,0 +1,140 @@
+{
+ "id": "2027-01-02-b",
+ "hook": {
+  "t0": 0.3,
+  "t1": 4.7,
+  "text": "99 fois « plus jamais ». Et Sa porte est encore ouverte.",
+  "gold": [
+   "99",
+   "plus",
+   "jamais",
+   "ouverte."
+  ]
+ },
+ "verses": [
+  {
+   "t0": 28.81,
+   "t1": 37.31,
+   "text": "« Ne désespérez pas de la miséricorde d'Allah. »",
+   "ref": "Sourate Az-Zumar — 39:53"
+  }
+ ],
+ "captions": [
+  [
+   4.78,
+   8.92,
+   "23 h 50. Parking, niveau B2. Tu viens de retomber."
+  ],
+  [
+   9.0,
+   12.85,
+   "Le même péché. Celui que personne ne connaît."
+  ],
+  [
+   12.93,
+   16.84,
+   "« Plus jamais », tu avais juré. C’était mardi."
+  ],
+  [
+   16.92,
+   20.47,
+   "Les néons grésillent. Tes pas résonnent."
+  ],
+  [
+   20.55,
+   24.51,
+   "Une voix en toi : « Il ne voudra plus de toi. »"
+  ],
+  [
+   24.59,
+   27.91,
+   "Tu n’oses même plus lever les mains."
+  ],
+  [
+   38.41,
+   41.61,
+   "Minuit trente. La laverie du coin."
+  ],
+  [
+   41.69,
+   45.3,
+   "Ta chemise tachée tourne dans le tambour."
+  ],
+  [
+   45.38,
+   48.7,
+   "Tu ne l’as pas jetée. Tu la relaves."
+  ],
+  [
+   48.78,
+   52.63,
+   "Ton cœur aussi se relave. « Astaghfirullah. »"
+  ],
+  [
+   52.71,
+   56.73,
+   "Et ce qui te fait tomber, tu l’effaces. Ce soir."
+  ]
+ ],
+ "segments": [
+  {
+   "scene": "parking",
+   "dur": 28.31,
+   "opts": {
+    "unlock": 0.78
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 9.8
+  },
+  {
+   "scene": "laundromat",
+   "dur": 19.02,
+   "opts": {
+    "phone": false
+   }
+  },
+  {
+   "scene": "black",
+   "dur": 8.6
+  }
+ ],
+ "hud": [
+  {
+   "label": "« PLUS JAMAIS » · CETTE ANNÉE",
+   "time": "99",
+   "sub": "MÊME CHUTE · ENCORE",
+   "box": true,
+   "t0": 0.2,
+   "t1": 27.91
+  },
+  {
+   "label": "LAVERIE · 0 H 30",
+   "time": "0:23",
+   "sub": "ASTAGHFIRULLAH : 1, 2, 3…",
+   "box": true,
+   "t0": 38.11,
+   "t1": 56.73
+  }
+ ],
+ "end": {
+  "text": "99 « plus jamais ». Tu crois qu’Il a fermé la porte ?",
+  "t0": 57.73,
+  "goldT0": 59.53,
+  "gold": "Ce soir : deux rak’as, et « Astaghfirullah ».",
+  "t1": 65.13
+ },
+ "hookBox": true,
+ "capBox": true,
+ "goldWords": [
+  "Astaghfirullah.",
+  "relaves.",
+  "relave."
+ ],
+ "post": {
+  "caption": "99 fois « plus jamais ». Et Sa porte est encore ouverte. 🤍\n\n« Ne désespérez pas de la miséricorde d’Allah. » (39:53)\n\nTu retombes, tu as honte, tu n’oses plus lever les mains… Une chemise tachée, tu ne la jettes pas : tu la relaves. Ce soir : deux rak’as, et « Astaghfirullah ».",
+  "hashtags": "#rappel #islam #rappelislamique #tawba #astaghfirullah #muslim #deen #coran",
+  "youtube_title": "99 fois « plus jamais ». Et Sa porte est encore ouverte. #rappel #islam"
+ }
+}
